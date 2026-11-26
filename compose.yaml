@@ -1,0 +1,21 @@
+services:
+  pricer:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+    environment:
+      PRICER_BASE_URL: http://localhost:8080
+      TZ: Europe/Warsaw
+      # Unset => source disabled.
+      EBAY_CLIENT_ID: ${EBAY_CLIENT_ID:-}
+      EBAY_CLIENT_SECRET: ${EBAY_CLIENT_SECRET:-}
+      ALLEGRO_CLIENT_ID: ${ALLEGRO_CLIENT_ID:-}
+      ALLEGRO_CLIENT_SECRET: ${ALLEGRO_CLIENT_SECRET:-}
+    volumes:
+      - pricer-data:/data
+    healthcheck:
+      test: ["CMD", "/pricer", "-healthcheck"]
+      interval: 1m
+volumes:
+  pricer-data:
