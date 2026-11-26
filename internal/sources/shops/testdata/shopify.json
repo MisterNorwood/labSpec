@@ -1,0 +1,52 @@
+{
+ "resources": {
+  "results": {
+   "products": [
+    {
+     "available": true,
+     "compare_at_price_max": "0.00",
+     "compare_at_price_min": "0.00",
+     "handle": "mens-wool-runner-nz-waterproof",
+     "id": 7215631106128,
+     "image": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12007_25Q3_Wool-Runner-NZ-Waterproof-Dark-Grey-Light-Grey-Sole_PDP_LEFT.png?v=1757523313",
+     "price": "150.00",
+     "price_max": "150.00",
+     "price_min": "150.00",
+     "title": "Men's Wool Runner NZ Waterproof - Dark Grey (Light Grey Sole)",
+     "type": "Shoes",
+     "url": "/products/mens-wool-runner-nz-waterproof?_pos=1&_psq=wool&_psid=1413c7ace&_ss=e",
+     "vendor": "Allbirds",
+     "featured_image": {
+      "alt": "Men's Wool Runner NZ Waterproof - Dark Grey (Light Grey Sole)",
+      "aspect_ratio": 1.0,
+      "height": 4000,
+      "url": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12007_25Q3_Wool-Runner-NZ-Waterproof-Dark-Grey-Light-Grey-Sole_PDP_LEFT.png?v=1757523313",
+      "width": 4000
+     }
+    },
+    {
+     "available": true,
+     "compare_at_price_max": "0.00",
+     "compare_at_price_min": "0.00",
+     "handle": "womens-superlight-wool-runners-natural-black-light-grey",
+     "id": 6826299392080,
+     "image": "https://cdn.shopify.com/s/files/1/1104/4168/products/SKU_SHOE_PROFILE_GLOBAL_MENS_SUPERLIGHT_WR_NATURAL_BLACK_LIGHT_GREY_ded33994-29a2-45d0-bc5f-9124d93098a8.png?v=1698105625",
+     "price": "120.00",
+     "price_max": "120.00",
+     "price_min": "120.00",
+     "title": "Women's SuperLight Wool Runners - Natural Black (Light Grey Sole)",
+     "type": "Shoes",
+     "url": "/products/womens-superlight-wool-runners-natural-black-light-grey?_pos=2&_psq=wool&_psid=1413c7ace&_ss=e",
+     "vendor": "Allbirds",
+     "featured_image": {
+      "alt": "Women's SuperLight Wool Runners - Natural Black (Light Grey Sole)",
+      "aspect_ratio": 1.0,
+      "height": 1110,
+      "url": "https://cdn.shopify.com/s/files/1/1104/4168/products/SKU_SHOE_PROFILE_GLOBAL_MENS_SUPERLIGHT_WR_NATURAL_BLACK_LIGHT_GREY_ded33994-29a2-45d0-bc5f-9124d93098a8.png?v=1698105625",
+      "width": 1110
+     }
+    }
+   ]
+  }
+ }
+}

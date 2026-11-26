@@ -1,0 +1,319 @@
+{
+  "pagination": {
+    "uri": {
+      "url": "/search-filter/857/dyski-ssd?p="
+    },
+    "currentPage": 1,
+    "lastPage": 4,
+    "elementsCount": 74,
+    "queryParam": "main_storehouse_selected=0"
+  },
+  "queryParams": {
+    "a[159][]": [
+      "8203"
+    ],
+    "showBuyActiveOnly": 1
+  },
+  "products": [
+    {
+      "isRecommended": true,
+      "objectType": "Dyski",
+      "images": [
+        {
+          "url": "https://static.komputronik.pl/product-picture/5/SSDMZ-V9V1T0BW-1.jpg"
+        }
+      ],
+      "uri": {
+        "url": "/product/1020691/dysk-samsung-990-1tb.html"
+      },
+      "name": "Samsung 990 1TB",
+      "id": 1020691,
+      "productType": "produkt bazowy",
+      "itemVariant": "",
+      "affiliation": "komputronik.pl",
+      "currency": "PLN",
+      "freeShipping": "brak darmowej dostawy",
+      "allPromos": "",
+      "quantity": 1,
+      "additionalInfo": [
+        {
+          "name": "Wysyłamy najczęściej w 1 dzień roboczy",
+          "type": "statusAvailable",
+          "cta": {
+            "label": "Produkt dostepny w magazynie głównym"
+          },
+          "isNameHighlighted": true
+        },
+        {
+          "name": "Darmowa dostawa",
+          "type": "freeShipping",
+          "isVisible": false,
+          "isNameHighlighted": false
+        },
+        {
+          "name": "Dostępny w salonach",
+          "type": "storehouseAvailability",
+          "cta": {
+            "label": "Sprawdź dostępność"
+          },
+          "isNameHighlighted": true
+        }
+      ],
+      "hasLimitedSale": false,
+      "price": {
+        "hasDiscount": false,
+        "type": "gross",
+        "final": {
+          "gross": {
+            "raw": 749,
+            "formatted": "749 zł"
+          },
+          "net": {
+            "raw": 608.94,
+            "formatted": "608,94 zł"
+          }
+        },
+        "isHidden": false,
+        "quantity": 1,
+        "singleQuantityPrice": {
+          "gross": {
+            "raw": 749,
+            "formatted": "749 zł"
+          },
+          "net": {
+            "raw": 608.94,
+            "formatted": "608,94 zł"
+          }
+        }
+      },
+      "shortDescription": "m2 | SSD | 1TB | 7150/6450 MB/s | PCI-e|NVME | TBW",
+      "isBuyable": true,
+      "producerName": "Samsung"
+    },
+    {
+      "isRecommended": true,
+      "objectType": "Dyski",
+      "images": [
+        {
+          "url": "https://static.komputronik.pl/product-picture/5/SKC3000S1024G-1.jpg"
+        }
+      ],
+      "uri": {
+        "url": "/product/738643/kingston-kc3000-m-2-pcie-4-0-nvme-1tb.html"
+      },
+      "name": "Kingston KC3000 M.2 Pcie 4.0 NVMe 1TB",
+      "id": 738643,
+      "productType": "produkt bazowy",
+      "itemVariant": "",
+      "affiliation": "komputronik.pl",
+      "currency": "PLN",
+      "freeShipping": "brak darmowej dostawy",
+      "allPromos": "",
+      "quantity": 1,
+      "additionalInfo": [
+        {
+          "name": "Wysyłamy najczęściej w 1 dzień roboczy",
+          "type": "statusAvailable",
+          "cta": {
+            "label": "Produkt dostepny w magazynie głównym"
+          },
+          "isNameHighlighted": true
+        },
+        {
+          "name": "Darmowa dostawa",
+          "type": "freeShipping",
+          "isVisible": false,
+          "isNameHighlighted": false
+        },
+        {
+          "name": "Dostępny w salonach",
+          "type": "storehouseAvailability",
+          "cta": {
+            "label": "Sprawdź dostępność"
+          },
+          "isNameHighlighted": true
+        }
+      ],
+      "hasLimitedSale": true,
+      "price": {
+        "hasDiscount": false,
+        "type": "gross",
+        "final": {
+          "gross": {
+            "raw": 899,
+            "formatted": "899 zł"
+          },
+          "net": {
+            "raw": 730.89,
+            "formatted": "730,89 zł"
+          }
+        },
+        "isHidden": false,
+        "quantity": 1,
+        "singleQuantityPrice": {
+          "gross": {
+            "raw": 899,
+            "formatted": "899 zł"
+          },
+          "net": {
+            "raw": 730.89,
+            "formatted": "730,89 zł"
+          }
+        }
+      },
+      "shortDescription": "SSD | 1TB |7000/6000MB/s | M.2 | 2280 | PCI-E 4.0x4 | NVMe | 800TBW",
+      "isBuyable": true,
+      "producerName": "Kingston"
+    },
+    {
+      "isRecommended": true,
+      "objectType": "Dyski",
+      "images": [
+        {
+          "url": "https://static.komputronik.pl/product-picture/5/SSDSNV3S1000G-1.jpg"
+        }
+      ],
+      "uri": {
+        "url": "/product/923993/dysk-kingston-nv3-m-2-pcie-4-0-nvme-1tb.html"
+      },
+      "name": "Kingston NV3 M.2 Pcie 4.0 NVMe 1TB",
+      "id": 923993,
+      "productType": "produkt bazowy",
+      "itemVariant": "",
+      "affiliation": "komputronik.pl",
+      "currency": "PLN",
+      "freeShipping": "brak darmowej dostawy",
+      "allPromos": "",
+      "quantity": 1,
+      "additionalInfo": [
+        {
+          "name": "Wysyłamy najczęściej w 1 dzień roboczy",
+          "type": "statusAvailable",
+          "cta": {
+            "label": "Produkt dostepny w magazynie głównym"
+          },
+          "isNameHighlighted": true
+        },
+        {
+          "name": "Darmowa dostawa",
+          "type": "freeShipping",
+          "isVisible": false,
+          "isNameHighlighted": false
+        },
+        {
+          "name": "Dostępny w salonach",
+          "type": "storehouseAvailability",
+          "cta": {
+            "label": "Sprawdź dostępność"
+          },
+          "isNameHighlighted": true
+        }
+      ],
+      "hasLimitedSale": false,
+      "price": {
+        "hasDiscount": false,
+        "type": "gross",
+        "final": {
+          "gross": {
+            "raw": 689,
+            "formatted": "689 zł"
+          },
+          "net": {
+            "raw": 560.16,
+            "formatted": "560,16 zł"
+          }
+        },
+        "isHidden": false,
+        "quantity": 1,
+        "singleQuantityPrice": {
+          "gross": {
+            "raw": 689,
+            "formatted": "689 zł"
+          },
+          "net": {
+            "raw": 560.16,
+            "formatted": "560,16 zł"
+          }
+        }
+      },
+      "shortDescription": "SSD | 1TB |6000/5000MB/s | M.2 | 2280 | PCI-E 4.0x4 | NVMe |",
+      "isBuyable": true,
+      "producerName": "Kingston"
+    },
+    {
+      "isRecommended": false,
+      "objectType": "Dyski",
+      "images": [
+        {
+          "url": "https://static.komputronik.pl/product-picture/5/SSDMZ-V9S1T0BW-1.jpg"
+        }
+      ],
+      "uri": {
+        "url": "/product/940926/dysk-samsung-990-evo-plus-1tb.html"
+      },
+      "name": "Samsung 990 Evo Plus 1TB",
+      "id": 940926,
+      "productType": "produkt bazowy",
+      "itemVariant": "",
+      "affiliation": "komputronik.pl",
+      "currency": "PLN",
+      "freeShipping": "brak darmowej dostawy",
+      "allPromos": "",
+      "quantity": 1,
+      "additionalInfo": [
+        {
+          "name": "Wysyłamy najczęściej w 1 dzień roboczy",
+          "type": "statusAvailable",
+          "cta": {
+            "label": "Produkt dostepny w magazynie głównym"
+          },
+          "isNameHighlighted": true
+        },
+        {
+          "name": "Darmowa dostawa",
+          "type": "freeShipping",
+          "isVisible": false,
+          "isNameHighlighted": false
+        },
+        {
+          "name": "Dostępny w salonach",
+          "type": "storehouseAvailability",
+          "cta": {
+            "label": "Sprawdź dostępność"
+          },
+          "isNameHighlighted": true
+        }
+      ],
+      "hasLimitedSale": false,
+      "price": {
+        "hasDiscount": false,
+        "type": "gross",
+        "final": {
+          "gross": {
+            "raw": 929,
+            "formatted": "929 zł"
+          },
+          "net": {
+            "raw": 755.28,
+            "formatted": "755,28 zł"
+          }
+        },
+        "isHidden": false,
+        "quantity": 1,
+        "singleQuantityPrice": {
+          "gross": {
+            "raw": 929,
+            "formatted": "929 zł"
+          },
+          "net": {
+            "raw": 755.28,
+            "formatted": "755,28 zł"
+          }
+        }
+      },
+      "shortDescription": "m2 | SSD | 1TB | 7500/6300 MB/s | PCI-e|NVME | TBW",
+      "isBuyable": true,
+      "producerName": "Samsung"
+    }
+  ]
+}

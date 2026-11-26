@@ -1,0 +1,56 @@
+[
+ {
+  "id": 276172,
+  "name": "Monitor zakrzywiony Dell Alienware AW3426DW 210-BWFN 34\" UWQHD",
+  "type": "simple",
+  "permalink": "https://www.firit.pl/p/monitor-zakrzywiony-dell-alienware-aw3426dw-210-bwfn-34-uwqhd/",
+  "sku": "210-BWFN",
+  "prices": {
+   "price": "352900",
+   "regular_price": "352900",
+   "sale_price": "352900",
+   "price_range": null,
+   "currency_code": "PLN",
+   "currency_symbol": "zł",
+   "currency_minor_unit": 2,
+   "currency_decimal_separator": ",",
+   "currency_thousand_separator": " ",
+   "currency_prefix": "",
+   "currency_suffix": " zł"
+  },
+  "images": [
+   {
+    "id": 276167,
+    "src": "https://www.firit.pl/wp-content/uploads/2026/09/c51fd3aa65ecd30bbc8161282a1d2655-scaled.webp"
+   }
+  ],
+  "is_in_stock": true
+ },
+ {
+  "id": 265894,
+  "name": "Uchwyt Dell Pro MDS26 na 2 monitory 482-BBFS",
+  "type": "simple",
+  "permalink": "https://www.firit.pl/p/uchwyt-dell-pro-mds26-na-2-monitory-482-bbfs/",
+  "sku": "482-BBFS",
+  "prices": {
+   "price": "86000",
+   "regular_price": "86000",
+   "sale_price": "86000",
+   "price_range": null,
+   "currency_code": "PLN",
+   "currency_symbol": "zł",
+   "currency_minor_unit": 2,
+   "currency_decimal_separator": ",",
+   "currency_thousand_separator": " ",
+   "currency_prefix": "",
+   "currency_suffix": " zł"
+  },
+  "images": [
+   {
+    "id": 265889,
+    "src": "https://www.firit.pl/wp-content/uploads/2026/07/d69afbc7a057072a0ac59efe2bc258ed.webp"
+   }
+  ],
+  "is_in_stock": true
+ }
+]

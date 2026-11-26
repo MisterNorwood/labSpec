@@ -1,0 +1,498 @@
+{
+  "pagination": {
+    "uri": {
+      "url": "/search/category/1?query=samsung+990+pro&p="
+    },
+    "currentPage": 1,
+    "lastPage": 1,
+    "elementsCount": 7,
+    "queryParam": "query=samsung+990+pro&amp;\nmain_storehouse_selected=0&amp;\ns=samsung+990+pro"
+  },
+  "queryParams": {
+    "query": "samsung 990 pro",
+    "showBuyActiveOnly": 0
+  },
+  "products": [
+    {
+      "isRecommended": false,
+      "objectType": "Dyski",
+      "images": [
+        {
+          "url": "https://static.komputronik.pl/product-picture/5/SSDMZ-V9P1T0BW-1.jpg"
+        }
+      ],
+      "uri": {
+        "url": "/product/794748/samsung-990-pro-1tb.html"
+      },
+      "name": "Samsung 990 Pro 1TB",
+      "id": 794748,
+      "productType": "produkt bazowy",
+      "itemVariant": "",
+      "affiliation": "komputronik.pl",
+      "currency": "PLN",
+      "freeShipping": "brak darmowej dostawy",
+      "allPromos": "",
+      "quantity": 1,
+      "additionalInfo": [
+        {
+          "name": "Wysyłamy najczęściej w 1 dzień roboczy",
+          "type": "statusAvailable",
+          "cta": {
+            "label": "Produkt dostepny w magazynie głównym"
+          },
+          "isNameHighlighted": true
+        },
+        {
+          "name": "Darmowa dostawa",
+          "type": "freeShipping",
+          "isVisible": false,
+          "isNameHighlighted": false
+        },
+        {
+          "name": "Dostępny w salonach",
+          "type": "storehouseAvailability",
+          "cta": {
+            "label": "Sprawdź dostępność"
+          },
+          "isNameHighlighted": true
+        }
+      ],
+      "hasLimitedSale": false,
+      "price": {
+        "hasDiscount": false,
+        "type": "gross",
+        "final": {
+          "gross": {
+            "raw": 999,
+            "formatted": "999 zł"
+          },
+          "net": {
+            "raw": 812.2,
+            "formatted": "812,20 zł"
+          }
+        },
+        "isHidden": false,
+        "quantity": 1,
+        "singleQuantityPrice": {
+          "gross": {
+            "raw": 999,
+            "formatted": "999 zł"
+          },
+          "net": {
+            "raw": 812.2,
+            "formatted": "812,20 zł"
+          }
+        }
+      },
+      "shortDescription": "SSD | 1TB | 7450/6900 MB/s | M.2 | PCIe 4.0 x4 NVMe 1.3c | gwarancja ograniczona parametrem TBW",
+      "isBuyable": true,
+      "producerName": "Samsung"
+    },
+    {
+      "isRecommended": false,
+      "objectType": "Dyski",
+      "images": [
+        {
+          "url": "https://static.komputronik.pl/product-picture/5/SSDMZ-V9P2T0BW-1.jpg"
+        }
+      ],
+      "uri": {
+        "url": "/product/794749/samsung-990-pro-2tb.html"
+      },
+      "name": "Samsung 990 Pro 2TB",
+      "id": 794749,
+      "productType": "produkt bazowy",
+      "itemVariant": "",
+      "affiliation": "komputronik.pl",
+      "currency": "PLN",
+      "freeShipping": "darmowa dostawa",
+      "allPromos": "",
+      "quantity": 1,
+      "additionalInfo": [
+        {
+          "name": "Wysyłamy najczęściej w 1 dzień roboczy",
+          "type": "statusAvailable",
+          "cta": {
+            "label": "Produkt dostepny w magazynie głównym"
+          },
+          "isNameHighlighted": true
+        },
+        {
+          "name": "Darmowa dostawa",
+          "type": "freeShipping",
+          "isVisible": true,
+          "isNameHighlighted": false
+        },
+        {
+          "name": "Dostępny w salonach",
+          "type": "storehouseAvailability",
+          "cta": {
+            "label": "Sprawdź dostępność"
+          },
+          "isNameHighlighted": true
+        }
+      ],
+      "hasLimitedSale": false,
+      "price": {
+        "hasDiscount": false,
+        "type": "gross",
+        "final": {
+          "gross": {
+            "raw": 2199,
+            "formatted": "2 199 zł"
+          },
+          "net": {
+            "raw": 1787.8,
+            "formatted": "1 787,80 zł"
+          }
+        },
+        "isHidden": false,
+        "quantity": 1,
+        "singleQuantityPrice": {
+          "gross": {
+            "raw": 2199,
+            "formatted": "2 199 zł"
+          },
+          "net": {
+            "raw": 1787.8,
+            "formatted": "1 787,80 zł"
+          }
+        }
+      },
+      "shortDescription": "SSD | 2TB | 7450/6900 MB/s | M.2 | PCIe 4.0 x4 NVMe 1.3c | gwarancja ograniczona parametrem TBW",
+      "isBuyable": true,
+      "producerName": "Samsung"
+    },
+    {
+      "isRecommended": false,
+      "objectType": "Dyski",
+      "images": [
+        {
+          "url": "https://static.komputronik.pl/product-picture/5/SSDMZ-V9P4T0BW-1.jpg"
+        }
+      ],
+      "uri": {
+        "url": "/product/870797/dysk-samsung-990-pro-4tb.html"
+      },
+      "name": "Samsung 990 Pro 4TB",
+      "id": 870797,
+      "productType": "produkt bazowy",
+      "itemVariant": "",
+      "affiliation": "komputronik.pl",
+      "currency": "PLN",
+      "freeShipping": "brak darmowej dostawy",
+      "allPromos": "",
+      "quantity": 1,
+      "additionalInfo": [
+        {
+          "name": "Produkt tymczasowo niedostępny.",
+          "type": "statusUnavailableAskForOrder",
+          "cta": {
+            "label": "Obecnie nie posiadamy tego produktu w naszych magazynach."
+          },
+          "isNameHighlighted": false
+        },
+        {
+          "name": "Darmowa dostawa",
+          "type": "freeShipping",
+          "isVisible": false,
+          "isNameHighlighted": false
+        }
+      ],
+      "hasLimitedSale": false,
+      "price": {
+        "hasDiscount": false,
+        "type": "gross",
+        "final": {
+          "gross": {
+            "raw": 4349,
+            "formatted": "4 349 zł"
+          },
+          "net": {
+            "raw": 3535.77,
+            "formatted": "3 535,77 zł"
+          }
+        },
+        "isHidden": false,
+        "quantity": 1,
+        "singleQuantityPrice": {
+          "gross": {
+            "raw": 4349,
+            "formatted": "4 349 zł"
+          },
+          "net": {
+            "raw": 3535.77,
+            "formatted": "3 535,77 zł"
+          }
+        }
+      },
+      "isBuyable": false,
+      "producerName": "Samsung"
+    },
+    {
+      "isRecommended": false,
+      "objectType": "Dyski",
+      "images": [
+        {
+          "url": "https://static.komputronik.pl/product-picture/5/SSDMZ-V9P2T0CW-1.jpg"
+        }
+      ],
+      "uri": {
+        "url": "/product/822972/samsung-990-pro-heatsink-2tb.html"
+      },
+      "name": "Samsung 990 Pro Heatsink 2TB",
+      "id": 822972,
+      "productType": "produkt bazowy",
+      "itemVariant": "",
+      "affiliation": "komputronik.pl",
+      "currency": "PLN",
+      "freeShipping": "brak darmowej dostawy",
+      "allPromos": "",
+      "quantity": 1,
+      "additionalInfo": [
+        {
+          "name": "Produkt tymczasowo niedostępny.",
+          "type": "statusUnavailableAskForOrder",
+          "cta": {
+            "label": "Obecnie nie posiadamy tego produktu w naszych magazynach."
+          },
+          "isNameHighlighted": false
+        },
+        {
+          "name": "Darmowa dostawa",
+          "type": "freeShipping",
+          "isVisible": false,
+          "isNameHighlighted": false
+        }
+      ],
+      "hasLimitedSale": false,
+      "price": {
+        "hasDiscount": false,
+        "type": "gross",
+        "final": {
+          "gross": {
+            "raw": 2599,
+            "formatted": "2 599 zł"
+          },
+          "net": {
+            "raw": 2113.01,
+            "formatted": "2 113,01 zł"
+          }
+        },
+        "isHidden": false,
+        "quantity": 1,
+        "singleQuantityPrice": {
+          "gross": {
+            "raw": 2599,
+            "formatted": "2 599 zł"
+          },
+          "net": {
+            "raw": 2113.01,
+            "formatted": "2 113,01 zł"
+          }
+        }
+      },
+      "isBuyable": false,
+      "producerName": "Samsung"
+    },
+    {
+      "isRecommended": false,
+      "objectType": "Dyski",
+      "images": [
+        {
+          "url": "https://static.komputronik.pl/product-picture/5/SSDMZ-V9P4T0CW-1.jpg"
+        }
+      ],
+      "uri": {
+        "url": "/product/875160/dysk-samsung-990-pro-heatsink-4tb.html"
+      },
+      "name": "Samsung 990 Pro Heatsink 4TB",
+      "id": 875160,
+      "productType": "produkt bazowy",
+      "itemVariant": "",
+      "affiliation": "komputronik.pl",
+      "currency": "PLN",
+      "freeShipping": "brak darmowej dostawy",
+      "allPromos": "",
+      "quantity": 1,
+      "additionalInfo": [
+        {
+          "name": "Produkt tymczasowo niedostępny.",
+          "type": "statusUnavailableAskForOrder",
+          "cta": {
+            "label": "Obecnie nie posiadamy tego produktu w naszych magazynach."
+          },
+          "isNameHighlighted": false
+        },
+        {
+          "name": "Darmowa dostawa",
+          "type": "freeShipping",
+          "isVisible": false,
+          "isNameHighlighted": false
+        }
+      ],
+      "hasLimitedSale": false,
+      "price": {
+        "hasDiscount": false,
+        "type": "gross",
+        "final": {
+          "gross": {
+            "raw": 4399,
+            "formatted": "4 399 zł"
+          },
+          "net": {
+            "raw": 3576.42,
+            "formatted": "3 576,42 zł"
+          }
+        },
+        "isHidden": false,
+        "quantity": 1,
+        "singleQuantityPrice": {
+          "gross": {
+            "raw": 4399,
+            "formatted": "4 399 zł"
+          },
+          "net": {
+            "raw": 3576.42,
+            "formatted": "3 576,42 zł"
+          }
+        }
+      },
+      "isBuyable": false,
+      "producerName": "Samsung"
+    },
+    {
+      "isRecommended": false,
+      "objectType": "Dyski",
+      "images": [
+        {
+          "url": "https://static.komputronik.pl/product-picture/5/SSDMZ-V9P1T0CW-1.jpg"
+        }
+      ],
+      "uri": {
+        "url": "/product/822971/samsung-990-pro-heatsink-1tb.html"
+      },
+      "name": "Samsung 990 Pro Heatsink 1TB",
+      "id": 822971,
+      "productType": "produkt bazowy",
+      "itemVariant": "",
+      "affiliation": "komputronik.pl",
+      "currency": "PLN",
+      "freeShipping": "brak darmowej dostawy",
+      "allPromos": "",
+      "quantity": 1,
+      "additionalInfo": [
+        {
+          "name": "Produkt tymczasowo niedostępny.",
+          "type": "statusUnavailableAskForOrder",
+          "cta": {
+            "label": "Obecnie nie posiadamy tego produktu w naszych magazynach."
+          },
+          "isNameHighlighted": false
+        },
+        {
+          "name": "Darmowa dostawa",
+          "type": "freeShipping",
+          "isVisible": false,
+          "isNameHighlighted": false
+        }
+      ],
+      "hasLimitedSale": false,
+      "price": {
+        "hasDiscount": false,
+        "type": "gross",
+        "final": {
+          "gross": {
+            "raw": 1299,
+            "formatted": "1 299 zł"
+          },
+          "net": {
+            "raw": 1056.1,
+            "formatted": "1 056,10 zł"
+          }
+        },
+        "isHidden": false,
+        "quantity": 1,
+        "singleQuantityPrice": {
+          "gross": {
+            "raw": 1299,
+            "formatted": "1 299 zł"
+          },
+          "net": {
+            "raw": 1056.1,
+            "formatted": "1 056,10 zł"
+          }
+        }
+      },
+      "isBuyable": false,
+      "producerName": "Samsung"
+    },
+    {
+      "isRecommended": false,
+      "objectType": "RTV - Systemy audio",
+      "images": [
+        {
+          "url": "https://static.komputronik.pl/product-picture/5/RTVAUDIOSBAR79-1.jpg"
+        }
+      ],
+      "uri": {
+        "url": "/product/1015033/samsung-hw-q990h-en-11-1-4-kanalowy-hdmi-arc-2026-czarny.html"
+      },
+      "name": "Samsung HW-Q990H/EN 11.1.4-kanałowy, HDMI ARC 2026 Czarny",
+      "id": 1015033,
+      "productType": "produkt bazowy",
+      "itemVariant": "",
+      "affiliation": "komputronik.pl",
+      "currency": "PLN",
+      "freeShipping": "brak darmowej dostawy",
+      "allPromos": "",
+      "quantity": 1,
+      "additionalInfo": [
+        {
+          "name": "Produkt tymczasowo niedostępny.",
+          "type": "statusUnavailableAskForOrder",
+          "cta": {
+            "label": "Obecnie nie posiadamy tego produktu w naszych magazynach."
+          },
+          "isNameHighlighted": false
+        },
+        {
+          "name": "Darmowa dostawa",
+          "type": "freeShipping",
+          "isVisible": false,
+          "isNameHighlighted": false
+        }
+      ],
+      "hasLimitedSale": false,
+      "price": {
+        "hasDiscount": false,
+        "type": "gross",
+        "final": {
+          "gross": {
+            "raw": 3699,
+            "formatted": "3 699 zł"
+          },
+          "net": {
+            "raw": 3007.32,
+            "formatted": "3 007,32 zł"
+          }
+        },
+        "isHidden": false,
+        "quantity": 1,
+        "singleQuantityPrice": {
+          "gross": {
+            "raw": 3699,
+            "formatted": "3 699 zł"
+          },
+          "net": {
+            "raw": 3007.32,
+            "formatted": "3 007,32 zł"
+          }
+        }
+      },
+      "shortDescription": "Ilość kanałów 11.1.4 | Dolby Atmos | HDMIx1",
+      "isBuyable": false,
+      "producerName": "Samsung"
+    }
+  ]
+}

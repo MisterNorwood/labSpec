@@ -1,0 +1,210 @@
+{
+ "products": [
+  {
+   "id": 546274,
+   "name": "Seagate BarraCuda 2TB",
+   "isBuyable": true,
+   "uri": {
+    "url": "/product/546274/seagate-barracuda-2tb.html"
+   },
+   "images": [
+    {
+     "url": "https://static.komputronik.pl/product-picture/5/HDST2000DM008-1.jpg"
+    }
+   ],
+   "price": {
+    "hasDiscount": false,
+    "type": "gross",
+    "final": {
+     "gross": {
+      "raw": 679,
+      "formatted": "679 zł"
+     },
+     "net": {
+      "raw": 552.03,
+      "formatted": "552,03 zł"
+     }
+    },
+    "isHidden": false,
+    "quantity": 1,
+    "singleQuantityPrice": {
+     "gross": {
+      "raw": 679,
+      "formatted": "679 zł"
+     },
+     "net": {
+      "raw": 552.03,
+      "formatted": "552,03 zł"
+     }
+    }
+   }
+  },
+  {
+   "id": 1032990,
+   "name": "Seagate BarraCuda 2TB [oferta Outlet]",
+   "isBuyable": true,
+   "isOutlet": true,
+   "uri": {
+    "url": "/product/1032990/dysk-seagate-barracuda-2tb-oferta-outlet-.html"
+   },
+   "images": [
+    {
+     "url": "https://static.komputronik.pl/product-picture/5/HDST2000DM008_WYP4-1.jpg"
+    }
+   ],
+   "price": {
+    "hasDiscount": false,
+    "type": "gross",
+    "outletBase": {
+     "gross": {
+      "raw": 679,
+      "formatted": "679 zł"
+     },
+     "net": {
+      "raw": 552.03,
+      "formatted": "552,03 zł"
+     }
+    },
+    "final": {
+     "gross": {
+      "raw": 449.5,
+      "formatted": "449,50 zł"
+     },
+     "net": {
+      "raw": 365.45,
+      "formatted": "365,45 zł"
+     }
+    },
+    "isHidden": false,
+    "quantity": 1,
+    "singleQuantityPrice": {
+     "gross": {
+      "raw": 449.5,
+      "formatted": "449,50 zł"
+     },
+     "net": {
+      "raw": 365.45,
+      "formatted": "365,45 zł"
+     }
+    }
+   }
+  },
+  {
+   "id": 1013520,
+   "name": "Apple iPhone 13 128GB Północ ''odnowiony przez producenta''",
+   "isBuyable": true,
+   "uri": {
+    "url": "/product/1013520/apple-iphone-13-128gb-polnoc-cpo.html"
+   },
+   "images": [
+    {
+     "url": "https://static.komputronik.pl/product-picture/5/TELAPIP13128BLCPO-1.jpg"
+    }
+   ],
+   "price": {
+    "hasDiscount": false,
+    "type": "gross",
+    "final": {
+     "gross": {
+      "raw": 1999,
+      "formatted": "1 999 zł"
+     },
+     "net": {
+      "raw": 1625.2,
+      "formatted": "1 625,20 zł"
+     }
+    },
+    "isHidden": false,
+    "quantity": 1,
+    "singleQuantityPrice": {
+     "gross": {
+      "raw": 1999,
+      "formatted": "1 999 zł"
+     },
+     "net": {
+      "raw": 1625.2,
+      "formatted": "1 625,20 zł"
+     }
+    }
+   }
+  },
+  {
+   "id": 706764,
+   "name": "CorelDRAW Graphics Suite - odnowienie na rok",
+   "isBuyable": true,
+   "uri": {
+    "url": "/product/706764/coreldraw-graphics-suite-odnowienie-na-rok.html"
+   },
+   "images": [
+    {
+     "url": "https://static.komputronik.pl/product-picture/5/OPLCCDGSSUBREN11-1.jpg"
+    }
+   ],
+   "price": {
+    "hasDiscount": false,
+    "type": "gross",
+    "final": {
+     "gross": {
+      "raw": 1629,
+      "formatted": "1 629 zł"
+     },
+     "net": {
+      "raw": 1324.39,
+      "formatted": "1 324,39 zł"
+     }
+    },
+    "isHidden": false,
+    "quantity": 1,
+    "singleQuantityPrice": {
+     "gross": {
+      "raw": 1629,
+      "formatted": "1 629 zł"
+     },
+     "net": {
+      "raw": 1324.39,
+      "formatted": "1 324,39 zł"
+     }
+    }
+   }
+  },
+  {
+   "id": 1030886,
+   "name": "DELL 16 Plus - Ultra 9 288V | 16'' | Dotyk | 32GB | 1TB | Win11 | Niebieski [odnowiony]",
+   "isBuyable": true,
+   "uri": {
+    "url": "/product/1030886/laptop-dell-16-plus-ultra-9-288v-16-dotyk-32gb-1tb-win11-niebieski-odnowiony-.html"
+   },
+   "images": [
+    {
+     "url": "https://static.komputronik.pl/product-picture/5/LTI15DELDC9052BLU-1.jpg"
+    }
+   ],
+   "price": {
+    "hasDiscount": false,
+    "type": "gross",
+    "final": {
+     "gross": {
+      "raw": 4749,
+      "formatted": "4 749 zł"
+     },
+     "net": {
+      "raw": 3860.98,
+      "formatted": "3 860,98 zł"
+     }
+    },
+    "isHidden": false,
+    "quantity": 1,
+    "singleQuantityPrice": {
+     "gross": {
+      "raw": 4749,
+      "formatted": "4 749 zł"
+     },
+     "net": {
+      "raw": 3860.98,
+      "formatted": "3 860,98 zł"
+     }
+    }
+   }
+  }
+ ]
+}

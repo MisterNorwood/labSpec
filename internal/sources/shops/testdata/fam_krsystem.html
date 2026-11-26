@@ -1,0 +1,885 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1, user-scalable=no">
+<meta charset="utf-8">
+<title>KR System - Wyszukiwanie: dysk ssd</title>
+<meta name="Keywords" content="Wyszukiwanie: dysk ssd" />
+<meta name="Description" content="Wyszukiwanie: dysk ssd" />
+<link rel="stylesheet" href="tpl/krsystem/css/bootstrap.min.css">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css" rel="stylesheet">
+<link href="tpl/krsystem/css/style.css?j645hjhj5655b" rel="stylesheet" type="text/css">
+<link rel="shortcut icon" href="favicon.ico">
+</head>
+<body class="fade-out">
+<div class="main-kategorie-feader" style="width: 100%;height: 100%;background: black;opacity: 0.30;position: fixed;z-index: 1;display: none;cursor: pointer;">
+</div>
+<div class="main-kategorie-all container" style="max-height:100vh; overflow-y: auto; left:50vw;transform: translateX(-50%);background: rgba(255,255,255,.9);padding: 0 20px;padding-bottom: 40px;position: fixed;z-index: 1;display: none;">
+<div style="padding: 20px;text-align: center;">
+<div style="text-align: right;padding: 20px 0;">
+<div style="cursor: pointer;display: inline-block;" class="main-kategorie-zamknij"><img src="tpl/krsystem/img/modal-zamknij.png"
+width="27" height="27" alt=""> Zamknij</div>
+</div>
+<h1>Wybierz kategorię</h1>
+<div class="row">
+<div class="col-6 col-sm-3 col-md-2" onclick="location='laptopy-katid-1.html#start'">
+<div class="mainkat mainkat-laptopy"> </div>
+<div>Laptopy</div>
+</div>
+<div class="col-6 col-sm-3 col-md-2" onclick="location='komputery_gotowe-katid-327.html#start'">
+<div class="mainkat mainkat-komputery"> </div>
+<div>Komputery</div>
+</div>
+<div class="col-6 col-sm-3 col-md-2" onclick="location='podzespoly__akcesoria-katid-33.html#start'">
+<div class="mainkat mainkat-podzespoly"> </div>
+<div>Podzespoły</div>
+</div>
+<div class="col-6 col-sm-3 col-md-2" onclick="location='sieci-katid-94.html#start'">
+<div class="mainkat mainkat-sieci"> </div>
+<div>Sieci</div>
+</div>
+<div class="col-6 col-sm-3 col-md-2" onclick="location='konsole__gsm__gps-katid-23.html#start'">
+<div class="mainkat mainkat-telefony"> </div>
+<div>Telefony/GPS</div>
+</div>
+<div class="col-6 col-sm-3 col-md-2" onclick="location='rtv-katid-595.html#start'">
+<div class="mainkat mainkat-rtv"> </div>
+<div>RTV</div>
+</div>
+<div class="col-6 col-sm-3 col-md-2" onclick="location='drukarki__plotery__skanery-katid-31.html#start'">
+<div class="mainkat mainkat-drukarki"> </div>
+<div>Drukarki</div>
+</div>
+<div class="col-6 col-sm-3 col-md-2" onclick="location='oprogramowanie-katid-89.html#start'">
+<div class="mainkat mainkat-oprogramowanie"> </div>
+<div>Oprogramowanie</div>
+</div>
+<div class="col-6 col-sm-3 col-md-2" onclick="location='monitory-katid-910.html#start'">
+<div class="mainkat mainkat-monitory"> </div>
+<div>Monitory</div>
+</div>
+<div class="col-6 col-sm-3 col-md-2" onclick="location='aparaty__kamery-katid-88.html#start'">
+<div class="mainkat mainkat-aparaty"> </div>
+<div>Aparaty i kamery</div>
+</div>
+<div class="col-6 col-sm-3 col-md-2" onclick="location='uslugi-katid-106.html#start'">
+<div class="mainkat mainkat-uslugi"> </div>
+<div>Usługi</div>
+</div>
+<div class="col-6 col-sm-3 col-md-2" onclick="location='agd-katid-803.html#start'">
+<div class="mainkat mainkat-agd"> </div>
+<div>AGD</div>
+</div>
+<div class="col-6 col-sm-3 col-md-2" onclick="location='tablety-katid-806.html#start'">
+<div class="mainkat mainkat-tablety"> </div>
+<div>Tablety</div>
+</div>
+<div class="col-6 col-sm-3 col-md-2" onclick="location='art_biurowe__drukarki__eksploatacja-katid-623.html#start'">
+<div class="mainkat mainkat-biuro"> </div>
+<div>Biuro</div>
+</div>
+</div>
+</div>
+</div>
+<div id="header">
+<div class="container">
+<div class="row main opacity">
+<div class="col-md-12">
+<div class="row align-items-center">
+<div class="col-6 col-sm-6 col-md-3 col-lg-2">
+<a class="logo" href="index.html"><img src="tpl/krsystem/img/logo.png" alt="KR System - sklep internetowy"></a>
+</div>
+<div class="col-6 d-sm-none align-self-stretch">
+<div style="background: #3FBDE6;height: 100%;text-align: center;display: flex; ">
+<button class="toggle-mainmenu d-inline-block d-sm-none" style="width:100%">
+<i class="fa fa-bars"></i>
+MENU
+</button>
+</div>
+</div>
+<div class="col-sm-6 col-md-5 col-lg-6">
+<form action="index.php#start" method="get">
+<input class="" placeholder="Wpisz czego szukasz" id="" name="szukaj" value="dysk ssd" type=""><select class="select"
+id="wyszikiwanie" name="kat" style="vertical-align: middle;">
+<option label="Wszystkie" value="0" selected="selected">Wszystkie</option>
+<option label="Projektory i akcesoria" value="126">Projektory i akcesoria</option>
+<option label="Apple" value="1547">Apple</option>
+<option label="Elektronarzędzia " value="88">Elektronarzędzia </option>
+<option label="Laptopy" value="1">Laptopy</option>
+<option label="Komputery gotowe" value="327">Komputery gotowe</option>
+<option label="Konsole / GSM / GPS" value="23">Konsole / GSM / GPS</option>
+<option label="Podzespoły / akcesoria" value="33">Podzespoły / akcesoria</option>
+<option label="Sieci" value="94">Sieci</option>
+<option label="Oprogramowanie" value="89">Oprogramowanie</option>
+<option label="Art. biurowe / Drukarki / Eksploatacja" value="623">Art. biurowe / Drukarki / Eksploatacja</option>
+<option label="Drony" value="1489">Drony</option>
+<option label="Monitory" value="910">Monitory</option>
+<option label="MSI" value="1669">MSI</option>
+<option label="Urządzenia fiskalne" value="1482">Urządzenia fiskalne</option>
+<option label="Usługi" value="106">Usługi</option>
+<option label="RTV" value="595">RTV</option>
+<option label="TABLETY" value="806">TABLETY</option>
+<option label="Sterylizatory" value="1199">Sterylizatory</option>
+<option label="Pozostałe" value="1391">Pozostałe</option>
+<option label="Nintendo" value="1652">Nintendo</option>
+<option label="Xiaomi" value="1716">Xiaomi</option>
+<option label="Pojazdy Elektryczne" value="1755">Pojazdy Elektryczne</option>
+<option label="ROBOTYKA" value="1768">ROBOTYKA</option>
+</select><button class="button"> <i class="fa fa-search"></i> </button>
+<input type="hidden" name="go" value="szukanie" />
+</form>
+</div>
+<div class="col-sm-12 col-md-4">
+<div class="koszyk">
+<div class="koszykshow" >
+<i class="fa fa-shopping-basket"></i>
+<span
+class="ilosc ">0</span>
+<div class="koszykcontent shadow">
+<div>
+<h2 class="brak">Brak produktów w koszyku</h2>
+<h2 style="display: none;">Zawartość koszyka</h2>
+<table class="koszykzawartosc" style="display: none;">
+<tr>
+<td><button onclick="location='index.php?go=koszyk'">Pokaż koszyk</button></td>
+<td class="razem"><span class="razemvar">0</span> <small>zł</small></td>
+</tr>
+</table>
+</div>
+</div>
+<div class="koszykcontentadd"></div>
+</div>
+<div class="user">
+<a href="index.php?go=loginin" /><b>Zaloguj się</b></a><br>
+<a href="index.php?go=signin">Zarejestruj się</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="row navigation opacity">
+<button class="toggle-mainmenu d-none  d-sm-inline-block d-lg-none" style="margin-left: 15px">
+<i class="fa fa-bars"></i>
+MENU
+</button>
+<div id="mainmenu" class="col-lg-10 col-md-9 col-sm-8 text-center text-lg-left">
+<button class="toggle-mainmenu d-inline-block d-lg-none">
+<i class="fa fa-bars"></i>
+MENU
+</button>
+<ul class="text-left">
+<li class="selectable"><a href="laptopy-katid-1.html#start">Komputery</a>
+<div class="container">
+<div class="row shadow">
+<div class="col-lg-3">
+<h2><a href="http://www.krsystem.pl/laptopy-katid-1.html#his,szukaj=&go=search&kat=&grupa=1&kadid=1&szukaj=&dostepne=1&cena_z_1=&cena_z_2=&prodsort=&wyswietl=&page=&tryb=ajax&promocje=&pckonfig=&t=0.7345007618050264#start">LAPTOPY</a></h2>
+<ul>
+<li><a href="http://www.krsystem.pl/index.php?szukaj=&go=lapsearch&grupa=1&kadid=1&szukaj=&dostepne=1&cena_z_1=&cena_z_2=&c_var_1_w[]=10%60%60&c_var_1_w[]=11%60%60-12%60%60&prodsort=&wyswietl=&page=&tryb=&promocje=#start">10-12 cali - netbooki</a></li>
+<li><a href="http://www.krsystem.pl/index.php?szukaj=&go=lapsearch&grupa=1&kadid=1&szukaj=&dostepne=1&cena_z_1=&cena_z_2=&c_var_1_w[]=13%60%60-14%60%60&prodsort=&wyswietl=&page=&tryb=&promocje=#start">13-14  cali</a></li>
+<li><a href="http://www.krsystem.pl/index.php?szukaj=&go=lapsearch&grupa=1&kadid=1&szukaj=&dostepne=1&cena_z_1=&cena_z_2=&c_var_1_w[]=15%60%60-16%60%60&prodsort=&wyswietl=&page=&tryb=&promocje=#start">15-16 cali</a></li>
+<li><a href="http://www.krsystem.pl/index.php?szukaj=&go=lapsearch&grupa=1&kadid=1&szukaj=&dostepne=1&cena_z_1=&cena_z_2=&c_var_1_w[]=17%60%60-18%60%60&c_var_1_w[]=18%60%60-19%60%60&c_var_1_w[]=20%60%60-21%60%60&c_var_1_w[]=22%60%60-23%60%60&c_var_1_w[]=24%60%60-25%60%60&prodsort=&wyswietl=&page=&tryb=&promocje=#start">17 cali i większe</a></li>
+</ul>
+<h2><a href="http://www.krsystem.pl/index.php?szukaj=ultrabook&go=lapsearch&grupa=1&kadid=1&szukaj=ultrabook&dostepne=1&cena_z_1=&cena_z_2=&prodsort=&wyswietl=&page=1&tryb=&promocje=#start">ULTRABOOKI</a></h2>
+<ul>
+<li><a href="http://www.krsystem.pl/index.php?szukaj=ultrabook&go=lapsearch&grupa=1&kadid=1&szukaj=ultrabook&dostepne=1&cena_z_1=&cena_z_2=&c_var_1_w[]=11%60%60-12%60%60&prodsort=&wyswietl=&page=1&tryb=&promocje=#start">11-12 cali</a></li>
+<li><a href="http://www.krsystem.pl/index.php?szukaj=ultrabook&go=lapsearch&grupa=1&kadid=1&szukaj=ultrabook&dostepne=1&cena_z_1=&cena_z_2=&c_var_1_w[]=13%60%60-14%60%60&prodsort=&wyswietl=&page=1&tryb=&promocje=#start">13-14 cali</a></li>
+<li><a href="http://www.krsystem.pl/index.php?szukaj=ultrabook&go=lapsearch&grupa=1&kadid=1&szukaj=ultrabook&dostepne=1&cena_z_1=&cena_z_2=&c_var_1_w[]=15%60%60-16%60%60&prodsort=&wyswietl=&page=1&tryb=&promocje=#start">15-16 cali</a></li>
+</ul>
+</div>
+<div class="col-lg-3">
+<h2><a href="http://www.krsystem.pl/komputery_gotowe-katid-327.html#start">KOMPUTERY</a></h2>
+<ul>
+<li><a href="http://www.krsystem.pl/kr_system-katid-1403.html#start">Stacje Robocze</a></li>
+<li><a href="http://www.krsystem.pl/komputery_gotowe-katid-327.html#start">Stacjonarne</a></li>
+<li><a href="http://www.krsystem.pl/index.php?go=search&szukaj=oferta%3D22664%2C19594%2C22018%2C22016%2C22012%2C20534%2C220541%3DMini+PC&kat=0&dostepne=1&cena_z_1=&cena_z_2=&prodsort=&wyswietl=&page=&tryb=&promocje=#start">Mini PC</a></li>
+<li><a href="http://www.krsystem.pl/allinone-katid-1392.html#start">All in One</a></li>
+</ul>
+<h2>SERWERY</h2>
+<ul>
+<li><a href="http://www.krsystem.pl/dell-katid-1620.html#start#start">Serwery Dell</a></li>
+<li><a href="http://www.krsystem.pl/lenovo-katid-1406.html#start#start">Serwery Lenovo</a></li>
+</ul>
+</div>
+<div class="col-lg-3">
+<h2>TABLETY</h2>
+<ul>
+<li><a href="http://www.krsystem.pl/index.php?go=search&szukaj=&kat=&kadid=807&dostepne=1&cena_z_1=&cena_z_2=&prodsort=&wyswietl=&page=&tryb=&promocje=#start">iOS</a></li>
+<li><a href="http://www.krsystem.pl/index.php?go=search&szukaj=&kat=&kadid=806&dostepne=1&cena_z_1=&cena_z_2=&producent[]=1&producent[]=3&producent[]=10&producent[]=121&producent[]=49&producent[]=54&producent[]=6&producent[]=118&producent[]=154&producent[]=62&producent[]=15&producent[]=11&producent[]=151&prodsort=&wyswietl=&page=&tryb=&promocje=#start">Android</a></li>
+<li><a href="http://www.krsystem.pl/index.php?go=search&szukaj=windows+8&kat=806&kadid=806&dostepne=1&cena_z_1=&cena_z_2=&prodsort=&wyswietl=&page=1&tryb=&promocje=#start">Windows</a></li>
+<li><a href="http://www.krsystem.pl/index.php?go=search&szukaj=&kat=&kadid=889&dostepne=1&cena_z_1=&cena_z_2=&prodsort=&wyswietl=&page=&tryb=&promocje=#start">Czytniki ebooków</a></li>
+</ul>
+</div>
+<div class="col-lg-3 pull-right d-none d-lg-block" style="padding: 10px">
+<a href="https://www.krsystem.pl/promocja-outlet"><img src="tpl/krsystem/img/outlet10.jpg" width="200" height="120" alt=""></a>
+<br><br>
+<a href="konfigurator_pc.html"><img src="tpl/krsystem/img/konfigurator_pc.png" width="200" height="170" alt=""></a>
+</div>
+</div>
+</div>
+</li>
+<li class="selectable"><a href="komputery_gotowe-katid-327.html#start">Sprzęt Komputerowy</a>
+<div class="container">
+<div class="row shadow">
+<div class="col-lg-3">
+<h2>PODZESPOŁY</h2>
+<ul>
+<li><a href="http://www.krsystem.pl/procesory_amd-katid-35.html#start">Procesory AMD</a></li>
+<li><a href="http://www.krsystem.pl/procesory_intel-katid-34.html#start">Procesory INTEL</a></li>
+<li><a href="http://www.krsystem.pl/plyty_glowne_amd-katid-38.html#start">Płyty główne AMD</a></li>
+<li><a href="http://www.krsystem.pl/plyty_glowne_intel-katid-39.html#start">Płyty główne INTEL</a></li>
+<li><a href="http://www.krsystem.pl/karty_graficzne-katid-47.html#start">Karty graficzne</a></li>
+<li><a href="http://www.krsystem.pl/hdd__ssd-katid-44.html#start">HDD / SSD</a></li>
+<li><a href="http://www.krsystem.pl/pamieci-katid-37.html#start">Pamięci</a></li>
+<li><a href="http://www.krsystem.pl/napedy-katid-56.html#start">Napędy</a></li>
+<li><a href="http://www.krsystem.pl/zasilacze-katid-58.html#start">Zasilacze</a></li>
+<li><a href="http://www.krsystem.pl/obudowy-katid-57.html#start">Obudowy</a></li>
+<li><a href="http://www.krsystem.pl/podzespoly__akcesoria-katid-33.html#start">więcej</a></li>
+</ul>
+</div>
+<div class="col-lg-3">
+<h2>DRUKARKI</h2>
+<ul>
+<li><a href="http://www.krsystem.pl/atramentowe-katid-148.html#start">Atramentowe</a></li>
+<li><a href="http://www.krsystem.pl/laserowe-katid-149.html#start">Laserowe</a></li>
+<li><a href="http://www.krsystem.pl/urzadzenia_wielofunkcyjne-katid-321.html#start">Urządzenia wielofunkcyjne</a></li>
+<li><a href="http://www.krsystem.pl/skanery-katid-280.html#start">Skanery</a></li>
+</ul>
+<h2>Sieci</h2>
+<ul>
+<li><a href="http://www.krsystem.pl/routery_bezprzewodowe-katid-119.html#start">Routery bezprzewodowe</a></li>
+<li><a href="http://www.krsystem.pl/routery_przewodowe-katid-120.html#start">Routery przewodowe</a></li>
+<li><a href="http://www.krsystem.pl/acces_point-katid-121.html#start">Acces pointy</a></li>
+<li><a href="http://www.krsystem.pl/karty_sieciowe-katid-122.html#start">Karty sieciowe</a></li>
+<li><a href="http://www.krsystem.pl/sieci-katid-94.html#start">więcej</a></li>
+</ul>
+</div>
+<div class="col-lg-3">
+<h2><a href="http://www.krsystem.pl/index.php?szukaj=&go=search&grupa=2&kadid=910#start">MONITORY</a></h2>
+<ul>
+<li><a href="http://www.krsystem.pl/index.php?szukaj=&go=search&kat=910&grupa=2&kadid=910&szukaj=&dostepne=1&cena_z_1=&cena_z_2=&c_var_7_w[]=19%2C5+i+mniej&prodsort=&wyswietl=&page=1&tryb=&promocje=&pckonfig=&t=0.4062645973372856#start">19,5 cala i mniej</a></li>
+<li><a href="http://www.krsystem.pl/index.php?szukaj=&go=search&kat=910&grupa=2&kadid=910&szukaj=&dostepne=1&cena_z_1=&cena_z_2=&c_var_7_w[]=20-22%2C5&prodsort=&wyswietl=&page=1&tryb=&promocje=&pckonfig=&t=0.6547656511241585#start">20-22,5 cala</a></li>
+<li><a href="http://www.krsystem.pl/index.php?szukaj=&go=search&kat=910&grupa=2&kadid=910&szukaj=&dostepne=1&cena_z_1=&cena_z_2=&c_var_7_w[]=23-25%2C5&prodsort=&wyswietl=&page=1&tryb=&promocje=&pckonfig=&t=0.8973653042479931#start">23-25,5 cala</a></li>
+<li><a href="http://www.krsystem.pl/index.php?szukaj=&go=search&kat=910&grupa=2&kadid=910&szukaj=&dostepne=1&cena_z_1=&cena_z_2=&c_var_7_w[]=26-28&prodsort=&wyswietl=&page=1&tryb=&promocje=&pckonfig=&t=0.8811283750538276#start">26-28 cala</a></li>
+<li><a href="http://www.krsystem.pl/index.php?szukaj=&go=search&kat=910&grupa=2&kadid=910&szukaj=&dostepne=1&cena_z_1=&cena_z_2=&c_var_7_w[]=29-31%2C5&prodsort=&wyswietl=&page=1&tryb=&promocje=&pckonfig=&t=0.336988911118419#start">29-31,5 cala</a></li>
+<li><a href="http://www.krsystem.pl/index.php?szukaj=&go=search&kat=910&grupa=2&kadid=910&szukaj=&dostepne=1&cena_z_1=&cena_z_2=&c_var_7_w[]=32+i+wi%C4%99cej&prodsort=&wyswietl=&page=1&tryb=&promocje=&pckonfig=&t=0.8985672102356024#start">32 cala i więcej</a></li>
+<li><a href="http://www.krsystem.pl/kalibracja_oslony_i_akcesoria-katid-1629.html#start#start">Kalibracja, osłony i akcesoria</a></li>
+</ul>
+</div>
+<div class="col-lg-3 pull-right d-none d-lg-block" style="padding: 10px">
+<a href="https://www.krsystem.pl/promocja-outlet"><img src="tpl/krsystem/img/outlet10.jpg" width="200" height="120" alt=""></a>
+<br><br>
+<a href="konfigurator_pc.html"><img src="tpl/krsystem/img/konfigurator_pc.png" width="200" height="170" alt=""></a>
+</div>
+</div>
+</div>
+</li>
+<li class="selectable"><a href="oprogramowanie-katid-89.html#start">Oprogramowanie</a>
+<div class="container">
+<div class="row shadow">
+<div class="col-lg-3">
+<h2><a href="http://www.krsystem.pl/index.php?go=search&szukaj=&kat=&kadid=175&dostepne=1&cena_z_1=&cena_z_2=&prodsort=&wyswietl=&page=&tryb=&promocje=#start">Antywirusowe</a></h2>
+<h2><a href="http://www.krsystem.pl/index.php?go=search&szukaj=&kat=174&kadid=174&dostepne=1&cena_z_1=&cena_z_2=&prodsort=&wyswietl=&page=&tryb=&promocje=#start">Biurowe</a></h2>
+<h2><a href="http://www.krsystem.pl/index.php?go=search&szukaj=&kat=&kadid=179&dostepne=1&cena_z_1=&cena_z_2=&prodsort=&wyswietl=&page=&tryb=&promocje=#start">Mapy GPS</a></h2>
+<h2><a href="http://www.krsystem.pl/index.php?go=search&szukaj=&kat=&kadid=178&dostepne=1&cena_z_1=&cena_z_2=&prodsort=&wyswietl=&page=&tryb=&promocje=#start">Graficzne</a></h2>
+<h2><a href="http://www.krsystem.pl/index.php?go=search&szukaj=insert&kat=89&kadid=89&dostepne=1&cena_z_1=&cena_z_2=&prodsort=&wyswietl=&page=&tryb=&promocje=#start">Sprzedaż / księgowość</a></h2>
+<h2><a href="http://www.krsystem.pl/index.php?go=search&szukaj=&kat=&kadid=171&dostepne=1&cena_z_1=&cena_z_2=&prodsort=&wyswietl=&page=&tryb=&promocje=#start">Systemy Operacyjne</a></h2>
+</div>
+<div class="col-lg-3 pull-right d-none d-lg-block" style="padding: 10px">
+<a href="https://www.krsystem.pl/promocja-outlet"><img src="tpl/krsystem/img/outlet10.jpg" width="200" height="120" alt=""></a>
+<br><br>
+<a href="konfigurator_pc.html"><img src="tpl/krsystem/img/konfigurator_pc.png" width="200" height="170" alt=""></a>
+</div>
+</div>
+</div>
+</li>
+<li class="selectable"><a href="#">Apple</a>
+<div class="container">
+<div class="row shadow">
+<div class="col-lg-3">
+<h2><a href="http://www.krsystem.pl/laptopy_macbook-katid-1553.html#start#start">Laptopy MacBook</a></h2>
+<ul>
+<li><a href="http://www.krsystem.pl/macbook-katid-1549.html#start#start">MacBook</a></li>
+<li><a href="http://www.krsystem.pl/macbook_air-katid-1550.html#start#start">MacBook Air</a></li>
+<li><a href="http://www.krsystem.pl/macbook_pro-katid-1551.html#start#start">MacBook Pro</a></li>
+</ul>
+<h2><a href="http://www.krsystem.pl/komputery_mac-katid-1572.html#start#start">komputery Mac</a></h2>
+<ul>
+<li><a href="http://www.krsystem.pl/imac-katid-1552.html#start#start">iMac</a></li>
+<li><a href="http://www.krsystem.pl/imac_pro-katid-1677.html#start#start">iMac Pro</a></li>
+<li><a href="http://www.krsystem.pl/mac_pro-katid-1557.html#start#start">Mac Pro</a></li>
+<li><a href="http://www.krsystem.pl/mac_mini-katid-1558.html#start#start">Mac mini</a></li>
+</ul>
+<h2><a href="http://www.krsystem.pl/tablety_ipad-katid-1554.html#start#start">tablety iPad</a></h2>
+<ul>
+<li><a href="http://www.krsystem.pl/ipad_pro-katid-1560.html#start#start">iPad Pro</a></li>
+<li><a href="http://www.krsystem.pl/ipad-katid-1650.html#start#start">iPad</a></li>
+<li><a href="http://www.krsystem.pl/ipad_mini_4-katid-1562.html#start#start">iPad mini 4</a></li>
+</ul>
+</div>
+<div class="col-lg-3">
+<h2><a href="http://www.krsystem.pl/smartfony_iphone-katid-1555.html#start#start">smartfony Apple </a></h2>
+<ul>
+<li><a href="http://www.krsystem.pl/iphone_18_PRO_MAX-katid-1772.html#start#start">iPhone 18 PRO/MAX </a></li>
+<li><a href="http://www.krsystem.pl/iphone_8-katid-1679.html#start#start">iPhone 17 /PRO/MAX</a></li>
+<li><a href="http://www.krsystem.pl/iphone_7-katid-1618.html#start#start">iPhone 16 /PRO/MAX</a></li>
+<li><a href="http://www.krsystem.pl/iphone_6s-katid-1565.html#start#start">iPhone 15 /PRO/MAX</a></li>
+<li><a href="http://www.krsystem.pl/iphone_se-katid-1567.html#start#start">Apple iPhone SE</a></li>
+</ul>
+<h2><a href="http://www.krsystem.pl/smartwatche_watch-katid-1569.html#start#start">smartwatche Watch</a></h2>
+<ul>
+<li><a href="http://www.krsystem.pl/apple_watch_series_3-katid-1680.html#start#start">Apple Watch Series 3</a></li>
+<li><a href="http://www.krsystem.pl/apple_watch_nike-katid-1681.html#start#start">Apple Watch Nike+</a></li>
+<li><a href="http://www.krsystem.pl/apple_watch_series_1-katid-1682.html#start#start">Apple Watch Series 1</a></li>
+</ul>
+<h2><a href="http://www.krsystem.pl/odtwarzacze_tv-katid-1570.html#start#start">odtwarzacze TV</a></h2>
+<ul>
+<li><a href="http://www.krsystem.pl/apple_tv_4k-katid-1683.html#start#start">Apple TV 4K</a></li>
+<li><a href="http://www.krsystem.pl/apple_tv-katid-1684.html#start#start">Apple TV</a></li>
+</ul>
+</div>
+<div class="col-lg-3">
+<h2><a href="http://www.krsystem.pl/akcesoria_do_produktow_apple-katid-1556.html#start#start">akcesoria do produktów Apple</a></h2>
+<ul>
+<li><a href="http://www.krsystem.pl/laptopy_macbook-katid-1571.html#start#start">laptopy MacBook</a></li>
+<li><a href="http://www.krsystem.pl/komputery_mac-katid-1685.html#start#start">komputery Mac</a></li>
+<li><a href="http://www.krsystem.pl/tablety_ipad-katid-1686.html#start#start">tablety iPad</a></li>
+<li><a href="http://www.krsystem.pl/smartfony_iphone-katid-1687.html#start#start">smartfony iPhone</a></li>
+<li><a href="http://www.krsystem.pl/smartwatche_watch-katid-1688.html#start#start">smartwatche Watch</a></li>
+<li><a href="http://www.krsystem.pl/odtwarzacze_tv-katid-1689.html#start#start">odtwarzacze TV</a></li>
+</ul>
+</div>
+<div class="col-lg-3 pull-right d-none d-lg-block" style="padding: 10px">
+<a href="https://www.krsystem.pl/promocja-outlet"><img src="tpl/krsystem/img/outlet10.jpg" width="200" height="120" alt=""></a>
+<br><br>
+<a href="konfigurator_pc.html"><img src="tpl/krsystem/img/konfigurator_pc.png" width="200" height="170" alt=""></a>
+</div>
+</div>
+</div>
+</li>
+<li><a href="uslugi-katid-106.html#start">Usługi</a></li>
+<li class="selectable"><a href="uslugi-katid-1482.html#start">KASY FISKALNE</a>
+<div class="container">
+<div class="row shadow">
+<div class="col-lg-3">
+<h2><a href="http://www.krsystem.pl/kasy_fiskalne-katid-1573.html#start">Kasy fiskalne</a></h2>
+<ul>
+<li><a href="http://www.krsystem.pl/aclas-katid-1587.html#start">Aclas</a></li>
+<li><a href="http://www.krsystem.pl/elcom-katid-1630.html#start#start">Elcom</a></li>
+<li><a href="http://www.krsystem.pl/elzab-katid-1588.html#start">Elzab</a></li>
+<li><a href="http://www.krsystem.pl/farex-katid-1589.html#start">Farex</a></li>
+<li><a href="http://www.krsystem.pl/posnet-katid-1590.html#start">Posnet</a></li>
+</ul>
+<h2><a href="http://www.krsystem.pl/drukarki_fiskalne-katid-1574.html#start">Drukarki fiskalne</a></h2>
+<ul>
+<li><a href="http://www.krsystem.pl/elzab-katid-1584.html#start">Elzab</a></li>
+<li><a href="http://www.krsystem.pl/farex-katid-1585.html#start">Farex</a></li>
+<li><a href="http://www.krsystem.pl/posnet-katid-1586.html#start">Posnet</a></li>
+</ul>
+<h2><a href="http://www.krsystem.pl/drukarki_etykiet-katid-1601.html#start">Drukarki etykiet</a></h2>
+<ul>
+<li><a href="http://www.krsystem.pl/dymo-katid-1603.html#start#start">Dymo</a></li>
+<li><a href="http://www.krsystem.pl/zebra-katid-1604.html#start#start">Zebra</a></li>
+<li><a href="http://www.krsystem.pl/godex-katid-1617.html#start#start">Godex</a></li>
+</ul>
+</div>
+<div class="col-lg-3">
+<h2><a href="http://www.krsystem.pl/czytniki_kodow-katid-1576.html#start">Czytniki kodów</a></h2>
+<ul>
+<li><a href="http://www.krsystem.pl/aclas-katid-1596.html#start">Aclas</a></li>
+<li><a href="http://www.krsystem.pl/datalogic-katid-1597.html#start">Datalogic</a></li>
+<li><a href="http://www.krsystem.pl/motorola-katid-1598.html#start">Motorola</a></li>
+<li><a href="http://www.krsystem.pl/newland-katid-1612.html#start#start">Newland</a></li>
+<li><a href="http://www.krsystem.pl/zebex-katid-1605.html#start#start">Zebex</a></li>
+<li><a href="http://www.krsystem.pl/zebex-katid-1627.html#start#start">Symbol</a></li>
+</ul>
+<h2><a href="http://www.krsystem.pl/wagi-katid-1577.html#start">Wagi</a></h2>
+<ul>
+<li><a href="http://www.krsystem.pl/aclas-katid-1600.html#start">Aclas</a></li>
+<li><a href="##start">Elzab</a></li>
+<li><a href="##start">Posnet</a></li>
+</ul>
+<h2><a href="http://www.krsystem.pl/szuflady-katid-1575.html#start">Szuflady</a></h2>
+<ul>
+<li><a href="http://www.krsystem.pl/aclas-katid-1592.html#start">Aclas</a></li>
+<li><a href="http://www.krsystem.pl/elzab-katid-1591.html#start">Elzab</a></li>
+<li><a href="http://www.krsystem.pl/farex-katid-1593.html#start">Farex</a></li>
+<li><a href="http://www.krsystem.pl/posnet-katid-1594.html#start">Posnet</a></li>
+</ul>
+</div>
+<div class="col-md-6 pull-right d-none d-lg-block kasy-fiskalne">
+<div>
+<h3>Najtańsze kasy fiskalne oraz&nbsp;drukarki fiskalne</h3>
+<ul>
+<li>Pomagamy w uzyskaniu zwrotu z Urzędu Skarbowego.</li>
+<li>Fiskalizacja i szkolenie gratis.</li>
+<li>Dostawa do klienta gratis.</li>
+</ul>
+<p>Masz wątpliwości? Zadzwoń:</p>
+<h3 class="likeh3">
+<img width="12" height="20" alt="" src="tpl/krsystem/img/telefon.png">
+12 633 33 45
+</h3>
+</div>
+</div>
+</div>
+</div>
+</li>
+<li><a href="kontakt.html">Kontakt</a></li>
+</ul>
+</div>
+<div class="col-lg-2 col-md-3 col-sm-4 telefon">
+<a href="tel:+48126333345">
+<img src="tpl/krsystem/img/telefon.png" width="12" height="20" alt="">
+12 633 33 45</a>
+</div>
+</div>
+</div>
+</div>
+<div class="container opacity">
+<div class="row">
+<div class="col-md-12 mybreadcrumb d-none d-md-block">
+<ul class="span12"><li class="home"><a href="index.html">&nbsp;</a></li><li class="last">Wyszukiwanie: dysk ssd</li></ul>
+</div>
+</div>
+</div>
+<div class="container produkt-list">
+<div class="row">
+<div class="col-lg-3 sidebar">
+<div class="naglowek " id="naglowek-size">
+<h1>Wyszukiwanie:<br>dysk ssd</h1>
+</div>
+<div class="naglowek " style="margin: 0px -15px">
+<div class="pointer filtry-switch">
+<i class="fa fa-filter" aria-hidden="true"></i>
+<span class="filtry-switch-item show">Pokaż więcej filtrów</span>
+<span class="filtry-switch-item">Ukryj filtry</span>
+</div>
+</div>
+<div class="filtry filtry-res">
+<form action="index.php" id="katwyszukiwanie" method="post" enctype="multipart/form-data">
+<div id="prodsearch"><input type="hidden" name="go" value="search"><input type="hidden" id="ajaxpager" value="1"><input type="hidden" name="szukaj" value="dysk ssd"><input type="hidden" name="kat" value="0">
+<div  style="clear: both;">
+<input id="dostepne" name="dostepne"  checked="checked"   value="1"  class="css-checkbox"   type="checkbox"><label class="css-label"  for="dostepne">Tylko dostępne</label>
+</div>
+<div >
+<input id="hity" name="hity"   value="1"  class="css-checkhit"   type="checkbox"><label class="css-labelhit"  for="hity" style="color: #FA412F">Tylko HIT</label>
+</div><input type="hidden" name="cena_z_1" 6 value="" />
+<input type="hidden" name="cena_z_2" 6 value="" />
+</div>
+<input type="hidden" name="prodsort" id="prodsort">
+<input type="hidden" name="wyswietl" id="wyswietlilosc">
+<input type="hidden" name="page" id="searchpage" value="1">
+<input type="hidden" name="tryb" id="searchtryb">
+<input type="hidden" name="promocje" id="promocje" value="">
+<input type="hidden" name="pckonfig" id="pckonfig" value="">
+<input type="hidden" name="t" id="t" value="1793232718">
+</form>
+</div>
+</div>
+<div class="col-lg-9 main">
+<div id="prodlist">
+<div class="row sortbox">
+<div class="col-md-4">
+<span>Sortuj:</span>
+<select name="sortowanie"    id="sortowanie"  size="1">
+<option  value="cenaros">Cena rosnąco </option>
+<option  value="cenamal">Cena malejąco </option>
+<option  value="promocje">Promocje </option>
+</select>
+</div>
+<div class="col-md-4">
+<span>Pokaż:</span>
+<span id="wyswietl"><a class="selected" rel="10" href="index.php?go=iloschanege&var=10">10</a>
+<a rel="50" class="" href="index.php?go=iloschanege&var=50">50</a>
+<a rel="100" class="" href="index.php?go=iloschanege&var=100">100</a></span>
+</div>
+<div class="col-md-4 pull-right cmspager">
+<ul><li class="prev"><a  rel="" href="index.php?go=search&szukaj=dysk ssd&kat=0&dostepne=1&pa=1&sr=">&nbsp;</a></li><li class="ashow"><span>1</span></li><li class="ashow"><a  rel="2" href="index.php?go=search&szukaj=dysk ssd&kat=0&dostepne=1&pa=1&sr=2">2</a></li><li class="ashow"><a  rel="3" href="index.php?go=search&szukaj=dysk ssd&kat=0&dostepne=1&pa=1&sr=3">3</a></li><li><a  rel="4" href="index.php?go=search&szukaj=dysk ssd&kat=0&dostepne=1&pa=1&sr=4">4</a></li><li><a  rel="5" href="index.php?go=search&szukaj=dysk ssd&kat=0&dostepne=1&pa=1&sr=5">5</a></li><li><a  rel="6" href="index.php?go=search&szukaj=dysk ssd&kat=0&dostepne=1&pa=1&sr=6">6</a></li><li><a  rel="7" href="index.php?go=search&szukaj=dysk ssd&kat=0&dostepne=1&pa=1&sr=7">7</a></li><li class="next"><a  rel="2" href="index.php?go=search&szukaj=dysk ssd&kat=0&dostepne=1&pa=1&sr=2">&nbsp;</a></li><li class="nextnext"><a  rel="7" href="7">&nbsp;</a></li></ul>					</div>
+</div>
+<div class="product-horizontal" style="padding: 0">
+<div style="clear:both;display: flex" class="product-med align-items-center row ">
+<div class="col-md-2">
+<div title="Apacer Dysk SSD AST280 120GB M.2 SATA 500/470 MB/s" class="prodimg" style="background-image: url('inc/cms_img.php?img=../gfx/sklep/PR_054471/_ap120gast2801.jpg&amp;w=200');">
+<a href="apacer_dysk_ssd_ast280_120gb_m.2_sata_500470_mbs-item-54471.html" ></a>
+</div>
+</div>
+<div class="col-sm-8 col-md-7">
+<h2 class="prodmed-h2">Apacer Dysk SSD AST280 120GB M.2 SATA 500/470 MB/s</h2>
+</div>
+<div class="col-sm-4  col-md-3 text-center">
+<div class="cena">
+<a href="apacer_dysk_ssd_ast280_120gb_m.2_sata_500470_mbs-item-54471.html" >
+125,<small>96 zł</small></a>
+<button rel="54471" class="dokoszyka">Dodaj do koszyka</button>
+</div>
+</div>
+</div>
+<div style="clear:both;display: flex" class="product-med align-items-center row ">
+<div class="col-md-2">
+<div title="Dysk SSD Afox - 240GB Intel QLC 560 MB/s " class="prodimg" style="background-image: url('inc/cms_img.php?img=../gfx/sklep/PR_066779/66779.jpg&amp;w=200');">
+<a href="dysk_ssd_afox__240gb_intel_qlc_560_mbs-item-66779.html" ></a>
+</div>
+</div>
+<div class="col-sm-8 col-md-7">
+<h2 class="prodmed-h2">Dysk SSD Afox - 240GB Intel QLC 560 MB/s </h2>
+</div>
+<div class="col-sm-4  col-md-3 text-center">
+<div class="cena">
+<a href="dysk_ssd_afox__240gb_intel_qlc_560_mbs-item-66779.html" >
+204,<small>84 zł</small></a>
+<button rel="66779" class="dokoszyka">Dodaj do koszyka</button>
+</div>
+</div>
+</div>
+<div style="clear:both;display: flex" class="product-med align-items-center row ">
+<div class="col-md-2">
+<div title="SILICON POWER Dysk SSD P34A60 256GB M.2 PCIe Gen3 x4 NVMe 2200/1600 MB/s" class="prodimg" style="background-image: url('inc/cms_img.php?img=../gfx/sklep/PR_062782/62782_sp256gbp34a60m28.jpg&amp;w=200');">
+<a href="silicon_power_dysk_ssd_p34a60_256gb_m.2_pcie_gen3_x4_nvme_2200-item-62782.html" ></a>
+</div>
+</div>
+<div class="col-sm-8 col-md-7">
+<h2 class="prodmed-h2">SILICON POWER Dysk SSD P34A60 256GB M.2 PCIe Gen3 x4 NVMe 2200/1600 MB/s</h2>
+</div>
+<div class="col-sm-4  col-md-3 text-center">
+<div class="cena">
+<a href="silicon_power_dysk_ssd_p34a60_256gb_m.2_pcie_gen3_x4_nvme_2200-item-62782.html" >
+249,<small>78 zł</small></a>
+<button rel="62782" class="dokoszyka">Dodaj do koszyka</button>
+</div>
+</div>
+</div>
+<div style="clear:both;display: flex" class="product-med align-items-center row ">
+<div class="col-md-2">
+<div title="Dysk SSD Apacer AS350X 512GB SATA3 2,5&quot; (560/540 MB/s) 7mm, TLC" class="prodimg" style="background-image: url('inc/cms_img.php?img=../gfx/sklep/PR_066876/PAAESS051220.jpg&amp;w=200');">
+<a href="dysk_ssd_apacer_as350x_512gb_sata3_25_560540_mbs_7mm_tlc-item-66876.html" ></a>
+</div>
+</div>
+<div class="col-sm-8 col-md-7">
+<h2 class="prodmed-h2">Dysk SSD Apacer AS350X 512GB SATA3 2,5&quot; (560/540 MB/s) 7mm, TLC</h2>
+</div>
+<div class="col-sm-4  col-md-3 text-center">
+<div class="cena">
+<a href="dysk_ssd_apacer_as350x_512gb_sata3_25_560540_mbs_7mm_tlc-item-66876.html" >
+332,<small>22 zł</small></a>
+<button rel="66876" class="dokoszyka">Dodaj do koszyka</button>
+</div>
+</div>
+</div>
+<div style="clear:both;display: flex" class="product-med align-items-center row ">
+<div class="col-md-2">
+<div title="Dysk SSD 512GB P220 550/500MB/s SATA III 2.5 cala" class="prodimg" style="background-image: url('inc/cms_img.php?img=../gfx/sklep/PR_069429/69429.jpg&amp;w=200');">
+<a href="dysk_ssd_512gb_p220_550500mbs_sata_iii_2.5_cala-item-69429.html" ></a>
+</div>
+</div>
+<div class="col-sm-8 col-md-7">
+<h2 class="prodmed-h2">Dysk SSD 512GB P220 550/500MB/s SATA III 2.5 cala</h2>
+</div>
+<div class="col-sm-4  col-md-3 text-center">
+<div class="cena">
+<a href="dysk_ssd_512gb_p220_550500mbs_sata_iii_2.5_cala-item-69429.html" >
+367,<small>83 zł</small></a>
+<button rel="69429" class="dokoszyka">Dodaj do koszyka</button>
+</div>
+</div>
+</div>
+<div style="clear:both;display: flex" class="product-med align-items-center row ">
+<div class="col-md-2">
+<div title="Silicon Power Dysk SSD Ace A55 512GB 2.5&#039;&#039;, SATA3 6GB/s, 560/530 MB/s, 3D NAND" class="prodimg" style="background-image: url('inc/cms_img.php?img=../gfx/sklep/PR_057429/C2779178.jpg&amp;w=200');">
+<a href="silicon_power_dysk_ssd_ace_a55_512gb_2.5_sata3_6gbs_560530_mbs-item-57429.html" ></a>
+</div>
+</div>
+<div class="col-sm-8 col-md-7">
+<h2 class="prodmed-h2">Silicon Power Dysk SSD Ace A55 512GB 2.5&#039;&#039;, SATA3 6GB/s, 560/530 MB/s, 3D NAND</h2>
+</div>
+<div class="col-sm-4  col-md-3 text-center">
+<div class="cena">
+<a href="silicon_power_dysk_ssd_ace_a55_512gb_2.5_sata3_6gbs_560530_mbs-item-57429.html" >
+376,<small>12 zł</small></a>
+<button rel="57429" class="dokoszyka">Dodaj do koszyka</button>
+</div>
+</div>
+</div>
+<div style="clear:both;display: flex" class="product-med align-items-center row ">
+<div class="col-md-2">
+<div title="Dysk SSD UD90 250GB PCIe M.2 2280 NVMe Gen 4x4 5000/4800 MB/s " class="prodimg" style="background-image: url('inc/cms_img.php?img=../gfx/sklep/PR_069438/69438.jpg&amp;w=200');">
+<a href="dysk_ssd_ud90_250gb_pcie_m.2_2280_nvme_gen_4x4_50004800_mbs-item-69438.html" ></a>
+</div>
+</div>
+<div class="col-sm-8 col-md-7">
+<h2 class="prodmed-h2">Dysk SSD UD90 250GB PCIe M.2 2280 NVMe Gen 4x4 5000/4800 MB/s </h2>
+</div>
+<div class="col-sm-4  col-md-3 text-center">
+<div class="cena">
+<a href="dysk_ssd_ud90_250gb_pcie_m.2_2280_nvme_gen_4x4_50004800_mbs-item-69438.html" >
+386,<small>92 zł</small></a>
+<button rel="69438" class="dokoszyka">Dodaj do koszyka</button>
+</div>
+</div>
+</div>
+<div style="clear:both;display: flex" class="product-med align-items-center row ">
+<div class="col-md-2">
+<div title="SILICON POWER Dysk SSD P34A60 512GB M.2 PCIe Gen3 x4 NVMe 2200/1600 MB/s" class="prodimg" style="background-image: url('inc/cms_img.php?img=../gfx/sklep/PR_062781/62781_sp512gbp34a60m28.jpg&amp;w=200');">
+<a href="silicon_power_dysk_ssd_p34a60_512gb_m.2_pcie_gen3_x4_nvme_2200-item-62781.html" ></a>
+</div>
+</div>
+<div class="col-sm-8 col-md-7">
+<h2 class="prodmed-h2">SILICON POWER Dysk SSD P34A60 512GB M.2 PCIe Gen3 x4 NVMe 2200/1600 MB/s</h2>
+</div>
+<div class="col-sm-4  col-md-3 text-center">
+<div class="cena">
+<a href="silicon_power_dysk_ssd_p34a60_512gb_m.2_pcie_gen3_x4_nvme_2200-item-62781.html" >
+399,<small>87 zł</small></a>
+<button rel="62781" class="dokoszyka">Dodaj do koszyka</button>
+</div>
+</div>
+</div>
+<div style="clear:both;display: flex" class="product-med align-items-center row ">
+<div class="col-md-2">
+<div title="ADATA Dysk SSD Legend 900 512GB PCIe 4x4 6.2/2.3 GB/s M2" class="prodimg" style="background-image: url('inc/cms_img.php?img=../gfx/sklep/PR_071996/71996.jpg&amp;w=200');">
+<a href="adata_dysk_ssd_legend_900_512gb_pcie_4x4_6.22.3_gbs_m2-item-71996.html" ></a>
+</div>
+</div>
+<div class="col-sm-8 col-md-7">
+<h2 class="prodmed-h2">ADATA Dysk SSD Legend 900 512GB PCIe 4x4 6.2/2.3 GB/s M2</h2>
+</div>
+<div class="col-sm-4  col-md-3 text-center">
+<div class="cena">
+<a href="adata_dysk_ssd_legend_900_512gb_pcie_4x4_6.22.3_gbs_m2-item-71996.html" >
+490,<small>82 zł</small></a>
+<button rel="71996" class="dokoszyka">Dodaj do koszyka</button>
+</div>
+</div>
+</div>
+<div style="clear:both;display: flex" class="product-med align-items-center row ">
+<div class="col-md-2">
+<div title="Patriot Dysk SSD 500GB Viper P400 Lite 3500/2400MB/s PCIe M.2 Gen 4x4 NVMe1.4" class="prodimg" style="background-image: url('inc/cms_img.php?img=../gfx/sklep/PR_072007/72007.jpg&amp;w=200');">
+<a href="patriot_dysk_ssd_500gb_viper_p400_lite_35002400mbs_pcie_m.2_ge-item-72007.html" ></a>
+</div>
+</div>
+<div class="col-sm-8 col-md-7">
+<h2 class="prodmed-h2">Patriot Dysk SSD 500GB Viper P400 Lite 3500/2400MB/s PCIe M.2 Gen 4x4 NVMe1.4</h2>
+</div>
+<div class="col-sm-4  col-md-3 text-center">
+<div class="cena">
+<a href="patriot_dysk_ssd_500gb_viper_p400_lite_35002400mbs_pcie_m.2_ge-item-72007.html" >
+493,<small>59 zł</small></a>
+<button rel="72007" class="dokoszyka">Dodaj do koszyka</button>
+</div>
+</div>
+</div>
+</div>
+<div class="row sortbox  sortbox-down">
+<div class="col-md-8 pull-right cmspager">
+<ul><li class="prev"><a  rel="" href="index.php?go=search&szukaj=dysk ssd&kat=0&dostepne=1&pa=1&sr=">&nbsp;</a></li><li class="ashow"><span>1</span></li><li class="ashow"><a  rel="2" href="index.php?go=search&szukaj=dysk ssd&kat=0&dostepne=1&pa=1&sr=2">2</a></li><li class="ashow"><a  rel="3" href="index.php?go=search&szukaj=dysk ssd&kat=0&dostepne=1&pa=1&sr=3">3</a></li><li><a  rel="4" href="index.php?go=search&szukaj=dysk ssd&kat=0&dostepne=1&pa=1&sr=4">4</a></li><li><a  rel="5" href="index.php?go=search&szukaj=dysk ssd&kat=0&dostepne=1&pa=1&sr=5">5</a></li><li><a  rel="6" href="index.php?go=search&szukaj=dysk ssd&kat=0&dostepne=1&pa=1&sr=6">6</a></li><li><a  rel="7" href="index.php?go=search&szukaj=dysk ssd&kat=0&dostepne=1&pa=1&sr=7">7</a></li><li class="next"><a  rel="2" href="index.php?go=search&szukaj=dysk ssd&kat=0&dostepne=1&pa=1&sr=2">&nbsp;</a></li><li class="nextnext"><a  rel="7" href="7">&nbsp;</a></li></ul>					</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="container promocje" style="margin-top: 15px">
+<div class="row">
+<div class="col-sm-6 col-lg-3" onclick="location='https://www.krsystem.pl/promocja-promo'">
+<div class="promocja-sml" style="width: 100%">
+<div class="verticalalign"><a href="https://www.krsystem.pl/promocja-promo">
+<h2>Promocja</h2>
+<div class="element"></div>
+</a></div>
+</div>
+</div>
+<div class="col-sm-6 col-lg-3">
+<div class="product-sml">
+<a href="kasa_fiskalna_farex_online_pro_300_lanwifi__trminal_platniczy-item-81222.html">
+<div title="KASA FISKALNA FAREX ONline PRO 300 LAN/WiFi + Trminal płatniczy" class="prodimg" style="background-image: url(inc/cms_img.php?img=../gfx/sklep/PR_081222/_terminalepCEatniczeikasafarex.png&amp;w=200)"></div>
+<h2>KASA FISKALNA FAREX ONline PRO 300 LAN/WiFi + Trminal płatniczy</h2>
+<div class="cena">999,<small>00 zł</small></div>
+<div class="gradient"></div>
+</a>
+</div>
+</div>
+<div class="col-sm-6 col-lg-2">
+<div class="product-sml">
+<a href="g.skill_aegis_pamiec_ddr4_16gb_3000mhz_cl16_1.35v_xmp_2.0-item-61224.html">
+<div title="G.Skill Aegis Pamięć DDR4 16GB 3000MHz CL16 1.35V XMP 2.0" class="prodimg" style="background-image: url(inc/cms_img.php?img=../gfx/sklep/PR_061224/_f43000c16s16gisb.png&amp;w=200)"></div>
+<h2>G.Skill Aegis Pamięć DDR4 16GB 3000MHz CL16 1.35V XMP 2.0</h2>
+<div class="cena">616,<small>23 zł</small></div>
+<div class="gradient"></div>
+</a>
+</div>
+</div>
+<div class="col-sm-6 col-lg-2">
+<div class="product-sml">
+<a href="kasa_fiskalna_farex_online_pro_300_lanwifi_fiskalizacja_i_szko-item-62246.html">
+<div title="KASA FISKALNA FAREX ONline PRO 300 LAN/WiFi FISKALIZACJA I SZKOLENIE GRATIS!!! " class="prodimg" style="background-image: url(inc/cms_img.php?img=../gfx/sklep/PR_062246/_farexpro300.jpg&amp;w=200)"></div>
+<h2>KASA FISKALNA FAREX ONline PRO 300 LAN/WiFi FISKALIZACJA I SZKOLENIE GRATIS!!! </h2>
+<div class="cena">1 449,<small>00 zł</small></div>
+<div class="gradient"></div>
+</a>
+</div>
+</div>
+<div class="col-sm-6 col-lg-2">
+<div class="product-sml">
+<a href="kasa_fiskalna_elzab_k10_online_btgprs_popielata__fiskalizacja_-item-63547.html">
+<div title="KASA FISKALNA ELZAB K10 ONLINE BT/GPRS popielata - Fiskalizacja i szkolenie gratis! " class="prodimg" style="background-image: url(inc/cms_img.php?img=../gfx/sklep/PR_063547/_k10popielata.jpg&amp;w=200)"></div>
+<h2>KASA FISKALNA ELZAB K10 ONLINE BT/GPRS popielata - Fiskalizacja i szkolenie gratis! </h2>
+<div class="cena">1 899,<small>00 zł</small></div>
+<div class="gradient"></div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<div id="footer">
+<div class="container">
+<div class="row">
+<div class="col-md-7">
+<h1>Informacje</h1>
+<div class="row">
+<div class="col-md-4">
+<ul>
+<li><a href="regulamin_sklepu.html" class="main">Regulamin sklepu</a></li>
+<li><a href="kgo.html" class="main">KGO</a></li>
+<li>O KR System</li>
+<li><a href="polityka_cookies_polityka_prywatnosci.html" class="main">Polityka Prywatności</a></li>
+</ul>
+</div>
+<div class="col-md-4">
+<ul>
+<li><a href="index.php?go=mobile" class="main">Aplikacje mobilne</a></li>
+<li><a href="raty.html" class="main">Zakupy na raty</a></li>
+<li><a href="eflleasing.html" class="main">Zakupy w leasingu</a></li>
+<li><a href="zapytanie_ofertowe.html">Zapytania ofertowe</a></li>
+<li><a href="koszty_wysylki.html" class="main">Koszty transportu</a></li>
+</ul>
+</div>
+<div class="col-md-4">
+<ul>
+<li><a href="index.php?go=loginin" />Panel klienta</a></li>
+<li><a href="http://allegro.pl/listing/user/listing.php?us_id=22601130" class="main">Oferta Allegro</a></li>
+<li><a href="index.php?go=reklamacje">Reklamacje i zwroty</a></li>
+<li><a href="kontakt.html" class="main">Kontakt</a></li>
+</ul>
+</div>
+<div class="col-md-2">&nbsp;</div>
+</div>
+</div>
+<div class="col-md-5">
+<h2>Newsletter</h2>
+<p>Chcesz otrzymywać na adres e-mail informacje o nowościach, zapowiedziach, promocjach? Zamów bezpłatny
+newsletter!</p>
+<form action="">
+<input type="" placeholder="Twój adres e-mail" />
+<button>&nbsp;</button>
+</form>
+</div>
+</div>
+</div>
+<div style="border-top: 1px solid #EFECEA;margin-bottom: 20px"></div>
+<div class="container">
+<div class="row">
+<div class="col-md-2">
+<a class="logo" href="index.html"><img src="tpl/krsystem/img/logo.png" width="125" height="40" alt=""></a>
+</div>
+<div class="col-md-5">
+<div class="row">
+<div class="col-md-12 telefon">
+<img src="tpl/krsystem/img/telefon.png" width="12" height="20" alt="">
+<div style="margin-top: -30px;margin-left: 20px"><a style="color:inherit" href="tel:+48600763712"><small>600 763 712</small></a><br>
+<a style="color:inherit" href="tel:+48126333345">12 633 33 45</a></div>
+<div class="row">
+<div class="col-6">
+<p>e-mail: <a href="mailto:biuro@krsystem.pl">biuro@krsystem.pl</a><br>
+gg: <a href="gg:9284987">9284987</a></p>
+</div>
+<div class="col-6">
+<p><a style="color:inherit" href="https://maps.app.goo.gl/Tp1HqY3Xx2GhZ1bf9">Ul. Czarnowiejska 9/Lu 1<br>
+31-126 Kraków</a></p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-5">
+<div class="row">
+<div class="col-6">
+<table cellpadding="0" cellspacing="0">
+<tr>
+<td><img src="tpl/krsystem/img/zegar.png" width="21" height="21" alt=""></td>
+<td>PN-PT</td>
+<td>10:00 - 18:00</td>
+</tr>
+</table>
+</div>
+<div class="col-6">
+<a href="https://ewniosek.credit-agricole.pl/eWniosek/procedure.jsp?PARAM_TYPE=RAT&PARAM_PROFILE=PSP0860599"
+class="window"><img src="https://ewniosek.credit-agricole.pl/eWniosek/res/CA_grafika/raty_120x44_duckblue.png"
+alt="">
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="footer2" class="container" style="margin: 20px auto">
+<div class="row">
+<div class="col-md-5 stopka">
+<img src="tpl/krsystem/img/platnosc.png" width="323" height="89" alt="">
+<div> <b>Wszelkie prawa zastrzeżone 2023 &copy; KR System</b><br />
+Realizacja: <a title="Tworzenie stron www,  Projektowanie stron internetowych, CMS, Zarządzanie Treścią." target="_blank"
+href="https://www.magnis.pl">magnis.pl</a></div>
+</div>
+<div class="col-md-7">
+<img class="eu" src="tpl/krsystem/img/unia2.png" width="540" height="74" alt="">
+<div style="border-bottom: 1px solid #B9B9B9;border-top: 1px solid #B9B9B9;text-align: center;padding: 3px;margin: 5px 0;font-size: 12px">
+&#8222;Dotacje na innowacje &#8211; Inwestujemy w waszą przyszłość&#8221;
+</div>
+</div>
+</div>
+</div>
+<div id="facebook_div">
+<div class="fb_btn"><i class="fa fa-facebook"></i></div>
+<div class="fb_container">
+<div><div id="fb-root"></div>
+<fb:like-box href="https://facebook.com/Kr-System-sklep-komputerowy-104190811384893/" width="295" show_faces="true" border_color="" stream="false" header="true"></fb:like-box>
+</div>
+</div>
+</div>
+<div id="cook_cover"></div>
+<div id="cook">
+<div>
+<div id="cook_msg">Używamy
+cookies i podobnych technologii m.in. w celach: sprzedaży, reklamy, statystyk. Korzystanie z&nbsp;witryny bez zmiany
+ustawień Twojej przeglądarki oznacza, że&nbsp;będą one umieszczane w&nbsp;Twoim urządzeniu końcowym. Pamiętaj, że zawsze
+możesz zmienić te&nbsp;ustawienia. Szczegóły znajdziesz w&nbsp;<a href="polityka_cookies_polityka_prywatnosci.html"><u>Polityce
+Prywatności</u></a>.
+</div>
+<div id="cook_setup" class="d-none">
+<div class="clearfix">
+<div class="form-check">
+<input type="checkbox" disabled="" checked="checked" id="cookieform0" name="cookieform0" value="1" class="form-check-input">
+<label for="cookieform0" class="form-check-label"><strong>Niezbędne pliki cookies</strong><br><p>Aby zapewnić prawidłowe funkcjonowanie naszej strony internetowej, używamy niezbędnych plik&oacute;w cookies. Bez tych plik&oacute;w niekt&oacute;re funkcje strony mogą być niedostępne.</p></label>
+</div>
+</div>
+<div class="clearfix mt-3">
+<div class="form-check">
+<input type="checkbox" checked="checked" id="cookieformanalytics" name="cookieform1" value="1" class="form-check-input">
+<label for="cookieformanalytics" class="form-check-label"><strong>Analityczne pliki cookies</strong><br><p>Aby lepiej zrozumieć, w&nbsp;jaki spos&oacute;b korzystają Państwo z&nbsp;naszej strony internetowej, używamy plik&oacute;w cookies analitycznych. Te pliki pomagają nam zbierać dane statystyczne, kt&oacute;re pozwalają na&nbsp;ciągłe ulepszanie serwisu.</p></label>
+</div>
+</div>
+<div class="clearfix mt-3">
+<div class="form-check">
+<input type="checkbox" checked="checked" id="cookieformmarketing" name="cookieform2" value="1" class="form-check-input">
+<label for="cookieformmarketing" class="form-check-label"><strong>Marketingowe pliki cookies</strong><br><p>Chcemy dostarczać Państwu treści i&nbsp;oferty, kt&oacute;re są dla Państwa najbardziej interesujące. Dlatego używamy plik&oacute;w cookies marketingowych, kt&oacute;re pomagają nam dostosować ofertę do&nbsp;Państwa preferencji</p></label>
+</div>
+</div>
+</div>
+<div>
+<div id="closecook" style="text-align:center; font-size: 18px; background: #FA5443;color:white;padding: 3px 15px;cursor:pointer"><b>AKCEPTUJĘ</b></div>
+<div id="savecook" class="d-none" style="text-align:center; background: #FA5443;color:white;padding: 3px 15px;cursor:pointer"><b>ZAPISZ</b></div>
+<div id="setupcook" style="text-align:center; margin-top: 20px;background: white;color:#4a4a4a;padding: 3px 15px;cursor:pointer"><b>USTAWIENIA</b></div>
+</div>
+</div>
+</div>
+</body>
+</html>

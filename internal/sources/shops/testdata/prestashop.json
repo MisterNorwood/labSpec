@@ -1,0 +1,42 @@
+{
+ "products": [
+  {
+   "id_product": 1516,
+   "name": "Zasilacz DELL 65W 19.5V 3.34A 7.4x5.5mm",
+   "url": "https://swiat-laptopow.pl/1516-zasilacz-dell-65w-74x55mm-inspiron-14-15-vostro-latitude.html",
+   "price_amount": 121.25,
+   "reference": "11508",
+   "cover": {
+    "large": {
+     "url": "https://swiat-laptopow.pl/7930-large_default/zasilacz-dell-65w-74x55mm-inspiron-14-15-vostro-latitude.webp",
+     "width": 800,
+     "height": 800,
+     "sources": {
+      "jpg": "https://swiat-laptopow.pl/7930-large_default/zasilacz-dell-65w-74x55mm-inspiron-14-15-vostro-latitude.webp",
+      "webp": "https://swiat-laptopow.pl/7930-large_default/zasilacz-dell-65w-74x55mm-inspiron-14-15-vostro-latitude.webp",
+      "avif": "https://swiat-laptopow.pl/7930-large_default/zasilacz-dell-65w-74x55mm-inspiron-14-15-vostro-latitude.webp"
+     }
+    }
+   }
+  },
+  {
+   "id_product": 1517,
+   "name": "Zasilacz DELL 45W 19.5V 2.31A 4.5x3.0mm + PIN",
+   "url": "https://swiat-laptopow.pl/1517-oryginalny-zasilacz-do-laptopa-dell-45w-4h6nv.html",
+   "price_amount": 140.65,
+   "reference": "11507",
+   "cover": {
+    "large": {
+     "url": "https://swiat-laptopow.pl/7934-large_default/oryginalny-zasilacz-do-laptopa-dell-45w-4h6nv.webp",
+     "width": 800,
+     "height": 800,
+     "sources": {
+      "jpg": "https://swiat-laptopow.pl/7934-large_default/oryginalny-zasilacz-do-laptopa-dell-45w-4h6nv.webp",
+      "webp": "https://swiat-laptopow.pl/7934-large_default/oryginalny-zasilacz-do-laptopa-dell-45w-4h6nv.webp",
+      "avif": "https://swiat-laptopow.pl/7934-large_default/oryginalny-zasilacz-do-laptopa-dell-45w-4h6nv.webp"
+     }
+    }
+   }
+  }
+ ]
+}

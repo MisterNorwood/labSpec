@@ -1,0 +1,246 @@
+{
+  "Items": [
+    {
+      "CommentsRating": 5.89,
+      "CommentsRatingFivePoints": 4.89,
+      "CommentsCount": 101,
+      "AvailabilityStatus": "Available",
+      "ProducerCode": "32195",
+      "FreeShipment": true,
+      "InstallmentMinimum": 129.9,
+      "FreeInstallment": true,
+      "Marks": null,
+      "AlternativeGroupID": "25452",
+      "AlternativeProductItems": null,
+      "Sponsored": null,
+      "EnergyClass": null,
+      "Id": "1284280",
+      "Name": "Pocket SSD 2TB Black/Blue",
+      "DescriptiveProductName": "Verbatim Pocket SSD 2TB Black/Blue",
+      "Price": 1299.0,
+      "OldPrice": null,
+      "PriceInfo": {
+        "Price": 1299.0,
+        "OldPrice": null,
+        "IsPriceVisible": true,
+        "MinPrice": null
+      },
+      "Producer": {
+        "Id": "93",
+        "Name": "Verbatim"
+      },
+      "SecondaryCategory": null,
+      "MainPhoto": {
+        "Url": "https://cdn.x-kom.pl/i/produkt/product-large,,2024/10/pr_2024_10_2_9_39_55_611_00.jpg",
+        "ThumbnailUrl": "https://cdn.x-kom.pl/i/produkt/product-small,,2024/10/pr_2024_10_2_9_39_55_611_00.jpg",
+        "UrlTemplate": "https://cdn.x-kom.pl/i/produkt/{SIZE},{SEO},2024/10/pr_2024_10_2_9_39_55_611_00.jpg"
+      },
+      "WebUrl": "https://www.x-kom.pl/p/1284280-dysk-zewnetrzny-ssd-verbatim-pocket-ssd-2tb-black-blue.html",
+      "IsEsd": false,
+      "EsdType": "NotDefined",
+      "IsGiftCard": false,
+      "IsOnlyShippingFromDepartment": false,
+      "PromotionInfo": null,
+      "PromotionGainValue": null,
+      "TradeInProduct": null,
+      "IsOutlet": false,
+      "OutletConditionName": null
+    },
+    {
+      "CommentsRating": 5.89,
+      "CommentsRatingFivePoints": 4.89,
+      "CommentsCount": 101,
+      "AvailabilityStatus": "Available",
+      "ProducerCode": "32320",
+      "FreeShipment": false,
+      "InstallmentMinimum": 74.9,
+      "FreeInstallment": true,
+      "Marks": null,
+      "AlternativeGroupID": "25452",
+      "AlternativeProductItems": null,
+      "Sponsored": null,
+      "EnergyClass": null,
+      "Id": "1547486",
+      "Name": "Pocket SSD 1TB White/Light Blue",
+      "DescriptiveProductName": "Verbatim Pocket SSD 1TB White/Light Blue",
+      "Price": 749.0,
+      "OldPrice": null,
+      "PriceInfo": {
+        "Price": 749.0,
+        "OldPrice": null,
+        "IsPriceVisible": true,
+        "MinPrice": null
+      },
+      "Producer": {
+        "Id": "93",
+        "Name": "Verbatim"
+      },
+      "SecondaryCategory": null,
+      "MainPhoto": {
+        "Url": "https://cdn.x-kom.pl/i/produkt/product-large,,2026/7/pr_2026_7_13_13_50_30_998_00.jpg",
+        "ThumbnailUrl": "https://cdn.x-kom.pl/i/produkt/product-small,,2026/7/pr_2026_7_13_13_50_30_998_00.jpg",
+        "UrlTemplate": "https://cdn.x-kom.pl/i/produkt/{SIZE},{SEO},2026/7/pr_2026_7_13_13_50_30_998_00.jpg"
+      },
+      "WebUrl": "https://www.x-kom.pl/p/1547486-dysk-zewnetrzny-ssd-verbatim-pocket-ssd-1tb-white-light-blue.html",
+      "IsEsd": false,
+      "EsdType": "NotDefined",
+      "IsGiftCard": false,
+      "IsOnlyShippingFromDepartment": false,
+      "PromotionInfo": null,
+      "PromotionGainValue": null,
+      "TradeInProduct": null,
+      "IsOutlet": false,
+      "OutletConditionName": null
+    },
+    {
+      "CommentsRating": 5.8,
+      "CommentsRatingFivePoints": 4.81,
+      "CommentsCount": 88,
+      "AvailabilityStatus": "Available",
+      "ProducerCode": "LSL300001T-RNBNG",
+      "FreeShipment": true,
+      "InstallmentMinimum": 59.9,
+      "FreeInstallment": true,
+      "Marks": [
+        "WeekPromotion"
+      ],
+      "AlternativeGroupID": null,
+      "AlternativeProductItems": null,
+      "Sponsored": null,
+      "EnergyClass": null,
+      "Id": "1285812",
+      "Name": "SL300 Portable SSD 1TB",
+      "DescriptiveProductName": "Lexar SL300 Portable SSD 1TB",
+      "Price": 599.0,
+      "OldPrice": null,
+      "PriceInfo": {
+        "Price": 599.0,
+        "OldPrice": null,
+        "IsPriceVisible": true,
+        "MinPrice": null
+      },
+      "Producer": {
+        "Id": "409",
+        "Name": "Lexar"
+      },
+      "SecondaryCategory": null,
+      "MainPhoto": {
+        "Url": "https://cdn.x-kom.pl/i/produkt/product-large,,2024/11/pr_2024_11_22_12_1_50_711_00.jpg",
+        "ThumbnailUrl": "https://cdn.x-kom.pl/i/produkt/product-small,,2024/11/pr_2024_11_22_12_1_50_711_00.jpg",
+        "UrlTemplate": "https://cdn.x-kom.pl/i/produkt/{SIZE},{SEO},2024/11/pr_2024_11_22_12_1_50_711_00.jpg"
+      },
+      "WebUrl": "https://www.x-kom.pl/p/1285812-dysk-zewnetrzny-ssd-lexar-sl300-portable-ssd-1tb.html",
+      "IsEsd": false,
+      "EsdType": "NotDefined",
+      "IsGiftCard": false,
+      "IsOnlyShippingFromDepartment": false,
+      "PromotionInfo": null,
+      "PromotionGainValue": null,
+      "TradeInProduct": null,
+      "IsOutlet": false,
+      "OutletConditionName": null
+    },
+    {
+      "CommentsRating": 5.91,
+      "CommentsRatingFivePoints": 4.92,
+      "CommentsCount": 274,
+      "AvailabilityStatus": "Available",
+      "ProducerCode": "SDSSDE30-1T00-G26",
+      "FreeShipment": true,
+      "InstallmentMinimum": 54.9,
+      "FreeInstallment": true,
+      "Marks": [
+        "Sale"
+      ],
+      "AlternativeGroupID": "16106",
+      "AlternativeProductItems": null,
+      "Sponsored": null,
+      "EnergyClass": null,
+      "Id": "1175277",
+      "Name": "Portable SSD 1TB USB 3.2 Gen.2 Granatowy",
+      "DescriptiveProductName": "Sandisk Portable SSD 1TB USB 3.2 Gen.2 Granatowy",
+      "Price": 699.0,
+      "OldPrice": null,
+      "PriceInfo": {
+        "Price": 699.0,
+        "OldPrice": null,
+        "IsPriceVisible": true,
+        "MinPrice": 639.0
+      },
+      "Producer": {
+        "Id": "303",
+        "Name": "Sandisk"
+      },
+      "SecondaryCategory": null,
+      "MainPhoto": {
+        "Url": "https://cdn.x-kom.pl/i/produkt/product-large,,2023/9/pr_2023_9_1_8_25_59_73_00.jpg",
+        "ThumbnailUrl": "https://cdn.x-kom.pl/i/produkt/product-small,,2023/9/pr_2023_9_1_8_25_59_73_00.jpg",
+        "UrlTemplate": "https://cdn.x-kom.pl/i/produkt/{SIZE},{SEO},2023/9/pr_2023_9_1_8_25_59_73_00.jpg"
+      },
+      "WebUrl": "https://www.x-kom.pl/p/1175277-dysk-zewnetrzny-ssd-sandisk-portable-ssd-1tb-usb-3.2-gen.2-granatowy.html",
+      "IsEsd": false,
+      "EsdType": "NotDefined",
+      "IsGiftCard": false,
+      "IsOnlyShippingFromDepartment": false,
+      "PromotionInfo": {
+        "Code": "black-weeks2",
+        "DiscountedPrice": 549.0,
+        "PromotionEndDate": "2026-11-01T23:59:59",
+        "CustomerLimit": 3,
+        "PromotionStartDate": "2026-10-26T07:40:00"
+      },
+      "PromotionGainValue": 90.0,
+      "TradeInProduct": null,
+      "IsOutlet": false,
+      "OutletConditionName": null
+    },
+    {
+      "CommentsRating": 0.0,
+      "CommentsRatingFivePoints": 0.0,
+      "CommentsCount": 0,
+      "AvailabilityStatus": "Unavailable",
+      "ProducerCode": "N70X3D || DG.E5AEP.005",
+      "FreeShipment": false,
+      "InstallmentMinimum": 899.95,
+      "FreeInstallment": true,
+      "Marks": [
+        "CrossedPrice"
+      ],
+      "AlternativeGroupID": null,
+      "AlternativeProductItems": null,
+      "Sponsored": null,
+      "EnergyClass": null,
+      "Id": "1516297",
+      "Name": "Nitro 70 Ryzen 9-9900X3D/64GB/2TB/Win11 RTX5080",
+      "DescriptiveProductName": "Acer Nitro 70 Ryzen 9-9900X3D/64GB/2TB/Win11 RTX5080",
+      "Price": 17999.0,
+      "OldPrice": null,
+      "PriceInfo": {
+        "Price": 17999.0,
+        "OldPrice": null,
+        "IsPriceVisible": true,
+        "MinPrice": null
+      },
+      "Producer": {
+        "Id": "230",
+        "Name": "Acer"
+      },
+      "SecondaryCategory": null,
+      "MainPhoto": {
+        "Url": "https://cdn.x-kom.pl/i/produkt/product-large,,2026/2/pr_2026_2_25_7_43_51_511_01.jpg",
+        "ThumbnailUrl": "https://cdn.x-kom.pl/i/produkt/product-small,,2026/2/pr_2026_2_25_7_43_51_511_01.jpg",
+        "UrlTemplate": "https://cdn.x-kom.pl/i/produkt/{SIZE},{SEO},2026/2/pr_2026_2_25_7_43_51_511_01.jpg"
+      },
+      "WebUrl": "https://www.x-kom.pl/p/1516297-desktop-acer-nitro-70-ryzen-9-9900x3d-64gb-2tb-win11-rtx5080.html",
+      "IsEsd": false,
+      "EsdType": "NotDefined",
+      "IsGiftCard": false,
+      "IsOnlyShippingFromDepartment": false,
+      "PromotionInfo": null,
+      "PromotionGainValue": null,
+      "TradeInProduct": null,
+      "IsOutlet": false,
+      "OutletConditionName": null
+    }
+  ]
+}

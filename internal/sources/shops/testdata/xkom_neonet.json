@@ -1,0 +1,96 @@
+{
+  "Items": [
+    {
+      "CommentsRating": 5.0,
+      "CommentsRatingFivePoints": 5.0,
+      "CommentsCount": 43,
+      "AvailabilityStatus": "Available",
+      "ProducerCode": "SSDPR-CX400-256-G2",
+      "FreeShipment": true,
+      "InstallmentMinimum": null,
+      "FreeInstallment": false,
+      "Marks": null,
+      "AlternativeGroupID": "10618",
+      "AlternativeProductItems": null,
+      "Sponsored": null,
+      "EnergyClass": null,
+      "Id": "590339",
+      "Name": "256GB 2,5\" SATA SSD CX400",
+      "DescriptiveProductName": "GOODRAM CX400 256GB SATA III 2,5\" Gen. 2 SSDPR-CX400-256-G2",
+      "Price": 239.0,
+      "OldPrice": null,
+      "PriceInfo": {
+        "Price": 239.0,
+        "OldPrice": null,
+        "IsPriceVisible": true,
+        "MinPrice": null
+      },
+      "Producer": {
+        "Id": "354",
+        "Name": "GOODRAM"
+      },
+      "SecondaryCategory": null,
+      "MainPhoto": {
+        "Url": "https://cdn-prod.neonet.pl/i/produkt/product-large,,2020/9/pr_2020_9_9_11_23_36_983_00.jpg",
+        "ThumbnailUrl": "https://cdn-prod.neonet.pl/i/produkt/product-small,,2020/9/pr_2020_9_9_11_23_36_983_00.jpg",
+        "UrlTemplate": "https://cdn-prod.neonet.pl/i/produkt/{SIZE},{SEO},2020/9/pr_2020_9_9_11_23_36_983_00.jpg"
+      },
+      "WebUrl": "https://www.neonet.pl/p/590339-dysk-wewnetrzny-goodram-256gb-2,5--sata-ssd-cx400.html",
+      "IsEsd": false,
+      "EsdType": "NotDefined",
+      "IsGiftCard": false,
+      "IsOnlyShippingFromDepartment": false,
+      "PromotionInfo": null,
+      "PromotionGainValue": null,
+      "TradeInProduct": null,
+      "IsOutlet": false,
+      "OutletConditionName": null
+    },
+    {
+      "CommentsRating": 5.0,
+      "CommentsRatingFivePoints": 5.0,
+      "CommentsCount": 43,
+      "AvailabilityStatus": "Available",
+      "ProducerCode": "SSDPR-CX400-01T-G2",
+      "FreeShipment": true,
+      "InstallmentMinimum": 48.9,
+      "FreeInstallment": true,
+      "Marks": null,
+      "AlternativeGroupID": "10618",
+      "AlternativeProductItems": null,
+      "Sponsored": null,
+      "EnergyClass": null,
+      "Id": "590340",
+      "Name": "1TB 2,5\" SATA SSD CX400",
+      "DescriptiveProductName": "GOODRAM CX400 1TB SATA III 2,5\" gen. 2 SSDPR-CX400-01T-G2",
+      "Price": 489.0,
+      "OldPrice": null,
+      "PriceInfo": {
+        "Price": 489.0,
+        "OldPrice": null,
+        "IsPriceVisible": true,
+        "MinPrice": null
+      },
+      "Producer": {
+        "Id": "354",
+        "Name": "GOODRAM"
+      },
+      "SecondaryCategory": null,
+      "MainPhoto": {
+        "Url": "https://cdn-prod.neonet.pl/i/produkt/product-large,,2020/9/pr_2020_9_9_11_23_36_983_00.jpg",
+        "ThumbnailUrl": "https://cdn-prod.neonet.pl/i/produkt/product-small,,2020/9/pr_2020_9_9_11_23_36_983_00.jpg",
+        "UrlTemplate": "https://cdn-prod.neonet.pl/i/produkt/{SIZE},{SEO},2020/9/pr_2020_9_9_11_23_36_983_00.jpg"
+      },
+      "WebUrl": "https://www.neonet.pl/p/590340-dysk-wewnetrzny-goodram-1tb-2,5--sata-ssd-cx400.html",
+      "IsEsd": false,
+      "EsdType": "NotDefined",
+      "IsGiftCard": false,
+      "IsOnlyShippingFromDepartment": false,
+      "PromotionInfo": null,
+      "PromotionGainValue": null,
+      "TradeInProduct": null,
+      "IsOutlet": false,
+      "OutletConditionName": null
+    }
+  ]
+}

@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang='pl'>
+<head>
+<meta charset='utf-8'>
+<meta http-equiv='X-UA-Compatible' content='IE=edge'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<meta name='description' content='Tryton, Toruń. Wyszukiwanie towarów. Tutaj znajdziesz każdy interesujący Ciebie towar lub podzespół.'>
+<title>Tryton - Centrum Komputerowe - Toruń - Wyszukiwanie</title>
+<link rel='shortcut icon' href='images/favicon.png' type='image/png'>
+<link href='css/bootstrap.min.css' rel='stylesheet'>
+<link href='css/main.css?v=20260808102817' rel='stylesheet'>
+<link href='css/navbar.css?v=20250704095852' rel='stylesheet'>
+<link href='css/animate.min.css' rel='stylesheet'>
+<link href='css/bootstrap-dropdownhover.min.css' rel='stylesheet'>
+<link href='https://fonts.googleapis.com/css?family=Open+Sans:400,600,700&amp;subset=latin-ext' rel='stylesheet'>
+</head>
+<body>
+<noscript><iframe src='https://www.googletagmanager.com/ns.html?id=GTM-PXFKBCD2' height='0' width='0' style='display:none;visibility:hidden'></iframe></noscript>
+<header>
+<div class='container'>
+<div class='row'>
+<div class='col-sm-4 text-left mainlogo'>    <a href='/'><img src='images/logo_rok2000.png'></a>
+<div class='visible-lg-inline visible-xs-inline'>
+<img src='images/logo_Alsen_SP.png' border='0' alt='' style='height: 40px;'>
+</div>
+<div class='icons text-right pull-right visible-xs-block'>
+<div class='pull-right text-center'><a href='sklep_koszyk.php'><span class='glyphicon glyphicon-shopping-cart'></span></a></div>
+<div class='pull-right text-center'>&nbsp;</div>
+<div class='pull-right text-center'><a href='klient_logowanie.php?ref=Y2VubmlrX3Rvd2FyeV9zenVrYWpfbGlzdGEucGhwP3N6dWthaj1zc2QmcGFnZT0x'><span class='glyphicon glyphicon-user'></span></a></div>
+</div>
+</div>
+<div class='col-sm-4 text-center mainsearch'>
+<form class='form-inline' method='get' action='cennik_towary_szukaj_lista.php'>
+<div class='input-group'>
+<input type='text' name='szukaj' value='ssd' class='form-control input-lg' id='search' placeholder='Szukaj...' size='35'>
+<div class='input-group-btn'>
+<button class='btn btn-default input-lg' type='submit'>&nbsp;<i class='glyphicon glyphicon-search'></i>&nbsp;</button>
+</div>
+</div>
+</form>
+</div>
+<div class='col-sm-4 text-right hidden-xs mainicons'>
+<a href='sklep_koszyk.php'>
+<div class='pull-right text-center'>
+<span class='glyphicon glyphicon-shopping-cart'></span><br>
+<span class='caption'>Koszyk</span>
+<span id='maincart'></span>
+</div>
+</a>
+<div class='pull-right text-center'>&nbsp;&nbsp;</div>
+<a href='klient_logowanie.php?ref=Y2VubmlrX3Rvd2FyeV9zenVrYWpfbGlzdGEucGhwP3N6dWthaj1zc2QmcGFnZT0x'>
+<div class='pull-right text-center'>
+<span class='glyphicon glyphicon-user'></span><br>
+<span class='caption'>Niezalogowany</span>
+</div>
+</a>
+<div class='pull-right text-center'>&nbsp;&nbsp;</div>
+<a href='cennik_towary_lista.php?idkat=72' target='_blank'>      <div class='pull-center text-center'>
+<img src='images/logo_InsERT_PI.png' border='0' alt='' style='height: 53px;'>
+</div>
+</a>
+</div>
+</div>
+</div>
+</header>
+<nav class='navbar my-navbar'>
+<div class='container'>
+<div class='navbar-header'>
+<button type='button' class='navbar-toggle' data-toggle='collapse' data-target='#nawigacja'>
+<span class='icon-bar'></span>
+<span class='icon-bar'></span>
+<span class='icon-bar'></span>
+</button>
+<p class='navbar-text visible-xs'>&nbsp;Kategorie</p>
+</div>
+<div class='collapse navbar-collapse' id='nawigacja' data-hover='dropdown' data-animations='fadeIn'>
+<ul class='nav navbar-nav'>
+<li class='dropdown'>
+<a href='#' class='dropdown-toggle menu1' data-toggle='dropdown' role='button' aria-haspopup='true' aria-expanded='false'>Komputery stacjonarne</a>
+<ul class='dropdown-menu submenu1'>
+<li><a href='cennik_towary_lista.php?idkat=1'>Wszystkie z tej kategorii</a></li>
+<li><a href='cennik_towary_lista.php?idkat=10564'>Komputery</a></li>
+<li><a href='cennik_towary_lista.php?idkat=11222'>Komputery poleasingowe</a></li>
+<li><a href='cennik_towary_lista.php?idkat=10809'>Serwery plików</a></li>
+<li><a href='cennik_konfigurator.php'>Skonfiguruj swój komputer</a></li>
+</ul>
+</li>
+<li class='dropdown'>
+<a href='#' class='dropdown-toggle menu2' data-toggle='dropdown' role='button' aria-haspopup='true' aria-expanded='false'>Laptopy Tablety</a>
+<ul class='dropdown-menu submenu2'>
+<li><a href='cennik_towary_lista.php?idkat=2'>Wszystkie z tej kategorii</a></li>
+<li><a href='cennik_towary_lista.php?idkat=48'>Laptopy</a></li>
+<li><a href='cennik_towary_lista.php?idkat=11210'>Laptopy poleasingowe</a></li>
+<li><a href='cennik_towary_lista.php?idkat=50'>Torby do laptopa</a></li>
+<li><a href='cennik_towary_lista.php?idkat=52'>Zasilacze do laptopa</a></li>
+<li><a href='cennik_towary_lista.php?idkat=10832'>Baterie do laptopa</a></li>
+<li><a href='cennik_towary_lista.php?idkat=66'>Tablety</a></li>
+</ul>
+</li>
+<li class='dropdown'>
+<a href='#' class='dropdown-toggle menu3' data-toggle='dropdown' role='button' aria-haspopup='true' aria-expanded='false'>Podzespoły</a>
+<ul class='dropdown-menu submenu3'>
+<li><a href='cennik_towary_lista.php?idkat=3'>Wszystkie z tej kategorii</a></li>
+<li><a href='cennik_towary_lista.php?idkat=25'>Procesory</a></li>
+<li><a href='cennik_towary_lista.php?idkat=26'>Płyty główne</a></li>
+<li><a href='cennik_towary_lista.php?idkat=29'>Pamięci operacyjne</a></li>
+<li><a href='cennik_towary_lista.php?idkat=31'>Karty graficzne</a></li>
+<li><a href='cennik_towary_lista.php?idkat=30'>Dyski twarde</a></li>
+<li><a href='cennik_towary_lista.php?idkat=34'>Napędy optyczne</a></li>
+<li><a href='cennik_towary_lista.php?idkat=27'>Obudowy</a></li>
+<li><a href='cennik_towary_lista.php?idkat=28'>Zasilacze</a></li>
+<li><a href='cennik_towary_lista.php?idkat=73'>Chłodzenie</a></li>
+</ul>
+</li>
+<li class='dropdown'>
+<a href='#' class='dropdown-toggle menu4' data-toggle='dropdown' role='button' aria-haspopup='true' aria-expanded='false'>Peryferia</a>
+<ul class='dropdown-menu submenu4'>
+<li><a href='cennik_towary_lista.php?idkat=4'>Wszystkie z tej kategorii</a></li>
+<li><a href='cennik_towary_lista.php?idkat=9'>Drukarki laserowe</a></li>
+<li><a href='cennik_towary_lista.php?idkat=10'>Drukarki atramentowe</a></li>
+<li><a href='cennik_towary_lista.php?idkat=81'>Drukarki do etykiet</a></li>
+<li><a href='cennik_towary_lista.php?idkat=15'>Monitory</a></li>
+<li><a href='cennik_towary_lista.php?idkat=13'>Klawiatury</a></li>
+<li><a href='cennik_towary_lista.php?idkat=14'>Myszki</a></li>
+<li><a href='cennik_towary_lista.php?idkat=12'>Głośniki</a></li>
+<li><a href='cennik_towary_lista.php?idkat=19'>Słuchawki</a></li>
+<li><a href='cennik_towary_lista.php?idkat=10082'>Kamery internetowe</a></li>
+<li><a href='cennik_towary_lista.php?idkat=17'>Skanery</a></li>
+<li><a href='cennik_towary_lista.php?idkat=10223'>Zasilacze UPS</a></li>
+<li><a href='cennik_towary_lista.php?idkat=10651'>Niszczarki</a></li>
+</ul>
+</li>
+<li class='dropdown'>
+<a href='#' class='dropdown-toggle menu5' data-toggle='dropdown' role='button' aria-haspopup='true' aria-expanded='false'>Sieciowe</a>
+<ul class='dropdown-menu submenu5'>
+<li><a href='cennik_towary_lista.php?idkat=5'>Wszystkie z tej kategorii</a></li>
+<li><a href='cennik_towary_lista.php?idkat=61'>Sieci WiFi</a></li>
+<li><a href='cennik_towary_lista.php?idkat=62'>Sieci przewodowe</a></li>
+<li><a href='cennik_towary_lista.php?idkat=63'>Szafy Rack</a></li>
+<li><a href='cennik_towary_lista.php?idkat=80'>LTE</a></li>
+<li><a href='cennik_towary_lista.php?idkat=64'>Światłowody</a></li>
+<li><a href='cennik_towary_lista.php?idkat=60'>Monitoring wizyjny</a></li>
+</ul>
+</li>
+<li class='dropdown'>
+<a href='#' class='dropdown-toggle menu6' data-toggle='dropdown' role='button' aria-haspopup='true' aria-expanded='false'>Programy</a>
+<ul class='dropdown-menu submenu6'>
+<li><a href='cennik_towary_lista.php?idkat=7'>Wszystkie z tej kategorii</a></li>
+<li><a href='cennik_towary_lista.php?idkat=10136'>Microsoft Windows</a></li>
+<li><a href='cennik_towary_lista.php?idkat=10132'>Microsoft Office / 365</a></li>
+<li><a href='cennik_towary_lista.php?idkat=10133'>Programy antywirusowe</a></li>
+<li><a href='cennik_towary_lista.php?idkat=10375'>Serwerowe systemy operacyjne</a></li>
+<li><a href='cennik_towary_lista.php?idkat=72'>Oprogramowanie Insert</a></li>
+</ul>
+</li>
+<li class='dropdown'>
+<a href='#' class='dropdown-toggle menu7' data-toggle='dropdown' role='button' aria-haspopup='true' aria-expanded='false'>Akcesoria</a>
+<ul class='dropdown-menu submenu7'>
+<li><a href='cennik_towary_lista.php?idkat=8'>Wszystkie z tej kategorii</a></li>
+<li><a href='cennik_towary_lista.php?idkat=53'>Adaptery i przejściówki</a></li>
+<li><a href='cennik_towary_lista.php?idkat=58'>Kable i przewody</a></li>
+<li><a href='cennik_towary_lista.php?idkat=59'>Karty pamięci</a></li>
+<li><a href='cennik_towary_lista.php?idkat=10200'>Pendrive</a></li>
+<li><a href='cennik_towary_lista.php?idkat=57'>Bateria i akumulatorki</a></li>
+<li><a href='cennik_towary_lista.php?idkat=10257'>Listwy zasilające</a></li>
+<li><a href='cennik_towary_lista.php?idkat=54'>Środki czyszczące</a></li>
+<li><a href='cennik_towary_lista.php?idkat=55'>Kieszenie do dysków</a></li>
+</ul>
+</li>
+<li class='dropdown'>
+<a href='#' class='dropdown-toggle menu8' data-toggle='dropdown' role='button' aria-haspopup='true' aria-expanded='false'>Tusze tonery&nbsp;&nbsp;</a>
+<ul class='dropdown-menu submenu8'>
+<li><a href='cennik_towary_lista.php?idkat=6'>Wszystkie z tej kategorii</a></li>
+<li><a href='cennik_towary_lista.php?idkat=39'>Tonery oryginalne</a></li>
+<li><a href='cennik_towary_lista.php?idkat=40'>Tonery zastępcze</a></li>
+<li><a href='cennik_towary_lista.php?idkat=41'>Tusze oryginalne</a></li>
+<li><a href='cennik_towary_lista.php?idkat=42'>Tusze zastępcze</a></li>
+<li><a href='cennik_towary_lista.php?idkat=36'>Bębny</a></li>
+<li><a href='cennik_towary_lista.php?idkat=38'>Taśmy</a></li>
+<li><a href='cennik_towary_lista.php?idkat=43'>Papier</a></li>
+<li><a href='cennik_mateksp_druk.php'><strong>Wyszukiwarka tuszy i tonerów</strong></a></li>
+</ul>
+</li>
+</ul>
+</div>
+</div>
+</nav>
+<div class='container'>
+<ol class='breadcrumb'><li><a href='/'><span class='glyphicon glyphicon-home'></span></a></li><li><a href='cennik_towary_szukaj_lista.php?szukaj=ssd'>Wyszukaj: ssd</a></li><li>Wszystkie kategorie</li></ol>
+</div>
+<div class='container maincontent'>
+<div class='row'>
+<div class='col-sm-3'>
+<div class='panel panel-page'>
+<div class='panel-heading'><div class='pull-left'>Wyszukiwanie</div><div class='pull-right'></div></div>
+<div class='panel-body'>
+<div class='mainkat selected'><a href='cennik_towary_szukaj_lista.php?szukaj=ssd'>Wszędzie&nbsp;(203)&nbsp;<span class='glyphicon glyphicon-chevron-right'></span></a></div><div class='mainkat'><a href='cennik_towary_szukaj_lista.php?szukaj=ssd&idkat=3'>Podzespoły komputerowe&nbsp;(201)&nbsp;<span class='glyphicon glyphicon-chevron-right'></span></a></div><div class='subkat'><a href='cennik_towary_szukaj_lista.php?szukaj=ssd&idkat=30'>Dyski twarde&nbsp;(201)&nbsp;<span class='glyphicon glyphicon-chevron-right'></span></a></div><div class='subkat'>&nbsp;</div><div class='mainkat'><a href='cennik_towary_szukaj_lista.php?szukaj=ssd&idkat=8'>Akcesoria&nbsp;(2)&nbsp;<span class='glyphicon glyphicon-chevron-right'></span></a></div><div class='subkat'><a href='cennik_towary_szukaj_lista.php?szukaj=ssd&idkat=10297'>Inne&nbsp;(2)&nbsp;<span class='glyphicon glyphicon-chevron-right'></span></a></div><div class='subkat'>&nbsp;</div>  </div>
+</div>
+</div>
+<div class='col-sm-9'>
+<h3 class='pagetitle'>Wyszukiwanie</h4>
+<div class='text-center'>
+<form class='form-inline' method='post' action='cennik_towary_szukaj_lista.php?szukaj=ssd'>
+<div class='form-group'>
+<label for='sortselect'>Sortuj wg </label>
+<select name='listsort' class='form-control' id='sortselect' onchange='SubmitFormGET(this.form);'>
+<option value='1' selected>nazwy rosnąco</option>
+<option value='2' >nazwy malejąco</option>
+<option value='3' >ceny rosnąco</option>
+<option value='4' >ceny malejąco</option>
+</select>
+</div>
+<div class='form-group'>
+<label for='stanselect'>pokaż towary </label>
+<select name='liststan' class='form-control' id='stanselect' onchange='SubmitFormGET(this.form);'>
+<option value='1' selected>wszystkie</option>
+<option value='2' >na stanie</option>
+</select>
+</div>
+</form>
+</div>
+<div class='text-center'><nav aria-label='page navigation'><ul class='pagination'><li><a href='/cennik_towary_szukaj_lista.php?szukaj=ssd&page=1' aria-label='poprzednia'><span aria-hidden='true'>&laquo;</span></a></li><li class='active'><a href='/cennik_towary_szukaj_lista.php?szukaj=ssd&page=1'>1</a></li><li><a href='/cennik_towary_szukaj_lista.php?szukaj=ssd&page=2'>2</a></li><li><a href='/cennik_towary_szukaj_lista.php?szukaj=ssd&page=3'>3</a></li><li><a href='/cennik_towary_szukaj_lista.php?szukaj=ssd&page=4'>4</a></li><li><a href='/cennik_towary_szukaj_lista.php?szukaj=ssd&page=5'>5</a></li><li><a href='/cennik_towary_szukaj_lista.php?szukaj=ssd&page=6'>6</a></li><li><a href='/cennik_towary_szukaj_lista.php?szukaj=ssd&page=7'>7</a></li><li><a href='/cennik_towary_szukaj_lista.php?szukaj=ssd&page=8'>8</a></li><li class='hidden-xs'><a>...</a></li><li class='hidden-xs'><a href='/cennik_towary_szukaj_lista.php?szukaj=ssd&page=11'>11</a></li><li><a href='/cennik_towary_szukaj_lista.php?szukaj=ssd&page=2' aria-label='następna'><span aria-hidden='true'>&raquo;</span></a></li></ul></nav></div>
+<div class='row towitem'>
+<div class='col-sm-6 col-md-5 col-lg-4 text-center'>
+<a href='cennik_towar.php?idtow=55470' onclick='this.href += "&pos=" + $(window).scrollTop();'><img src='images/productimages/medium/1308ba6ba1464f00c362medium.jpg' width='235' height='235' border='0'></a></div>
+<div class='col-sm-6 col-md-7 col-lg-8'>
+<h3 class='towtitle'><a href='cennik_towar.php?idtow=55470' onclick='this.href += "&pos=" + $(window).scrollTop();'>ADATA Legend 710 SSD M.2 512GB 2400/1000MB/s</a></h3>
+<div class='row'>
+<div class='col-md-7'>
+<div>Producent: <span class='info-normal'>A-Data<span></div><div>Okres gwarancji: <span class='info-normal'>36 mies.<span></div><div>Typ gwarancji: Sprzedawcy<span></div><h4>Dostępność: <span class='info-ok'>1 szt.</span></h4>
+</div>
+<div class='col-md-5 prices'>
+<div class='price-gross'>417,00 zł</div><div class='price-net'>netto: 339,02 zł</div></div>
+</div>
+<br>
+<div class='row'>
+<div class='col-md-6 hidden-sm action-compare'>
+</div>
+<div class='col-md-6 action-addtocart'>
+<button type='button' class='btn btn-success' onclick='AddTowToCart(55470)'><span class='glyphicon glyphicon-shopping-cart'></span>&nbsp;Do koszyka</button>
+</div>
+</div>
+</div>
+</div>
+<div class='row towitem'>
+<div class='col-sm-6 col-md-5 col-lg-4 text-center'>
+<a href='cennik_towar.php?idtow=54496' onclick='this.href += "&pos=" + $(window).scrollTop();'><img src='images/productimages/medium/35193860ade13f01b808medium.jpg' width='235' height='231' border='0'></a></div>
+<div class='col-sm-6 col-md-7 col-lg-8'>
+<h3 class='towtitle'><a href='cennik_towar.php?idtow=54496' onclick='this.href += "&pos=" + $(window).scrollTop();'>ADATA SU650 SSD 2,5&quot; SATA 240GB 520/450MB/s</a></h3>
+<div class='row'>
+<div class='col-md-7'>
+<div>Producent: <span class='info-normal'>A-Data<span></div><div>Okres gwarancji: <span class='info-normal'>36 mies.<span></div><div>Typ gwarancji: Sprzedawcy<span></div><h4>Dostępność: <span class='info-ok'>4 szt.</span></h4>
+</div>
+<div class='col-md-5 prices'>
+<div class='price-gross'>185,00 zł</div><div class='price-net'>netto: 150,41 zł</div></div>
+</div>
+<br>
+<div class='row'>
+<div class='col-md-6 hidden-sm action-compare'>
+</div>
+<div class='col-md-6 action-addtocart'>
+<button type='button' class='btn btn-success' onclick='AddTowToCart(54496)'><span class='glyphicon glyphicon-shopping-cart'></span>&nbsp;Do koszyka</button>
+</div>
+</div>
+</div>
+</div>
+<div class='row towitem'>
+<div class='col-sm-6 col-md-5 col-lg-4 text-center'>
+<a href='cennik_towar.php?idtow=47818' onclick='this.href += "&pos=" + $(window).scrollTop();'><img src='images/productimages/medium/0dcacfe27439de42367fmedium.jpg' width='235' height='235' border='0'></a></div>
+<div class='col-sm-6 col-md-7 col-lg-8'>
+<h3 class='towtitle'><a href='cennik_towar.php?idtow=47818' onclick='this.href += "&pos=" + $(window).scrollTop();'>ADATA SU650 SSD 2,5&quot; SATA 480GB 520/450MB/s</a></h3>
+<div class='row'>
+<div class='col-md-7'>
+<div>Producent: <span class='info-normal'>A-Data<span></div><div>Okres gwarancji: <span class='info-normal'>36 mies.<span></div><div>Typ gwarancji: Sprzedawcy<span></div><h4>Dostępność: <span class='info-ok'>2 szt.</span></h4>
+</div>
+<div class='col-md-5 prices'>
+<div class='price-gross'>319,00 zł</div><div class='price-net'>netto: 259,35 zł</div></div>
+</div>
+<br>
+<div class='row'>
+<div class='col-md-6 hidden-sm action-compare'>
+</div>
+<div class='col-md-6 action-addtocart'>
+<button type='button' class='btn btn-success' onclick='AddTowToCart(47818)'><span class='glyphicon glyphicon-shopping-cart'></span>&nbsp;Do koszyka</button>
+</div>
+</div>
+</div>
+</div>
+<div class='row towitem'>
+<div class='col-sm-6 col-md-5 col-lg-4 text-center'>
+<a href='cennik_towar.php?idtow=58467' onclick='this.href += "&pos=" + $(window).scrollTop();'><img src='images/productimages/medium/845fe43e902e71717de1medium.jpg' width='235' height='235' border='0'></a></div>
+<div class='col-sm-6 col-md-7 col-lg-8'>
+<h3 class='towtitle'><a href='cennik_towar.php?idtow=58467' onclick='this.href += "&pos=" + $(window).scrollTop();'>ADATA SU650 SSD 2,5&quot; SATA 512GB 520/450MB/s</a></h3>
+<div class='row'>
+<div class='col-md-7'>
+<div>Producent: <span class='info-normal'>A-Data<span></div><div>Okres gwarancji: <span class='info-normal'>36 mies.<span></div><div>Typ gwarancji: Sprzedawcy<span></div><h4>Dostępność: <span class='info-ok'>1 szt.</span></h4>
+</div>
+<div class='col-md-5 prices'>
+<div class='price-gross'>325,00 zł</div><div class='price-net'>netto: 264,23 zł</div></div>
+</div>
+<br>
+<div class='row'>
+<div class='col-md-6 hidden-sm action-compare'>
+</div>
+<div class='col-md-6 action-addtocart'>
+<button type='button' class='btn btn-success' onclick='AddTowToCart(58467)'><span class='glyphicon glyphicon-shopping-cart'></span>&nbsp;Do koszyka</button>
+</div>
+</div>
+</div>
+</div>
+<div class='row towitem'>
+<div class='col-sm-6 col-md-5 col-lg-4 text-center'>
+<a href='cennik_towar.php?idtow=47640' onclick='this.href += "&pos=" + $(window).scrollTop();'><img src='images/productimages/medium/e846566082533cf6534bmedium.jpg' width='235' height='84' border='0'></a></div>
+<div class='col-sm-6 col-md-7 col-lg-8'>
+<h3 class='towtitle'><a href='cennik_towar.php?idtow=47640' onclick='this.href += "&pos=" + $(window).scrollTop();'>ADATA XPG SX8200 PRO SSD M.2 512GB 3500/2200MB/s</a></h3>
+<div class='row'>
+<div class='col-md-7'>
+<div>Producent: <span class='info-normal'>A-Data<span></div><div>Okres gwarancji: <span class='info-normal'>36 mies.<span></div><div>Typ gwarancji: Sprzedawcy<span></div><h4>Dostępność: <span class='info-ok'>3 szt.</span></h4>
+</div>
+<div class='col-md-5 prices'>
+<div class='price-gross'>404,00 zł</div><div class='price-net'>netto: 328,46 zł</div></div>
+</div>
+<br>
+<div class='row'>
+<div class='col-md-6 hidden-sm action-compare'>
+</div>
+<div class='col-md-6 action-addtocart'>
+<button type='button' class='btn btn-success' onclick='AddTowToCart(47640)'><span class='glyphicon glyphicon-shopping-cart'></span>&nbsp;Do koszyka</button>
+</div>
+</div>
+</div>
+</div>
+<div class='row towitem'>
+<div class='col-sm-6 col-md-5 col-lg-4 text-center'>
+<a href='cennik_towar.php?idtow=58125' onclick='this.href += "&pos=" + $(window).scrollTop();'><img src='images/productimages/medium/57d11b0cf4ced3a064e4medium.jpg' width='235' height='235' border='0'></a></div>
+<div class='col-sm-6 col-md-7 col-lg-8'>
+<h3 class='towtitle'><a href='cennik_towar.php?idtow=58125' onclick='this.href += "&pos=" + $(window).scrollTop();'>AFOX SSD 2,5&quot; SATA 480GB 560/520MB/s</a></h3>
+<div class='row'>
+<div class='col-md-7'>
+<div>Producent: <span class='info-normal'>AFOX<span></div><div>Okres gwarancji: <span class='info-normal'>24 mies.<span></div><div>Typ gwarancji: Sprzedawcy<span></div><h4>Dostępność: <span class='info-ok'>1 szt.</span></h4>
+</div>
+<div class='col-md-5 prices'>
+<div class='price-gross'>336,00 zł</div><div class='price-net'>netto: 273,17 zł</div></div>
+</div>
+<br>
+<div class='row'>
+<div class='col-md-6 hidden-sm action-compare'>
+</div>
+<div class='col-md-6 action-addtocart'>
+<button type='button' class='btn btn-success' onclick='AddTowToCart(58125)'><span class='glyphicon glyphicon-shopping-cart'></span>&nbsp;Do koszyka</button>
+</div>
+</div>
+</div>
+</div>
+<div class='row towitem'>
+<div class='col-sm-6 col-md-5 col-lg-4 text-center'>
+<a href='cennik_towar.php?idtow=59797' onclick='this.href += "&pos=" + $(window).scrollTop();'><img src='images/productimages/medium/7d9420e73d22c9096901medium.jpg' width='235' height='235' border='0'></a></div>
+<div class='col-sm-6 col-md-7 col-lg-8'>
+<h3 class='towtitle'><a href='cennik_towar.php?idtow=59797' onclick='this.href += "&pos=" + $(window).scrollTop();'>Crucial E100 SSD M.2 480GB 4700/2500MB/s</a></h3>
+<div class='row'>
+<div class='col-md-7'>
+<div>Producent: <span class='info-normal'>Crucial<span></div><div>Okres gwarancji: <span class='info-normal'>24 mies.<span></div><div>Typ gwarancji: Sprzedawcy<span></div><h4>Dostępność: <span class='info-ok'>1 szt.</span></h4>
+</div>
+<div class='col-md-5 prices'>
+<div class='price-gross'>435,00 zł</div><div class='price-net'>netto: 353,66 zł</div></div>
+</div>
+<br>
+<div class='row'>
+<div class='col-md-6 hidden-sm action-compare'>
+</div>
+<div class='col-md-6 action-addtocart'>
+<button type='button' class='btn btn-success' onclick='AddTowToCart(59797)'><span class='glyphicon glyphicon-shopping-cart'></span>&nbsp;Do koszyka</button>
+</div>
+</div>
+</div>
+</div>
+<div class='row towitem'>
+<div class='col-sm-6 col-md-5 col-lg-4 text-center'>
+<a href='cennik_towar.php?idtow=50115' onclick='this.href += "&pos=" + $(window).scrollTop();'><img src='images/productimages/medium/ed86e9626ebd7840ae5emedium.jpg' width='235' height='176' border='0'></a></div>
+<div class='col-sm-6 col-md-7 col-lg-8'>
+<h3 class='towtitle'><a href='cennik_towar.php?idtow=50115' onclick='this.href += "&pos=" + $(window).scrollTop();'>Goodram CL100 G3 SSD 2,5&quot; SATA 480GB 550/460MB/s</a></h3>
+<div class='row'>
+<div class='col-md-7'>
+<div>Producent: <span class='info-normal'>Wilk Elektronik<span></div><div>Okres gwarancji: <span class='info-normal'>36 mies.<span></div><div>Typ gwarancji: Sprzedawcy<span></div><h4>Dostępność: <span class='info-ok'>2 szt.</span></h4>
+</div>
+<div class='col-md-5 prices'>
+<div class='price-gross'>325,00 zł</div><div class='price-net'>netto: 264,23 zł</div></div>
+</div>
+<br>
+<div class='row'>
+<div class='col-md-6 hidden-sm action-compare'>
+</div>
+<div class='col-md-6 action-addtocart'>
+<button type='button' class='btn btn-success' onclick='AddTowToCart(50115)'><span class='glyphicon glyphicon-shopping-cart'></span>&nbsp;Do koszyka</button>
+</div>
+</div>
+</div>
+</div>
+<div class='row towitem'>
+<div class='col-sm-6 col-md-5 col-lg-4 text-center'>
+<a href='cennik_towar.php?idtow=50712' onclick='this.href += "&pos=" + $(window).scrollTop();'><img src='images/productimages/medium/b4b92528f7726d26ddd7medium.jpg' width='235' height='137' border='0'></a></div>
+<div class='col-sm-6 col-md-7 col-lg-8'>
+<h3 class='towtitle'><a href='cennik_towar.php?idtow=50712' onclick='this.href += "&pos=" + $(window).scrollTop();'>Goodram CL100 G3 SSD 2,5&quot; SATA 960GB 540/460MB/s</a></h3>
+<div class='row'>
+<div class='col-md-7'>
+<div>Producent: <span class='info-normal'>Wilk Elektronik<span></div><div>Okres gwarancji: <span class='info-normal'>36 mies.<span></div><div>Typ gwarancji: Sprzedawcy<span></div><h4>Dostępność: <span class='info-ok'>1 szt.</span></h4>
+</div>
+<div class='col-md-5 prices'>
+<div class='price-gross'>540,00 zł</div><div class='price-net'>netto: 439,02 zł</div></div>
+</div>
+<br>
+<div class='row'>
+<div class='col-md-6 hidden-sm action-compare'>
+</div>
+<div class='col-md-6 action-addtocart'>
+<button type='button' class='btn btn-success' onclick='AddTowToCart(50712)'><span class='glyphicon glyphicon-shopping-cart'></span>&nbsp;Do koszyka</button>
+</div>
+</div>
+</div>
+</div>
+<div class='row towitem'>
+<div class='col-sm-6 col-md-5 col-lg-4 text-center'>
+<a href='cennik_towar.php?idtow=55563' onclick='this.href += "&pos=" + $(window).scrollTop();'><img src='images/productimages/medium/8f0c44822a0d3649d6dbmedium.jpg' width='235' height='156' border='0'></a></div>
+<div class='col-sm-6 col-md-7 col-lg-8'>
+<h3 class='towtitle'><a href='cennik_towar.php?idtow=55563' onclick='this.href += "&pos=" + $(window).scrollTop();'>Goodram PX600 SSD M.2 1TB 5000/3200MB/s</a></h3>
+<div class='row'>
+<div class='col-md-7'>
+<div>Producent: <span class='info-normal'>Wilk Elektronik<span></div><div>Okres gwarancji: <span class='info-normal'>36 mies.<span></div><div>Typ gwarancji: Sprzedawcy<span></div><h4>Dostępność: <span class='info-ok'>2 szt.</span></h4>
+</div>
+<div class='col-md-5 prices'>
+<div class='price-gross'>738,00 zł</div><div class='price-net'>netto: 600,00 zł</div></div>
+</div>
+<br>
+<div class='row'>
+<div class='col-md-6 hidden-sm action-compare'>
+</div>
+<div class='col-md-6 action-addtocart'>
+<button type='button' class='btn btn-success' onclick='AddTowToCart(55563)'><span class='glyphicon glyphicon-shopping-cart'></span>&nbsp;Do koszyka</button>
+</div>
+</div>
+</div>
+</div>
+<div class='row towitem'>
+<div class='col-sm-6 col-md-5 col-lg-4 text-center'>
+<a href='cennik_towar.php?idtow=59917' onclick='this.href += "&pos=" + $(window).scrollTop();'><img src='images/productimages/medium/25a104c6a9653f0cbeddmedium.jpg' width='235' height='156' border='0'></a></div>
+<div class='col-sm-6 col-md-7 col-lg-8'>
+<h3 class='towtitle'><a href='cennik_towar.php?idtow=59917' onclick='this.href += "&pos=" + $(window).scrollTop();'>Goodram PX600 SSD M.2 2TB 5000/4200MB/s</a></h3>
+<div class='row'>
+<div class='col-md-7'>
+<div>Producent: <span class='info-normal'>Wilk Elektronik<span></div><div>Okres gwarancji: <span class='info-normal'>36 mies.<span></div><div>Typ gwarancji: Sprzedawcy<span></div><h4>Dostępność: <span class='info-ok'>3 szt.</span></h4>
+</div>
+<div class='col-md-5 prices'>
+<div class='price-gross'>1 249,00 zł</div><div class='price-net'>netto: 1 015,45 zł</div></div>
+</div>
+<br>
+<div class='row'>
+<div class='col-md-6 hidden-sm action-compare'>
+</div>
+<div class='col-md-6 action-addtocart'>
+<button type='button' class='btn btn-success' onclick='AddTowToCart(59917)'><span class='glyphicon glyphicon-shopping-cart'></span>&nbsp;Do koszyka</button>
+</div>
+</div>
+</div>
+</div>
+<div class='row towitem'>
+<div class='col-sm-6 col-md-5 col-lg-4 text-center'>
+<a href='cennik_towar.php?idtow=59798' onclick='this.href += "&pos=" + $(window).scrollTop();'><img src='images/productimages/medium/9f8978aa1de60b953690medium.jpg' width='235' height='235' border='0'></a></div>
+<div class='col-sm-6 col-md-7 col-lg-8'>
+<h3 class='towtitle'><a href='cennik_towar.php?idtow=59798' onclick='this.href += "&pos=" + $(window).scrollTop();'>HIKSEMI Future ECO SSD M.2 512GB 5000/2500MB/s</a></h3>
+<div class='row'>
+<div class='col-md-7'>
+<div>Producent: <span class='info-normal'>HIKSEMI<span></div><div>Okres gwarancji: <span class='info-normal'>24 mies.<span></div><div>Typ gwarancji: Sprzedawcy<span></div><h4>Dostępność: <span class='info-ok'>3 szt.</span></h4>
+</div>
+<div class='col-md-5 prices'>
+<div class='price-gross'>444,00 zł</div><div class='price-net'>netto: 360,98 zł</div></div>
+</div>
+<br>
+<div class='row'>
+<div class='col-md-6 hidden-sm action-compare'>
+</div>
+<div class='col-md-6 action-addtocart'>
+<button type='button' class='btn btn-success' onclick='AddTowToCart(59798)'><span class='glyphicon glyphicon-shopping-cart'></span>&nbsp;Do koszyka</button>
+</div>
+</div>
+</div>
+</div>
+<div class='row towitem'>
+<div class='col-sm-6 col-md-5 col-lg-4 text-center'>
+<a href='cennik_towar.php?idtow=59738' onclick='this.href += "&pos=" + $(window).scrollTop();'><img src='images/productimages/medium/a998ec24cde50254eb1bmedium.jpg' width='235' height='235' border='0'></a></div>
+<div class='col-sm-6 col-md-7 col-lg-8'>
+<h3 class='towtitle'><a href='cennik_towar.php?idtow=59738' onclick='this.href += "&pos=" + $(window).scrollTop();'>HIKSEMI WAVE M.2 SSD 256GB 2280/1800MB/s</a></h3>
+<div class='row'>
+<div class='col-md-7'>
+<div>Producent: <span class='info-normal'>HIKSEMI<span></div><div>Okres gwarancji: <span class='info-normal'>24 mies.<span></div><div>Typ gwarancji: Sprzedawcy<span></div><h4>Dostępność: <span class='info-ok'>1 szt.</span></h4>
+</div>
+<div class='col-md-5 prices'>
+<div class='price-gross'>236,00 zł</div><div class='price-net'>netto: 191,87 zł</div></div>
+</div>
+<br>
+<div class='row'>
+<div class='col-md-6 hidden-sm action-compare'>
+</div>
+<div class='col-md-6 action-addtocart'>
+<button type='button' class='btn btn-success' onclick='AddTowToCart(59738)'><span class='glyphicon glyphicon-shopping-cart'></span>&nbsp;Do koszyka</button>
+</div>
+</div>
+</div>
+</div>
+<div class='row towitem'>
+<div class='col-sm-6 col-md-5 col-lg-4 text-center'>
+<a href='cennik_towar.php?idtow=57519' onclick='this.href += "&pos=" + $(window).scrollTop();'><img src='images/productimages/medium/816cc87656a7d2dc9fa7medium.jpg' width='235' height='235' border='0'></a></div>
+<div class='col-sm-6 col-md-7 col-lg-8'>
+<h3 class='towtitle'><a href='cennik_towar.php?idtow=57519' onclick='this.href += "&pos=" + $(window).scrollTop();'>Lexar NM710 SSD M.2 1TB 5000/4500MB/s</a></h3>
+<div class='row'>
+<div class='col-md-7'>
+<div>Producent: <span class='info-normal'>Lexar<span></div><div>Okres gwarancji: <span class='info-normal'>60 mies.<span></div><div>Typ gwarancji: Sprzedawcy<span></div><h4>Dostępność: <span class='info-ok'>1 szt.</span></h4>
+</div>
+<div class='col-md-5 prices'>
+<div class='price-gross'>755,00 zł</div><div class='price-net'>netto: 613,82 zł</div></div>
+</div>
+<br>
+<div class='row'>
+<div class='col-md-6 hidden-sm action-compare'>
+</div>
+<div class='col-md-6 action-addtocart'>
+<button type='button' class='btn btn-success' onclick='AddTowToCart(57519)'><span class='glyphicon glyphicon-shopping-cart'></span>&nbsp;Do koszyka</button>
+</div>
+</div>
+</div>
+</div>
+<div class='row towitem'>
+<div class='col-sm-6 col-md-5 col-lg-4 text-center'>
+<a href='cennik_towar.php?idtow=60067' onclick='this.href += "&pos=" + $(window).scrollTop();'><img src='images/productimages/medium/27e2ecab9897d6a9e044medium.jpg' width='235' height='88' border='0'></a></div>
+<div class='col-sm-6 col-md-7 col-lg-8'>
+<h3 class='towtitle'><a href='cennik_towar.php?idtow=60067' onclick='this.href += "&pos=" + $(window).scrollTop();'>MSI SPATIUM M461 SSD M.2 1TB 4700/1700MB/s</a></h3>
+<div class='row'>
+<div class='col-md-7'>
+<div>Producent: <span class='info-normal'>MSI<span></div><div>Okres gwarancji: <span class='info-normal'>60 mies.<span></div><div>Typ gwarancji: Sprzedawcy<span></div><h4>Dostępność: <span class='info-ok'>9 szt.</span></h4>
+</div>
+<div class='col-md-5 prices'>
+<div class='price-gross'>777,00 zł</div><div class='price-net'>netto: 631,71 zł</div></div>
+</div>
+<br>
+<div class='row'>
+<div class='col-md-6 hidden-sm action-compare'>
+</div>
+<div class='col-md-6 action-addtocart'>
+<button type='button' class='btn btn-success' onclick='AddTowToCart(60067)'><span class='glyphicon glyphicon-shopping-cart'></span>&nbsp;Do koszyka</button>
+</div>
+</div>
+</div>
+</div>
+<div class='row towitem'>
+<div class='col-sm-6 col-md-5 col-lg-4 text-center'>
+<a href='cennik_towar.php?idtow=60066' onclick='this.href += "&pos=" + $(window).scrollTop();'><img src='images/productimages/medium/98b7a7b42bbbb1815040medium.jpg' width='235' height='122' border='0'></a></div>
+<div class='col-sm-6 col-md-7 col-lg-8'>
+<h3 class='towtitle'><a href='cennik_towar.php?idtow=60066' onclick='this.href += "&pos=" + $(window).scrollTop();'>MSI SPATIUM M470 Pro SSD M.2 500GB 5500/3600MB/s</a></h3>
+<div class='row'>
+<div class='col-md-7'>
+<div>Producent: <span class='info-normal'>MSI<span></div><div>Okres gwarancji: <span class='info-normal'>60 mies.<span></div><div>Typ gwarancji: Sprzedawcy<span></div><h4>Dostępność: <span class='info-ok'>5 szt.</span></h4>
+</div>
+<div class='col-md-5 prices'>
+<div class='price-gross'>439,00 zł</div><div class='price-net'>netto: 356,91 zł</div></div>
+</div>
+<br>
+<div class='row'>
+<div class='col-md-6 hidden-sm action-compare'>
+</div>
+<div class='col-md-6 action-addtocart'>
+<button type='button' class='btn btn-success' onclick='AddTowToCart(60066)'><span class='glyphicon glyphicon-shopping-cart'></span>&nbsp;Do koszyka</button>
+</div>
+</div>
+</div>
+</div>
+<div class='row towitem'>
+<div class='col-sm-6 col-md-5 col-lg-4 text-center'>
+<a href='cennik_towar.php?idtow=58640' onclick='this.href += "&pos=" + $(window).scrollTop();'><img src='images/productimages/medium/d47f6796d676967de9famedium.jpg' width='234' height='235' border='0'></a></div>
+<div class='col-sm-6 col-md-7 col-lg-8'>
+<h3 class='towtitle'><a href='cennik_towar.php?idtow=58640' onclick='this.href += "&pos=" + $(window).scrollTop();'>Qoltec Stacja dokująca dysków SSD M.2 SATA NGFF</a></h3>
+<div class='row'>
+<div class='col-md-7'>
+<div>Producent: <span class='info-normal'>Qoltec<span></div><div>Okres gwarancji: <span class='info-normal'>24 mies.<span></div><h4>Dostępność: <span class='info-ok'>1 szt.</span></h4>
+</div>
+<div class='col-md-5 prices'>
+<div class='price-gross'>52,00 zł</div><div class='price-net'>netto: 42,28 zł</div></div>
+</div>
+<br>
+<div class='row'>
+<div class='col-md-6 hidden-sm action-compare'>
+</div>
+<div class='col-md-6 action-addtocart'>
+<button type='button' class='btn btn-success' onclick='AddTowToCart(58640)'><span class='glyphicon glyphicon-shopping-cart'></span>&nbsp;Do koszyka</button>
+</div>
+</div>
+</div>
+</div>
+<div class='row towitem'>
+<div class='col-sm-6 col-md-5 col-lg-4 text-center'>
+<a href='cennik_towar.php?idtow=55484' onclick='this.href += "&pos=" + $(window).scrollTop();'><img src='images/productimages/medium/adc769638cb7395e0787medium.jpg' width='235' height='235' border='0'></a></div>
+<div class='col-sm-6 col-md-7 col-lg-8'>
+<h3 class='towtitle'><a href='cennik_towar.php?idtow=55484' onclick='this.href += "&pos=" + $(window).scrollTop();'>Silicon Power A60 SSD M.2 256GB 2200/1600MB/s</a></h3>
+<div class='row'>
+<div class='col-md-7'>
+<div>Producent: <span class='info-normal'>Silicon Power<span></div><div>Okres gwarancji: <span class='info-normal'>60 mies.<span></div><div>Typ gwarancji: Sprzedawcy<span></div><h4>Dostępność: <span class='info-ok'>1 szt.</span></h4>
+</div>
+<div class='col-md-5 prices'>
+<div class='price-gross'>249,00 zł</div><div class='price-net'>netto: 202,44 zł</div></div>
+</div>
+<br>
+<div class='row'>
+<div class='col-md-6 hidden-sm action-compare'>
+</div>
+<div class='col-md-6 action-addtocart'>
+<button type='button' class='btn btn-success' onclick='AddTowToCart(55484)'><span class='glyphicon glyphicon-shopping-cart'></span>&nbsp;Do koszyka</button>
+</div>
+</div>
+</div>
+</div>
+<div class='row towitem'>
+<div class='col-sm-6 col-md-5 col-lg-4 text-center'>
+<a href='cennik_towar.php?idtow=57926' onclick='this.href += "&pos=" + $(window).scrollTop();'><img src='images/productimages/medium/b4600a05158444a09c98medium.jpg' width='235' height='235' border='0'></a></div>
+<div class='col-sm-6 col-md-7 col-lg-8'>
+<h3 class='towtitle'><a href='cennik_towar.php?idtow=57926' onclick='this.href += "&pos=" + $(window).scrollTop();'>Silicon Power Ace A60 SSD M.2 SATA 2TB 2200/1600</a></h3>
+<div class='row'>
+<div class='col-md-7'>
+<div>Producent: <span class='info-normal'>Silicon Power<span></div><div>Okres gwarancji: <span class='info-normal'>60 mies.<span></div><div>Typ gwarancji: Sprzedawcy<span></div><h4>Dostępność: <span class='info-ok'>3 szt.</span></h4>
+</div>
+<div class='col-md-5 prices'>
+<div class='price-gross'>1 199,00 zł</div><div class='price-net'>netto: 974,80 zł</div></div>
+</div>
+<br>
+<div class='row'>
+<div class='col-md-6 hidden-sm action-compare'>
+</div>
+<div class='col-md-6 action-addtocart'>
+<button type='button' class='btn btn-success' onclick='AddTowToCart(57926)'><span class='glyphicon glyphicon-shopping-cart'></span>&nbsp;Do koszyka</button>
+</div>
+</div>
+</div>
+</div>
+<div class='row towitem'>
+<div class='col-sm-6 col-md-5 col-lg-4 text-center'>
+<a href='cennik_towar.php?idtow=54943' onclick='this.href += "&pos=" + $(window).scrollTop();'><img src='images/productimages/medium/fd8a8a28456bfabadd6dmedium.jpg' width='235' height='223' border='0'></a></div>
+<div class='col-sm-6 col-md-7 col-lg-8'>
+<h3 class='towtitle'><a href='cennik_towar.php?idtow=54943' onclick='this.href += "&pos=" + $(window).scrollTop();'>Śruba do dysku SSD M.2</a></h3>
+<div class='row'>
+<div class='col-md-7'>
+<div>Producent: <span class='info-normal'>inny<span></div><h4>Dostępność: <span class='info-ok'>27 szt.</span></h4>
+</div>
+<div class='col-md-5 prices'>
+<div class='price-gross'>5,00 zł</div><div class='price-net'>netto: 4,07 zł</div></div>
+</div>
+<br>
+<div class='row'>
+<div class='col-md-6 hidden-sm action-compare'>
+</div>
+<div class='col-md-6 action-addtocart'>
+<button type='button' class='btn btn-success' onclick='AddTowToCart(54943)'><span class='glyphicon glyphicon-shopping-cart'></span>&nbsp;Do koszyka</button>
+</div>
+</div>
+</div>
+</div>
+<div class='text-center'><nav aria-label='page navigation'><ul class='pagination'><li><a href='/cennik_towary_szukaj_lista.php?szukaj=ssd&page=1' aria-label='poprzednia'><span aria-hidden='true'>&laquo;</span></a></li><li class='active'><a href='/cennik_towary_szukaj_lista.php?szukaj=ssd&page=1'>1</a></li><li><a href='/cennik_towary_szukaj_lista.php?szukaj=ssd&page=2'>2</a></li><li><a href='/cennik_towary_szukaj_lista.php?szukaj=ssd&page=3'>3</a></li><li><a href='/cennik_towary_szukaj_lista.php?szukaj=ssd&page=4'>4</a></li><li><a href='/cennik_towary_szukaj_lista.php?szukaj=ssd&page=5'>5</a></li><li><a href='/cennik_towary_szukaj_lista.php?szukaj=ssd&page=6'>6</a></li><li><a href='/cennik_towary_szukaj_lista.php?szukaj=ssd&page=7'>7</a></li><li><a href='/cennik_towary_szukaj_lista.php?szukaj=ssd&page=8'>8</a></li><li class='hidden-xs'><a>...</a></li><li class='hidden-xs'><a href='/cennik_towary_szukaj_lista.php?szukaj=ssd&page=11'>11</a></li><li><a href='/cennik_towary_szukaj_lista.php?szukaj=ssd&page=2' aria-label='następna'><span aria-hidden='true'>&raquo;</span></a></li></ul></nav></div>
+<div class='modal fade' id='modal_addtocart' tabindex='-1' role='dialog' aria-labelledby='addtocart'>
+<div class='modal-dialog' role='document'>
+<div class='modal-content'>
+<div class='modal-header'>
+<button type='button' class='close' data-dismiss='modal' aria-label='Close'><span aria-hidden='true'>&times;</span></button>
+<h4 class='modal-title'><span class='glyphicon glyphicon-shopping-cart'></span>&nbsp;Dodaj towar do koszyka</h4>
+</div>
+<div class='modal-body'>
+<div id='modal_loader' class='hidden text-center'><img src='images/ajax_loader_gray_64.gif'></div>
+<div id='modal_content' class='text-center'></div>
+</div>
+<div class='modal-footer' id='modal_footer'>
+<a href='sklep_koszyk.php' type='button' class='btn btn-warning btn-success pull-left'>Przejdź do koszyka</a>
+<button type='button' class='btn btn-default btn-success' data-dismiss='modal'>Kontynuuj zakupy</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<br><br>
+<footer>
+<div class='container'>
+<div class='row'>
+<div class='col-sm-4 col-md-2'>
+<h5>TWOJE KONTO</h5>
+<ul>
+<li><a href='klient_logowanie.php'>Logowanie</a></li>
+<li><a href='klient_rejestracja.php'>Rejestracja</a></li>
+<li><a href='klient_profil.php'>Twój profil</a></li>
+</ul>
+<a href='sklep_odstapienie_od_umowy_formularz.php' class='btn btn-danger btn-xs'>Odstąp od umowy tutaj</a>
+</div>
+<div class='col-sm-4 col-md-2'>
+<h5>SKLEP</h5>
+<ul>
+<li><a href='sklep_regulamin_cms.php'>Regulamin</a></li>
+<li><a href='sklep_polityka_prywatnosci_cms.php'>Polityka prywatności, cookies i RODO</a></li>
+<li><a href='sklep_platnosci_i_dostawy_cms.php'>Płatności i dostawy</a></li>
+<li><a href='sklep_regulamin_stacjonarny.php'>Informacja dla Klientów sklepu stacjonarnego</a></li>
+<li><a href='sklep_warunki_gwarancji.php'>Warunki gwarancji</a></li>
+<li><a href='sklep_reklamacja.php'>Reklamacja produktu</a></li>
+<li><a href='sklep_odstapienie_od_umowy_cms.php'>Odstąpienie od umowy</a></li>
+<li><a href='files/EasyProtect_OWOS.pdf' target='_blank'>OWOS EasyProtect®</a></li>
+</ul>
+</div>
+<div class='col-sm-4 col-md-2'>
+<h5>TRYTON Sp. z o.o.</h5>
+<ul>
+<li><a href='sklep_kontakt.php'>Kontakt</a></li>
+<li><a href='serwis_informacje.php'>Serwis komputerowy</a></li>
+<li><a href='sklep_bdo.php'>BDO - gospodarka odpadami</a></li>
+</ul>
+</div>
+<div class='col-sm-12 col-md-6 align-right footer-col4'>
+<img src='images/logo_Paynow2.png' border='0' alt='' style='margin: 0 auto;' class='img-responsive'>
+</div>
+</div>
+</footer>
+<a href="javascript: return false;" id="back-to-top" class="hidden-sx"><span class="glyphicon glyphicon-chevron-up"></span></a>
+</body>
+</html>

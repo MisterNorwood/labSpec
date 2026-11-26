@@ -1,0 +1,113 @@
+{
+  "data": {
+    "products": {
+      "items": [
+        {
+          "id": 8338,
+          "name": "Dysk SSD Kingston A400 240GB",
+          "url_key": "dysk-ssd-kingston-a400-240gb",
+          "url_suffix": ".html",
+          "stock_status": "IN_STOCK",
+          "small_image": {
+            "url": "https://vobis.pl/media/catalog/product/cache/739c470f120c3628f54dab75d252b0fd/5/4/544290_d2c54f66-5b52-4586-a88c-63c173cceca1_1.jpg"
+          },
+          "price_range": {
+            "minimum_price": {
+              "final_price": {
+                "value": 319.99,
+                "currency": "PLN"
+              },
+              "regular_price": {
+                "value": 319.99
+              }
+            }
+          }
+        },
+        {
+          "id": 21541,
+          "name": "Dysk SSD Silicon Power UD85 2TB",
+          "url_key": "dysk-ssd-silicon-power-ud85-2tb",
+          "url_suffix": ".html",
+          "stock_status": "IN_STOCK",
+          "small_image": {
+            "url": "https://vobis.pl/media/catalog/product/cache/739c470f120c3628f54dab75d252b0fd/5/6/566843_04676a31-25b3-407c-8fd4-f2cbd1ebb5ce_1.jpg"
+          },
+          "price_range": {
+            "minimum_price": {
+              "final_price": {
+                "value": 1599,
+                "currency": "PLN"
+              },
+              "regular_price": {
+                "value": 1599
+              }
+            }
+          }
+        },
+        {
+          "id": 21542,
+          "name": "Dysk SSD Silicon Power UD85 500GB",
+          "url_key": "dysk-ssd-silicon-power-ud85-500gb",
+          "url_suffix": ".html",
+          "stock_status": "IN_STOCK",
+          "small_image": {
+            "url": "https://vobis.pl/media/catalog/product/cache/739c470f120c3628f54dab75d252b0fd/5/6/566839_79c27a08-1d13-41f1-8bba-16a77b46e1ad_1.jpg"
+          },
+          "price_range": {
+            "minimum_price": {
+              "final_price": {
+                "value": 544,
+                "currency": "PLN"
+              },
+              "regular_price": {
+                "value": 544
+              }
+            }
+          }
+        },
+        {
+          "id": 21545,
+          "name": "Dysk SSD Silicon Power XS75 1TB",
+          "url_key": "dysk-ssd-silicon-power-xs75-1tb",
+          "url_suffix": ".html",
+          "stock_status": "IN_STOCK",
+          "small_image": {
+            "url": "https://vobis.pl/media/catalog/product/cache/739c470f120c3628f54dab75d252b0fd/5/7/575719_350dc44e-accd-41ad-b818-3bb881235e46_1.jpg"
+          },
+          "price_range": {
+            "minimum_price": {
+              "final_price": {
+                "value": 819,
+                "currency": "PLN"
+              },
+              "regular_price": {
+                "value": 819
+              }
+            }
+          }
+        },
+        {
+          "id": 21547,
+          "name": "Dysk SSD Silicon Power XS75 4TB",
+          "url_key": "dysk-ssd-silicon-power-xs75-4tb",
+          "url_suffix": ".html",
+          "stock_status": "IN_STOCK",
+          "small_image": {
+            "url": "https://vobis.pl/media/catalog/product/cache/739c470f120c3628f54dab75d252b0fd/5/7/575721_350dc44e-accd-41ad-b818-3bb881235e46_1.jpg"
+          },
+          "price_range": {
+            "minimum_price": {
+              "final_price": {
+                "value": 3199,
+                "currency": "PLN"
+              },
+              "regular_price": {
+                "value": 3199
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
