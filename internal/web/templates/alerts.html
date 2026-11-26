@@ -1,0 +1,29 @@
+{{define "content"}}
+<form class="bar" method="get">
+  <select name="watch" onchange="this.form.submit()">
+    <option value="">All watches</option>
+    {{range .Watches}}<option value="{{.ID}}" {{if eq .ID $.WatchID}}selected{{end}}>{{.Name}}</option>{{end}}
+  </select>
+  {{template "scope" .Scope}}
+  <button>Filter</button>
+  <a href="/feed.xml?{{.Query.Encode}}">RSS for this view</a>
+</form>
+{{if not .Alerts}}<p class="empty">No alerts yet. The first run of a watch records a baseline silently; later runs alert on new listings and price drops.</p>{{end}}
+<table>
+<thead><tr><th></th><th>Price</th><th>vs market</th><th>Title</th><th>Source</th><th>Watch</th><th>When</th></tr></thead>
+<tbody>
+{{range .Alerts}}{{$l := .Listing}}
+<tr>
+  <td><span class="tag {{.Kind}}">{{.Kind}}</span></td>
+  <td class="num">{{money .Price $l.Currency}}{{if eq .Kind "drop"}}<br><s>{{money .PrevPrice $l.Currency}}</s>{{end}}{{with pln .Price $l.Currency}}<div class="approx">{{.}}</div>{{end}}{{template "shipping" $l}}</td>
+  <td>{{template "deal" (index $.Deals $l.ID)}}</td>
+  <td><a href="{{$l.URL}}" target="_blank" rel="noopener">{{$l.Title}}</a>
+    <div class="meta">{{with $l.ModelKey}}<a href="/models/{{esc .}}">{{.}}</a> · {{end}}{{with $l.Shop}}{{.}} · {{end}}{{with $l.Condition}}{{.}} · {{end}}{{with $l.Location}}{{.}} · {{end}}<a href="/listings/{{$l.ID}}">history</a></div></td>
+  <td>{{$l.Source}}</td>
+  <td>{{.WatchName}}</td>
+  <td>{{ago .CreatedAt}}<form method="post" action="/listings/{{$l.ID}}/block"><button class="link danger" title="hide this listing everywhere">block</button></form></td>
+</tr>
+{{end}}
+</tbody>
+</table>
+{{end}}

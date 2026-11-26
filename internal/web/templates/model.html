@@ -1,0 +1,30 @@
+{{define "content"}}
+<section class="card">
+<h2>{{.Key}}</h2>
+<dl>
+  <dt>Market (median new)</dt><dd>{{if .M.Median}}{{money .M.Median "PLN"}} · {{len .M.Offers}} offers{{else}}not enough offers{{end}}</dd>
+  <dt>Cheapest now</dt><dd>{{if .M.Offers}}{{money .M.Min "PLN"}}{{end}}</dd>
+  <dt>30-day low</dt><dd>{{if .Low30}}{{money .Low30 "PLN"}}{{end}}</dd>
+  <dt>Trend</dt><dd>{{if .HasChange}}{{if lt .Change 0}}falling {{.Change}}%{{else if gt .Change 0}}rising +{{.Change}}%{{else}}flat{{end}} over tracked period{{else}}{{.Days}} day(s) of data{{end}}</dd>
+  <dt>MSRP</dt><dd><form class="bar inline" method="post" action="/models/{{esc .Key}}/msrp"><input name="msrp" value="{{if .M.MSRP}}{{money .M.MSRP "PLN"}}{{end}}" placeholder="manual, PLN" inputmode="decimal" size="10"><button>Set</button></form></dd>
+</dl>
+{{if .Chart}}<h3>Price history</h3>
+{{.Chart}}
+{{if ge .HistDays 2}}<p class="hint"><span class="key s1"></span> median · <span class="key band"></span> 10th percentile → median · <span class="key s2"></span> lowest. Landed price (price + shipping) in PLN, all countries, one snapshot per day. Hover a day for figures.</p>{{else}}<p class="hint">Daily lowest price (PLN). Median/band history starts once daily snapshots accumulate.</p>{{end}}{{end}}
+<h3>Current offers</h3>
+<form class="bar" method="get">{{template "scope" .Scope}}<button>Filter</button></form>
+{{with .Strip}}{{.}}
+<p class="hint"><span class="key s1"></span> new/unstated · <span class="key s2"></span> used · <span class="key s3"></span> refurbished/outlet. Landed price; click a dot for the listing.</p>{{end}}
+<form class="bar" method="post" action="/watches/0/models" id="wm">
+  <select name="watch" onchange="this.form.action='/watches/'+this.value+'/models'"><option value="0">add to watch…</option>{{range .Watches}}<option value="{{.ID}}">{{.Name}}</option>{{end}}</select>
+  <input name="phrase" value="{{.Phrase}}">
+  <input type="hidden" name="back" value="/models/{{esc .Key}}">
+  <button name="list" value="only">only these</button>
+  <button name="list" value="exclude" class="danger-btn">exclude</button>
+</form>
+</section>
+<table>
+<thead><tr><th>Price</th><th>vs market</th><th>Title</th><th>Source</th><th>Seen</th></tr></thead>
+<tbody>{{range .Offers}}{{template "listingRow" .}}{{end}}</tbody>
+</table>
+{{end}}

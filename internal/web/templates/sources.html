@@ -1,0 +1,34 @@
+{{define "content"}}
+<table>
+<thead><tr><th>Source</th><th>Last run</th><th>Results</th><th>Last error</th></tr></thead>
+<tbody>
+{{range .Rows}}
+<tr>
+  <td><a href="/listings?source={{.Name}}">{{.Name}}</a></td>
+  <td>{{ago .LastRun}}</td>
+  <td class="num">{{.LastCount}}</td>
+  <td class="err">{{.LastError}}</td>
+</tr>
+{{end}}
+</tbody>
+</table>
+<p class="hint">NBP exchange rates fetched {{ago .FX}}.</p>
+<section class="card">
+<h3>Browser cookies (bot walls)</h3>
+<p class="hint">Walled host (Njuškalo, Cloudflare shops): open it in your browser on this machine's network, pass the check, then copy the request <code>Cookie</code> header and <code>User-Agent</code> from DevTools → Network → the document request. Requests to that host then carry both. Empty cookie removes the host. Re-paste when the source errors again.</p>
+{{range $host, $c := .Cookies}}
+<form method="post" action="/cookies" class="stack">
+  <input type="hidden" name="host" value="{{$host}}">
+  <label>{{$host}} cookie <textarea name="cookie" rows="2">{{$c.Cookie}}</textarea></label>
+  <label>User-Agent <input name="ua" value="{{$c.UA}}"></label>
+  <button>Save {{$host}}</button>
+</form>
+{{end}}
+<form method="post" action="/cookies" class="stack">
+  <label>Host <input name="host" placeholder="njuskalo.hr"></label>
+  <label>Cookie <textarea name="cookie" rows="2"></textarea></label>
+  <label>User-Agent <input name="ua"></label>
+  <button>Add</button>
+</form>
+</section>
+{{end}}

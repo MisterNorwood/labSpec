@@ -1,0 +1,35 @@
+{{define "content"}}
+<form class="bar" method="get">{{template "scope" .Scope}}<button>Filter</button></form>
+
+<section class="card">
+<h2>Where it's cheaper <span class="meta">median landed price (price + shipping to PL) of current offers</span></h2>
+{{if .Grid}}
+<div class="scroll"><table class="grid-cmp">
+<thead><tr><th>Model</th>{{range .Countries}}<th class="num">{{.}}</th>{{end}}</tr></thead>
+<tbody>{{range .Grid}}<tr><td><a href="/models/{{esc .Key}}">{{.Key}}</a></td>{{$ref := .Ref}}{{range .Cells}}<td class="num cell" {{if .Median}}style="{{.Style}}"{{end}}>{{if .Median}}{{money .Median "PLN"}}<div class="meta">{{.Offers}} offer{{if ne .Offers 1}}s{{end}}{{if .HasRef}} · {{if lt .Diff 0}}{{.Diff}}%{{else}}+{{.Diff}}%{{end}}{{else}} · ref{{end}}</div>{{end}}</td>{{end}}</tr>{{end}}</tbody>
+</table></div>
+<p class="hint"><span class="key neg"></span> cheaper · <span class="key mid"></span> same · <span class="key pos"></span> dearer than the reference (PL when offered there, else the cheapest country; marked "ref"). Colour saturates at ±40%. Foreign shipping is the seller's figure or a courier estimate. Sorted by largest saving.</p>
+{{else}}<p class="empty">No model is currently offered in two or more countries.</p>{{end}}
+</section>
+
+<section class="card">
+<h2>How fast deals disappear <span class="meta">{{.LifeN}} ended listings</span></h2>
+{{if .LifeN}}{{.Life}}
+<p class="hint"><span class="key s1"></span> shops/retail · <span class="key s2"></span> second-hand marketplaces. Bar = median days from listing (or first seen) to last seen, by landed price vs the model's median; number = listings. Ended = pruned, or unseen 48 h after the latest scan.</p>
+<table>
+<thead><tr><th>Price vs median</th><th class="num">Shops: listings</th><th class="num">median days</th><th class="num">Second-hand: listings</th><th class="num">median days</th></tr></thead>
+<tbody>{{range .Buckets}}<tr><td>{{.Label}}</td>{{range .Groups}}<td class="num">{{.N}}</td><td class="num">{{if .N}}{{.Median}}{{else}}—{{end}}</td>{{end}}</tr>{{end}}</tbody>
+</table>
+{{else}}<p class="empty">No ended listings yet. Listings count once pruned or unseen 48 h after the latest scan.</p>{{end}}
+</section>
+
+<section class="card">
+<h2>Seller risk <span class="meta">{{.RiskN}} current listings with known account age</span></h2>
+{{with .Risk}}{{.}}<p class="hint">x = seller account age (log scale), y = price vs model median (up = cheaper). Shaded: account under 90 days and 25%+ below market — check before paying. Click a dot for the listing.</p>{{else}}<p class="empty">No listings with seller account age and a market price yet.</p>{{end}}
+{{with .Risky}}<h3>In the risk zone</h3>
+<table>
+<thead><tr><th>Price</th><th>vs market</th><th>Title</th><th>Source</th><th>Seen</th></tr></thead>
+<tbody>{{range .}}{{template "listingRow" .}}{{end}}</tbody>
+</table>{{end}}
+</section>
+{{end}}

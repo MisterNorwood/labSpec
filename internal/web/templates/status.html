@@ -1,0 +1,61 @@
+{{define "head"}}<meta http-equiv="refresh" content="{{if .Act.Task}}5{{else}}30{{end}}">{{end}}
+{{define "content"}}
+<section class="card">
+<h2>{{if .Act.Task}}Running: {{.Act.Task}} <span class="meta">for {{since .Act.Started}}</span>{{else}}Idle{{end}}</h2>
+{{if .Act.Sources}}
+<table>
+<thead><tr><th>Source</th><th>State</th></tr></thead>
+<tbody>{{range .Act.Sources}}<tr><td>{{.Name}}</td><td class="{{if .Err}}err{{else if .Done}}meta{{end}}">{{if not .Done}}<span class="busy">●</span> {{end}}{{.State}}</td></tr>{{end}}</tbody>
+</table>
+{{end}}
+{{with .Act.Step}}<p class="meta">{{.}}</p>{{end}}
+<p class="hint">Auto-refreshes every {{if .Act.Task}}5{{else}}30{{end}} s. FX rates {{ago .FX}} · shop seed {{ago .Seed.Last}}{{with .Seed.Result}} ({{.}}){{end}} · part quotes cached: {{.Priced}} priced / {{.Quotes}}.</p>
+</section>
+
+<section class="card">
+<h2>Watches</h2>
+<table>
+<thead><tr><th>Watch</th><th>Next run</th><th>Last run</th><th>Took</th><th class="num">Matched</th><th class="num">Alerts</th><th>Sources</th></tr></thead>
+<tbody>{{range .Watches}}<tr {{if not .Enabled}}class="off"{{end}}>
+  <td><a href="/status?watch={{.ID}}">{{.Name}}</a></td>
+  <td>{{until .Watch}}</td>
+  {{if .HasLast}}<td>{{ago .Last.Finished}}{{if .Last.Baseline}} <span class="meta">baseline</span>{{end}}</td><td>{{dur (.Last.Finished.Sub .Last.Started)}}</td><td class="num">{{.Last.Matched}}</td><td class="num">{{.Last.Alerts}}</td>
+  <td class="meta">{{range .Last.Sources}}<span {{if .Error}}class="err" title="{{.Error}}"{{end}}>{{.Source}} {{.Matched}}/{{.Count}}</span> · {{end}}</td>
+  {{else}}<td>{{ago .LastRun}}</td><td></td><td></td><td></td><td></td>{{end}}
+</tr>{{end}}</tbody>
+</table>
+<p class="hint">Sources: listings matching the watch / fetched; red = error (hover for message).</p>
+</section>
+
+<section class="card">
+<h2>Fetch timeline <span class="meta">last 6 h</span></h2>
+{{with .Timeline}}{{.}}<p class="hint"><span class="key s1"></span> fetch ok · <span class="key crit"></span> ⚠ error. One bar per source per watch run, start → finish; hover for watch, timing and result.</p>{{else}}<p class="empty">No completed runs in the last 6 h.</p>{{end}}
+</section>
+
+<section class="card">
+<h2>Shops <span class="meta">{{.ShopCount}} total</span></h2>
+<p>{{range $p, $n := .Shops.Platforms}}<span class="meta">{{$p}} {{$n}}</span> · {{end}}</p>
+<p class="meta">{{.Shops.Pending}} awaiting detection · {{.Shops.Empty}} returned nothing on last search · {{len .Shops.Failing}} failing</p>
+{{with .Shops.Failing}}<table><thead><tr><th>Shop</th><th>Platform</th><th>Last search</th><th>Error</th></tr></thead>
+<tbody>{{range .}}<tr><td><a href="https://{{.Domain}}" target="_blank" rel="noopener">{{.Domain}}</a></td><td>{{.Platform}}</td><td>{{ago .LastRun}}</td><td class="err">{{.LastError}}</td></tr>{{end}}</tbody></table>{{end}}
+</section>
+
+<section class="card">
+<h2>Run history{{if .Query.Get "watch"}} <a class="meta" href="/status">all watches</a>{{end}}</h2>
+<table>
+<thead><tr><th>Finished</th><th>Watch</th><th>Took</th><th class="num">Matched</th><th class="num">Alerts</th><th>Per source (matched/fetched, time)</th></tr></thead>
+<tbody>{{range .Runs}}<tr>
+  <td>{{.Finished.Format "01-02 15:04"}}</td><td>{{.WatchName}}{{if .Baseline}} <span class="meta">baseline</span>{{end}}</td><td>{{dur (.Finished.Sub .Started)}}</td>
+  <td class="num">{{.Matched}}</td><td class="num">{{.Alerts}}</td>
+  <td class="meta">{{range .Sources}}<span {{if .Error}}class="err" title="{{.Error}}"{{end}}>{{.Source}} {{.Matched}}/{{.Count}} {{dur .Took}}</span> · {{end}}</td>
+</tr>{{end}}</tbody>
+</table>
+</section>
+
+<section class="card">
+<h2>Event log <span class="meta">last {{len .Events}}</span></h2>
+<table class="log">
+<tbody>{{range .Events}}<tr class="lvl-{{.Level}}"><td>{{.Time.Format "15:04:05"}}</td><td>{{.Level}}</td><td>{{.Msg}}</td><td class="meta">{{.Attrs}}</td></tr>{{end}}</tbody>
+</table>
+</section>
+{{end}}

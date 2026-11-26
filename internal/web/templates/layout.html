@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>pricer · {{.Page}}</title>
+<link rel="stylesheet" href="/static/style.css">
+<link rel="alternate" type="application/rss+xml" title="pricer alerts" href="/feed.xml">
+{{block "head" .}}{{end}}
+</head>
+<body>
+<header>
+  <a class="brand" href="/">pricer</a>
+  <nav>
+    <a href="/status" {{if eq .Page "status"}}class="on"{{end}}>Status</a>
+    <a href="/" {{if eq .Page "alerts"}}class="on"{{end}}>Alerts</a>
+    <a href="/watches" {{if eq .Page "watches"}}class="on"{{end}}>Watches</a>
+    <a href="/models" {{if or (eq .Page "models") (eq .Page "model")}}class="on"{{end}}>Models</a>
+    <a href="/listings" {{if or (eq .Page "listings") (eq .Page "listing")}}class="on"{{end}}>Listings</a>
+    <a href="/insights" {{if eq .Page "insights"}}class="on"{{end}}>Insights</a>
+    <a href="/shops" {{if eq .Page "shops"}}class="on"{{end}}>Shops</a>
+    <a href="/sources" {{if eq .Page "sources"}}class="on"{{end}}>Sources</a>
+    <a href="/blacklist" {{if eq .Page "blacklist"}}class="on"{{end}}>Blacklist</a>
+  </nav>
+  {{if .Busy}}<a class="busy" href="/status">scanning…</a>{{end}}
+  <a class="rss" href="/feed.xml">RSS</a>
+</header>
+<main>{{template "content" .}}</main>
+</body>
+</html>

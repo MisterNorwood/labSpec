@@ -1,0 +1,28 @@
+{{define "content"}}
+<form class="bar" method="get">
+  <input name="q" value="{{.Filter.Text}}" placeholder="title contains…">
+  <select name="watch"><option value="">any watch</option>{{range .Watches}}<option value="{{.ID}}" {{if eq .ID $.Filter.WatchID}}selected{{end}}>{{.Name}}</option>{{end}}</select>
+  <select name="source"><option value="">any source</option>{{range .Sources}}<option {{if eq . $.Filter.Source}}selected{{end}}>{{.}}</option>{{end}}</select>
+  <select name="sort">
+    <option value="" {{if eq .Filter.Sort ""}}selected{{end}}>recently seen</option>
+    <option value="price" {{if eq .Filter.Sort "price"}}selected{{end}}>price (PLN)</option>
+    <option value="total" {{if eq .Filter.Sort "total"}}selected{{end}}>price + shipping</option>
+    <option value="deal" {{if eq .Filter.Sort "deal"}}selected{{end}}>best vs market</option>
+    <option value="newest" {{if eq .Filter.Sort "newest"}}selected{{end}}>newest</option>
+    <option value="value" {{if eq .Filter.Sort "value"}}selected{{end}}>bundle vs parts</option>
+  </select>
+  {{template "scope" .Scope}}
+  <label class="chk"><input type="checkbox" name="tagged" value="1" {{if .ShowTagged}}checked{{end}}> show tagged</label>
+  <label class="chk"><input type="checkbox" name="stale" value="1" {{if .ShowStale}}checked{{end}}> show gone (unseen 48h)</label>
+  {{with .Filter.EAN}}<input type="hidden" name="ean" value="{{.}}"><span class="meta">EAN {{.}}</span>{{end}}
+  {{with .Filter.Shop}}<input type="hidden" name="shop" value="{{.}}"><span class="meta">shop {{.}}</span>{{end}}
+  {{with .Filter.Model}}<input type="hidden" name="model" value="{{.}}"><span class="meta">model {{.}}</span>{{end}}
+  <button>Filter</button>
+</form>
+<table>
+<thead><tr><th>Price</th><th>vs market</th><th>Title</th><th>Source</th><th>Seen</th></tr></thead>
+<tbody>
+{{range .Listings}}{{template "listingRow" .}}{{end}}
+</tbody>
+</table>
+{{end}}

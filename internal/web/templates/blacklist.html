@@ -1,0 +1,25 @@
+{{define "content"}}
+<section class="card">
+<h2>Global blacklist phrases</h2>
+<form method="post" action="/blacklist">
+  <textarea name="phrases" rows="5" style="width:100%" placeholder="990 pro sata&#10;990 pro ngff">{{.Phrases}}</textarea>
+  <p class="hint">One phrase per line, same syntax as watch terms (all words must appear; <code>a|b</code> = OR). A listing matching any line is dropped from every watch. Titles with copy/replacement wording (zamiennik, replika, podróbka, kopia, fake, clone…) are already tagged <code>suspect</code> and skipped by default.</p>
+  <button>Save</button>
+</form>
+</section>
+<h2>Blocked listings</h2>
+{{if not .Listings}}<p class="empty">Nothing blocked. Use the "block" button on any listing or alert.</p>{{end}}
+<table>
+<thead><tr><th>Price</th><th>Title</th><th>Source</th><th></th></tr></thead>
+<tbody>
+{{range .Listings}}
+<tr>
+  <td class="num">{{money .Price .Currency}}</td>
+  <td><a href="{{.URL}}" target="_blank" rel="noopener">{{.Title}}</a><div class="meta">{{with .ModelKey}}{{.}} · {{end}}{{with .Shop}}{{.}}{{end}}</div></td>
+  <td>{{.Source}}</td>
+  <td><form method="post" action="/listings/{{.ID}}/unblock"><button class="link">unblock</button></form></td>
+</tr>
+{{end}}
+</tbody>
+</table>
+{{end}}

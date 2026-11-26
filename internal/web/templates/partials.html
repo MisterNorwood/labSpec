@@ -1,0 +1,23 @@
+{{define "deal"}}{{if .Suspicious}}<span class="tag sus" title="far below market median: check for scam or wrong item">suspicious {{pct .Discount}}</span>{{else if .HasMarket}}<span class="{{if ge .Discount 15}}tag new{{else}}meta{{end}}" title="market median {{money .Median "PLN"}}">{{pct .Discount}}</span>{{end}}{{end}}
+
+{{define "shipping"}}{{if .ShipEst}}<div class="meta" title="cross-border courier estimate; seller ships abroad only by arrangement">~{{money (deref .ShipPLN) "PLN"}} shipping (est.)</div><div class="meta">total ≈&nbsp;{{money .TotalPLN "PLN"}}</div>{{else}}<div class="meta">{{ship .Shipping .Currency}}</div>{{with total .Price .Shipping .Currency}}<div class="meta">{{.}}</div>{{end}}{{end}}{{end}}
+
+{{define "bundle"}}{{with .PartsPct}}<span class="{{if le . 75}}tag new{{else}}meta{{end}}" title="total incl. shipping vs summed olx.pl median of quoted parts (case/cooler not counted)">{{.}}% of parts</span>{{end}}{{end}}
+
+{{define "seller"}}{{with .Seller}}<span title="seller">{{if .URL}}<a href="{{.URL}}" target="_blank" rel="noopener">{{.Name}}</a>{{else}}{{.Name}}{{end}}{{if .Business}} (business){{end}}</span>{{if not .Since.IsZero}} · acct {{age .Since}}{{end}}{{with .Active}} · {{derefi .}} active{{end}}{{with .Closed}} · {{derefi .}} closed{{end}}{{with .Rating}} · ★{{pctf .}}%{{end}}{{with .Ratings}} ({{derefi .}}){{end}} · {{end}}{{end}}
+
+{{define "listingRow"}}
+<tr>
+  <td class="num">{{money .Price .Currency}}{{with pln .Price .Currency}}<div class="approx">{{.}}</div>{{end}}{{template "shipping" .}}</td>
+  <td>{{template "deal" .}} {{template "bundle" .}}</td>
+  <td><a href="{{.URL}}" target="_blank" rel="noopener">{{.Title}}</a>
+    <div class="meta">{{range .Tags}}<span class="tag tagged">{{.}}</span> {{end}}{{with .ModelKey}}<a href="/models/{{esc .}}">{{.}}</a> · {{end}}{{with .Shop}}{{.}} · {{end}}{{with .Condition}}{{.}} · {{end}}{{with .Location}}{{.}} · {{end}}{{if ne .Country "PL"}}{{.Country}} · {{end}}{{template "wear" .}}{{template "seller" .}}{{if not .PostedAt.IsZero}}listed {{age .PostedAt}} · {{end}}<a href="/listings/{{.ID}}">history</a></div></td>
+  <td>{{.Source}}</td>
+  <td>{{ago .LastSeen}}<form method="post" action="/listings/{{.ID}}/block"><button class="link danger" title="hide this listing everywhere (fake, scam, wrong item)">block</button></form></td>
+</tr>
+{{end}}
+
+{{define "scope"}}<label class="chk"><input type="checkbox" name="used" value="0" {{if .NoUsed}}checked{{end}}> hide second-hand</label>
+<select name="country" title="seller's market">{{$c := .Country}}<option value="">all countries</option><option value="PL" {{if eq $c "PL"}}selected{{end}}>Poland only</option><option value="!PL" {{if eq $c "!PL"}}selected{{end}}>abroad only</option>{{range countries}}<option value="{{.}}" {{if eq $c .}}selected{{end}}>{{.}} only</option>{{end}}</select>{{end}}
+
+{{define "wear"}}{{with .Wear}}{{if .Health}}<span {{if lt .Health 80}}class="err"{{end}} title="seller-stated SMART health">health {{.Health}}%</span> · {{end}}{{with .Hours}}{{.}} h on · {{end}}{{with .WrittenGB}}{{tb .}} written · {{end}}{{end}}{{end}}

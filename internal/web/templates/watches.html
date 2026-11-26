@@ -1,0 +1,51 @@
+{{define "content"}}
+<section class="card">
+<h2>{{if .Edit.ID}}Edit watch{{else}}New watch{{end}}</h2>
+<form method="post" action="/watches" class="grid">
+  <input type="hidden" name="id" value="{{.Edit.ID}}">
+  <label>Name <input name="name" value="{{.Edit.Name}}" placeholder="defaults to terms"></label>
+  <label>Terms <input name="terms" value="{{.Edit.Terms}}" placeholder="dell r730|r740 -uszkodzony"></label>
+  <label>Min PLN <input name="min" value="{{if .Edit.MinPrice}}{{money .Edit.MinPrice "PLN"}}{{end}}" inputmode="decimal"></label>
+  <label>Max PLN <input name="max" value="{{if .Edit.MaxPrice}}{{money .Edit.MaxPrice "PLN"}}{{end}}" inputmode="decimal"></label>
+  <label class="chk"><input type="checkbox" name="incl_shipping" {{if .Edit.InclShipping}}checked{{end}}> limits include shipping</label>
+  <label>Every (min) <input name="interval" type="number" min="1" value="{{.Edit.Interval.Minutes}}"></label>
+  <label>Alert only ≥ % below market <input name="min_discount" type="number" min="0" max="90" value="{{.Edit.MinDiscount}}"></label>
+  <label title="bundle watch: PCs/combos whose total is at most this % of their quoted parts; system tag then ignored; 0 = off">Bundle: max % of parts value <input name="max_parts_pct" type="number" min="0" max="200" value="{{.Edit.MaxPartsPct}}"></label>
+  <fieldset><legend>Skip listings tagged</legend>
+    {{range .Tags}}<label class="chk"><input type="checkbox" name="skip_tags" value="{{.}}" {{if has $.Edit.SkipTags .}}checked{{end}}> {{.}}</label>{{end}}
+  </fieldset>
+  <label class="wide">Only models (one per line; empty = any) <textarea name="only_models" rows="3" placeholder="samsung 990 pro&#10;lexar nm790">{{.Edit.OnlyModels}}</textarea></label>
+  <label class="wide">Exclude models (one per line) <textarea name="exclude_models" rows="3" placeholder="kingston nv3&#10;qlc">{{.Edit.ExcludeModels}}</textarea></label>
+  <fieldset><legend>Sources (none = all)</legend>
+    {{range .Sources}}<label class="chk"><input type="checkbox" name="sources" value="{{.}}" {{if has $.Edit.Sources .}}checked{{end}}> {{.}}</label>{{end}}
+  </fieldset>
+  <div><button>Save</button>{{if .Edit.ID}} <a href="/watches">cancel</a>{{end}}</div>
+</form>
+<p class="hint">Terms: space = AND, <code>a|b</code> = OR, <code>-x</code> = exclude. Matching ignores case and Polish diacritics. Sources are searched with the AND terms only; OR groups and excludes are applied locally. "Limits include shipping": price + shipping must fit; listings with unknown shipping are judged on price alone. Tags: accessory = docks/enclosures/adapters, external = portable drives, system = complete PCs/laptops, broken = damaged/for parts (title or source condition), suspect = copy/replacement wording, pickup-abroad = foreign seller won't ship, worn = SSD health &lt; 80%, variants = several capacities in one title, vendor-locked = CPU fused to one OEM, sold = marked sold/reserved. Model lines use the same syntax as terms and match title or detected model; add them quickly from the Models page. "% below market" compares against the median of new offers for the same model (needs ≥ 3 offers; unknown market still alerts). Empty terms + selected sources = everything those sources return (e.g. all hot shots).</p>
+</section>
+<table>
+<thead><tr><th>Name</th><th>Terms</th><th>Price</th><th>Every</th><th>Last run</th><th></th></tr></thead>
+<tbody>
+{{range .Watches}}
+<tr {{if not .Enabled}}class="off"{{end}}>
+  <td><a href="/?watch={{.ID}}">{{.Name}}</a></td>
+  <td><code>{{.Terms}}</code>{{with .Sources}}<div class="meta">{{join . ", "}}</div>{{end}}
+    {{with .OnlyModels}}<div class="meta">only: {{.}}</div>{{end}}{{with .ExcludeModels}}<div class="meta">exclude: {{.}}</div>{{end}}
+    {{if .MinDiscount}}<div class="meta">alert ≥ {{.MinDiscount}}% below market</div>{{end}}</td>
+  <td class="num">{{if .MinPrice}}{{money .MinPrice "PLN"}}{{end}} – {{if .MaxPrice}}{{money .MaxPrice "PLN"}}{{end}}{{if .InclShipping}}<div class="meta">incl. shipping</div>{{end}}</td>
+  <td>{{.Interval.Minutes}} min</td>
+  <td>{{ago .LastRun}}</td>
+  <td class="actions">
+    <a href="/watches?edit={{.ID}}">edit</a>
+    <a href="/models?watch={{.ID}}">models</a>
+    <a href="/listings?watch={{.ID}}">listings</a>
+    <a href="/feed.xml?watch={{.ID}}">rss</a>
+    <form method="post" action="/watches/{{.ID}}/run"><button class="link">run now</button></form>
+    <form method="post" action="/watches/{{.ID}}/toggle"><button class="link">{{if .Enabled}}pause{{else}}resume{{end}}</button></form>
+    <form method="post" action="/watches/{{.ID}}/delete" onsubmit="return confirm('Delete watch and its alerts?')"><button class="link danger">delete</button></form>
+  </td>
+</tr>
+{{end}}
+</tbody>
+</table>
+{{end}}

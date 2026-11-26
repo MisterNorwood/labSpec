@@ -1,0 +1,35 @@
+{{define "content"}}
+<section class="card">
+<h2><a href="{{.L.URL}}" target="_blank" rel="noopener">{{.L.Title}}</a></h2>
+<p class="big">{{money .L.Price .L.Currency}}{{with pln .L.Price .L.Currency}} <span class="approx">{{.}}</span>{{end}} <span class="meta">{{with total .L.Price .L.Shipping .L.Currency}}{{.}} · {{end}}{{ship .L.Shipping .L.Currency}} · lowest {{money .L.MinPrice .L.Currency}}</span></p>
+<dl>
+  <dt>Source</dt><dd>{{.L.Source}} ({{.L.Country}})</dd>
+  {{with .L.Shop}}<dt>Shop</dt><dd>{{.}}{{with $.L.ShopDomain}} ({{.}}){{end}}</dd>{{end}}
+  {{with .L.Condition}}<dt>Condition</dt><dd>{{.}}</dd>{{end}}
+  {{if or .L.Wear.Health .L.Wear.Hours .L.Wear.WrittenGB}}<dt>SMART (seller-stated)</dt><dd>{{template "wear" .L}}</dd>{{end}}
+  {{with .L.Location}}<dt>Location</dt><dd>{{.}}</dd>{{end}}
+  {{with .L.EAN}}<dt>EAN</dt><dd><a href="/listings?ean={{.}}">{{.}}</a> <span class="meta">(all offers)</span></dd>{{end}}
+  {{with .L.Seller}}<dt>Seller</dt><dd>{{template "seller" $.L}}last active {{ago .LastSeen}}</dd>{{end}}
+  {{if not .L.PostedAt.IsZero}}<dt>Listed</dt><dd>{{.L.PostedAt.Format "2006-01-02"}} ({{age .L.PostedAt}})</dd>{{end}}
+  <dt>First seen</dt><dd>{{ago .L.FirstSeen}}</dd>
+  <dt>Last seen</dt><dd>{{ago .L.LastSeen}}</dd>
+</dl>
+{{.Chart}}
+</section>
+{{if .Parts}}
+<section class="card">
+<h3>Parts {{if .L.PartsValue}}≈ {{money .L.PartsValue "PLN"}} · listing at {{.L.PartsPct}}%{{else}}(not valued{{if .L.Parts.Laptop}}: laptop{{end}}){{end}}</h3>
+{{.Bundle}}
+<table>
+<thead><tr><th>Kind</th><th>Part</th><th>olx.pl median</th><th>Samples</th><th>Quoted</th></tr></thead>
+<tbody>{{range .Parts}}<tr><td>{{.Kind}}</td><td><a href="https://www.olx.pl/oferty/q-{{esc .Query}}/" target="_blank" rel="noopener">{{.Key}}</a></td><td class="num">{{if .Price}}{{money .Price "PLN"}}{{else}}—{{end}}</td><td class="num">{{.Samples}}</td><td>{{if .Fetched.IsZero}}pending{{else}}{{ago .Fetched}}{{end}}</td></tr>{{end}}</tbody>
+</table>
+<p class="hint">Case, cooler, fans, OS not counted. Parse from title + description; verify against the listing.</p>
+</section>
+{{end}}
+{{with .L.Description}}<details class="card"><summary>Description</summary><p class="desc">{{.}}</p></details>{{end}}
+<table>
+<thead><tr><th>When</th><th>Price</th></tr></thead>
+<tbody>{{range .Points}}<tr><td>{{.SeenAt.Format "2006-01-02 15:04"}}</td><td class="num">{{money .Price $.L.Currency}}</td></tr>{{end}}</tbody>
+</table>
+{{end}}

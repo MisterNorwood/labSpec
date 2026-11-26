@@ -1,0 +1,36 @@
+{{define "content"}}
+<form class="bar" method="get">
+  <input name="q" value="{{.Text}}" placeholder="title contains…">
+  <select name="watch"><option value="">all listings</option>{{range .Watches}}<option value="{{.ID}}" {{if eq .ID $.WatchID}}selected{{end}}>{{.Name}}</option>{{end}}</select>
+  <select name="sort">
+    <option value="" {{if eq .Sort ""}}selected{{end}}>cheapest</option>
+    <option value="deal" {{if eq .Sort "deal"}}selected{{end}}>best vs market</option>
+    <option value="msrp" {{if eq .Sort "msrp"}}selected{{end}}>best vs MSRP</option>
+    <option value="offers" {{if eq .Sort "offers"}}selected{{end}}>most offers</option>
+    <option value="name" {{if eq .Sort "name"}}selected{{end}}>name</option>
+  </select>
+  {{template "scope" .Scope}}
+  <button>Show</button>
+</form>
+<p class="hint">One row per detected model (accessories/systems/broken hidden). Market = median of new offers across all sources; −x% = cheapest offer below it.</p>
+<table>
+<thead><tr><th>Model</th><th>Cheapest</th><th>Market</th><th>Range</th><th>Offers</th>{{if .WatchID}}<th></th>{{end}}</tr></thead>
+<tbody>
+{{range .Rows}}
+<tr>
+  <td><a href="/models/{{esc .Key}}">{{.Key}}</a><div class="meta">{{join .Sources ", "}}</div></td>
+  <td class="num"><a href="{{.Cheapest.URL}}" target="_blank" rel="noopener">{{money .Min "PLN"}}</a>
+    {{if .HasDisc}}<div class="{{if ge .Discount 15}}tag new{{else}}meta{{end}}">{{pct .Discount}}</div>{{end}}
+    <div class="meta">{{.Cheapest.Source}}{{with .Cheapest.Shop}} · {{.}}{{end}}</div></td>
+  <td class="num">{{if .Median}}{{money .Median "PLN"}}{{end}}{{if .MSRP}}<div class="meta">MSRP {{money .MSRP "PLN"}} ({{pct .VsMSRP}})</div>{{end}}</td>
+  <td class="num">{{money .Min "PLN"}} – {{money .Max "PLN"}}</td>
+  <td class="num"><a href="/listings?model={{esc .Key}}&sort=price{{if $.WatchID}}&watch={{$.WatchID}}{{end}}">{{.Offers}}</a></td>
+  {{if $.WatchID}}<td class="actions">
+    <form method="post" action="/watches/{{$.WatchID}}/models"><input type="hidden" name="list" value="only"><input type="hidden" name="phrase" value="{{.Phrase}}"><button class="link" title="only {{.Phrase}}">only</button></form>
+    <form method="post" action="/watches/{{$.WatchID}}/models"><input type="hidden" name="list" value="exclude"><input type="hidden" name="phrase" value="{{.Phrase}}"><button class="link danger" title="exclude {{.Phrase}}">exclude</button></form>
+  </td>{{end}}
+</tr>
+{{end}}
+</tbody>
+</table>
+{{end}}

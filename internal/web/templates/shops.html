@@ -1,0 +1,35 @@
+{{define "content"}}
+<section class="card">
+<form class="bar" method="post" action="/shops">
+  <input name="domain" placeholder="shop domain, e.g. example.pl" required>
+  <input name="name" placeholder="name (optional)">
+  <button>Add shop</button>
+</form>
+{{if .Seed.Enabled}}
+<form class="bar" method="post" action="/shops/seed">
+  <button>Seed from Ceneo directory</button>
+  <span class="meta">last {{ago .Seed.Last}}{{with .Seed.Result}} · {{.}}{{end}} · runs daily, next listing page each run</span>
+</form>
+{{end}}
+<p class="hint">{{len .Shops}} shops. Shops are discovered automatically from Ceneo and Pepper offers. The <code>shops</code> source detects each shop's platform once and then searches it directly; <code>unsupported</code> shops are skipped.</p>
+</section>
+<table>
+<thead><tr><th>Domain</th><th>Name</th><th>Platform</th><th>Currency</th><th>Last search</th><th></th></tr></thead>
+<tbody>
+{{range .Shops}}
+<tr {{if eq .Platform "unsupported"}}class="off"{{end}}>
+  <td><a href="https://{{.Domain}}" target="_blank" rel="noopener">{{.Domain}}</a></td>
+  <td>{{.Name}}</td>
+  <td{{with .Search}} title="{{.}}"{{end}}>{{or .Platform "pending"}}</td>
+  <td>{{.Currency}}</td>
+  <td>{{if not .LastRun.IsZero}}{{.LastCount}} results, {{ago .LastRun}}{{end}}{{with .LastError}}<div class="err">{{.}}</div>{{end}}</td>
+  <td class="actions">
+    <a href="/listings?shop={{.Domain}}">listings</a>
+    <form method="post" action="/shops/{{.Domain}}/redetect"><button class="link">re-detect</button></form>
+    <form method="post" action="/shops/{{.Domain}}/delete"><button class="link danger">delete</button></form>
+  </td>
+</tr>
+{{end}}
+</tbody>
+</table>
+{{end}}
