@@ -1,0 +1,705 @@
+{
+ "data": [
+  {
+   "id": 1095284095,
+   "url": "https://www.olx.pl/d/oferta/cale-stanowisko-komputer-gamingowy-pc-gigabyte-rtx-5070-ti-16gb-5800x3d-32gb-ram-monitor-34-200hz-zestaw-razer-CID99-ID1c7Hqw.html",
+   "title": "Całe stanowisko: Komputer Gamingowy PC Gigabyte RTX 5070 Ti 16GB + 5800X3D + 32gb RAM + Monitor 34” 200Hz + ZESTAW Razer",
+   "last_refresh_time": "2026-10-28T21:15:53+01:00",
+   "created_time": "2026-09-01T01:18:17+02:00",
+   "valid_to_time": "2026-11-27T21:15:52+01:00",
+   "pushup_time": null,
+   "description": "Sprzedam kompletne, bardzo mocne stanowisko gamingowe – komputer + monitor 34” 2",
+   "promotion": {
+    "highlighted": true,
+    "urgent": false,
+    "top_ad": true,
+    "options": [
+     "bundle_basic"
+    ],
+    "b2c_ad_page": false,
+    "premium_ad_page": false
+   },
+   "params": [
+    {
+     "key": "price",
+     "name": "Cena",
+     "type": "price",
+     "value": {
+      "value": 10500,
+      "type": "arranged",
+      "arranged": true,
+      "budget": false,
+      "currency": "PLN",
+      "negotiable": true,
+      "converted_value": null,
+      "previous_value": null,
+      "converted_previous_value": null,
+      "converted_currency": null,
+      "label": "10 500 zł",
+      "previous_label": null
+     }
+    },
+    {
+     "key": "operatingsystem_desktops",
+     "name": "System operacyjny",
+     "type": "select",
+     "value": {
+      "key": "windows11",
+      "label": "Windows 11"
+     }
+    },
+    {
+     "key": "brand",
+     "name": "Marka",
+     "type": "select",
+     "value": {
+      "key": "other",
+      "label": "Inna"
+     }
+    },
+    {
+     "key": "processorseries_desktops",
+     "name": "Seria procesora",
+     "type": "select",
+     "value": {
+      "key": "amd",
+      "label": "AMD"
+     }
+    },
+    {
+     "key": "purpose",
+     "name": "Przeznaczenie",
+     "type": "select",
+     "value": {
+      "key": "gaming",
+      "label": "Gamingowy"
+     }
+    },
+    {
+     "key": "physicalcores_desktops",
+     "name": "Rdzenie fizyczne",
+     "type": "select",
+     "value": {
+      "key": "8-10",
+      "label": "8-10"
+     }
+    },
+    {
+     "key": "ramtype_desktops",
+     "name": "Typ pamięci RAM",
+     "type": "select",
+     "value": {
+      "key": "ddr4",
+      "label": "DDR4"
+     }
+    },
+    {
+     "key": "ramsize_desktops",
+     "name": "Wielkość pamięci RAM",
+     "type": "select",
+     "value": {
+      "key": "16-48gb",
+      "label": "16-48GB"
+     }
+    },
+    {
+     "key": "disktype_desktops",
+     "name": "Typ dysku",
+     "type": "select",
+     "value": {
+      "key": "ssd",
+      "label": "SSD"
+     }
+    },
+    {
+     "key": "disksize_desktops",
+     "name": "Wielkość dysku",
+     "type": "select",
+     "value": {
+      "key": "1tb-and-more",
+      "label": "1TB i więcej"
+     }
+    },
+    {
+     "key": "graphicscard_desktops",
+     "name": "Karta graficzna",
+     "type": "select",
+     "value": {
+      "key": "dedicated",
+      "label": "Dedykowana"
+     }
+    },
+    {
+     "key": "state",
+     "name": "Stan",
+     "type": "select",
+     "value": {
+      "key": "used",
+      "label": "Używane"
+     }
+    }
+   ],
+   "key_params": [],
+   "business": false,
+   "status": "active",
+   "location": {
+    "city": {
+     "id": 10119,
+     "name": "Lublin",
+     "normalized_name": "lublin"
+    },
+    "region": {
+     "id": 8,
+     "name": "Lubelskie",
+     "normalized_name": "lubelskie"
+    }
+   },
+   "photos": [
+    {
+     "id": 11649003379,
+     "filename": "r2ca2v4f5slc2-PL",
+     "rotation": 0,
+     "width": 2000,
+     "height": 900,
+     "link": "https://ireland.apollo.olxcdn.com:443/v1/files/r2ca2v4f5slc2-PL/image;s={width}x{height}"
+    }
+   ],
+   "partner": null,
+   "category": {
+    "id": 1197,
+    "type": "electronics"
+   },
+   "delivery": {
+    "rock": {
+     "offer_id": null,
+     "active": false,
+     "mode": "NotEligible"
+    }
+   },
+   "safedeal": {
+    "weight": 0,
+    "weight_grams": 0,
+    "status": "unactive",
+    "safedeal_blocked": false,
+    "allowed_quantity": []
+   },
+   "shop": {
+    "subdomain": null
+   },
+   "isGpsrAvailable": true,
+   "offer_type": "offer",
+   "protect_phone": true
+  },
+  {
+   "id": 1108389914,
+   "url": "https://www.olx.pl/d/oferta/hp-fury-zbook-g8-i7-1024gb-32gb-a3000-CID99-ID1d0GQG.html",
+   "title": "HP fury Zbook G8 i7 1024GB, 32GB, A3000",
+   "last_refresh_time": "2026-10-28T23:16:30+01:00",
+   "created_time": "2026-10-28T23:13:18+01:00",
+   "valid_to_time": "2026-11-27T23:13:19+01:00",
+   "pushup_time": null,
+   "description": "Laptop używany, ale nie ma się do czego przyczepić :)<br />\n<br />\n... no może d",
+   "promotion": {
+    "highlighted": false,
+    "urgent": false,
+    "top_ad": false,
+    "options": [],
+    "b2c_ad_page": false,
+    "premium_ad_page": false
+   },
+   "params": [
+    {
+     "key": "price",
+     "name": "Cena",
+     "type": "price",
+     "value": {
+      "value": 3500,
+      "type": "price",
+      "arranged": false,
+      "budget": false,
+      "currency": "PLN",
+      "negotiable": false,
+      "converted_value": null,
+      "previous_value": null,
+      "converted_previous_value": null,
+      "converted_currency": null,
+      "label": "3 500 zł",
+      "previous_label": null
+     }
+    },
+    {
+     "key": "state",
+     "name": "Stan",
+     "type": "select",
+     "value": {
+      "key": "used",
+      "label": "Używane"
+     }
+    },
+    {
+     "key": "screendiagonal_laptops",
+     "name": "Przekątna ekranu",
+     "type": "select",
+     "value": {
+      "key": "15-15-9",
+      "label": "15-15,9\""
+     }
+    },
+    {
+     "key": "laptops_series",
+     "name": "Seria",
+     "type": "select",
+     "value": {
+      "key": "zbook",
+      "label": "ZBook"
+     }
+    },
+    {
+     "key": "operatingsystem_laptops",
+     "name": "System operacyjny",
+     "type": "select",
+     "value": {
+      "key": "windows11",
+      "label": "Windows 11"
+     }
+    },
+    {
+     "key": "graphicscardtype_laptops",
+     "name": "Rodzaj karty graficznej",
+     "type": "select",
+     "value": {
+      "key": "dedicated",
+      "label": "Dedykowana"
+     }
+    },
+    {
+     "key": "processorseries_laptops",
+     "name": "Seria procesora",
+     "type": "select",
+     "value": {
+      "key": "intel-core-ultra-7",
+      "label": "Intel Core Ultra 7"
+     }
+    },
+    {
+     "key": "ramsize_laptops",
+     "name": "Wielkość pamięci RAM",
+     "type": "select",
+     "value": {
+      "key": "32gb",
+      "label": "32GB"
+     }
+    },
+    {
+     "key": "harddisktype_laptops",
+     "name": "Typ dysku twardego",
+     "type": "select",
+     "value": {
+      "key": "ssd",
+      "label": "SSD"
+     }
+    },
+    {
+     "key": "disksize_laptops",
+     "name": "Wielkość dysku",
+     "type": "select",
+     "value": {
+      "key": "1tb-and-more",
+      "label": "1TB"
+     }
+    }
+   ],
+   "key_params": [],
+   "business": false,
+   "status": "active",
+   "location": {
+    "city": {
+     "id": 17871,
+     "name": "Warszawa",
+     "normalized_name": "warszawa"
+    },
+    "district": {
+     "id": 373,
+     "name": "Ursynów"
+    },
+    "region": {
+     "id": 2,
+     "name": "Mazowieckie",
+     "normalized_name": "mazowieckie"
+    }
+   },
+   "photos": [],
+   "partner": null,
+   "category": {
+    "id": 3106,
+    "type": "electronics"
+   },
+   "delivery": {
+    "rock": {
+     "offer_id": null,
+     "active": false,
+     "mode": "NotEligible"
+    }
+   },
+   "safedeal": {
+    "weight": 0,
+    "weight_grams": 0,
+    "status": "unactive",
+    "safedeal_blocked": false,
+    "allowed_quantity": []
+   },
+   "shop": {
+    "subdomain": null
+   },
+   "isGpsrAvailable": true,
+   "offer_type": "offer",
+   "protect_phone": true
+  },
+  {
+   "id": 861093309,
+   "url": "https://www.olx.pl/d/oferta/inateck-usb-3-0-zu-sata-konverter-adapter-CID99-IDVh3HL.html",
+   "title": "Inateck USB 3.0 zu SATA Konverter Adapter",
+   "last_refresh_time": "2026-10-28T23:00:18+01:00",
+   "created_time": "2023-09-08T21:02:37+02:00",
+   "valid_to_time": "2026-11-27T23:13:59+01:00",
+   "pushup_time": "2024-08-27T00:40:42+02:00",
+   "description": "KONWERTER USB 3.0 NA SATA ADAPTER NA DYSKI 2,5/3,5<br />\nKompaktowy i przenośny,",
+   "promotion": {
+    "highlighted": false,
+    "urgent": false,
+    "top_ad": false,
+    "options": [],
+    "b2c_ad_page": true,
+    "premium_ad_page": true
+   },
+   "params": [
+    {
+     "key": "price",
+     "name": "Cena",
+     "type": "price",
+     "value": {
+      "value": 59,
+      "type": "price",
+      "arranged": false,
+      "budget": false,
+      "currency": "PLN",
+      "negotiable": false,
+      "converted_value": null,
+      "previous_value": null,
+      "converted_previous_value": null,
+      "converted_currency": null,
+      "label": "59 zł",
+      "previous_label": null
+     }
+    },
+    {
+     "key": "state",
+     "name": "Stan",
+     "type": "select",
+     "value": {
+      "key": "new",
+      "label": "Nowe"
+     }
+    }
+   ],
+   "key_params": [],
+   "business": true,
+   "status": "active",
+   "location": {
+    "city": {
+     "id": 70249,
+     "name": "Ostrów Wielkopolski",
+     "normalized_name": "ostrow-wielkopolski"
+    },
+    "region": {
+     "id": 1,
+     "name": "Wielkopolskie",
+     "normalized_name": "wielkopolskie"
+    }
+   },
+   "photos": [
+    {
+     "id": 6335904477,
+     "filename": "fvpcbagb59eb3-PL",
+     "rotation": 0,
+     "width": 1300,
+     "height": 1300,
+     "link": "https://ireland.apollo.olxcdn.com:443/v1/files/fvpcbagb59eb3-PL/image;s={width}x{height}"
+    }
+   ],
+   "partner": null,
+   "category": {
+    "id": 451,
+    "type": "electronics"
+   },
+   "delivery": {
+    "rock": {
+     "offer_id": "b509f082-81ba-41f3-b884-4570047ef9f5",
+     "active": true,
+     "mode": "BuyWithDelivery"
+    }
+   },
+   "safedeal": {
+    "weight": 0,
+    "weight_grams": 0,
+    "status": "unactive",
+    "safedeal_blocked": false,
+    "allowed_quantity": []
+   },
+   "shop": {
+    "subdomain": null
+   },
+   "isGpsrAvailable": false,
+   "offer_type": "offer",
+   "protect_phone": true
+  },
+  {
+   "id": 1087310425,
+   "url": "https://www.olx.pl/d/oferta/gamingowy-komputer-akwarium-m-2-nvme-dyski-2-5tb-10-rdzeni-grafika-8gb-48gb-ram-ewentualnie-monitor-i-akcesoria-CID99-ID1bAf6W.html",
+   "title": "Gamingowy komputer (akwarium) M.2 NVMe, dyski 2.5TB, 10 rdzeni, grafika 8GB, 48GB RAM+ ewentualnie monitor i akcesoria",
+   "last_refresh_time": "2026-10-21T17:36:28+02:00",
+   "created_time": "2026-07-25T00:25:51+02:00",
+   "valid_to_time": "2026-11-06T16:36:26+01:00",
+   "pushup_time": "2026-10-21T17:36:28+02:00",
+   "omnibus_pushup_time": "2026-10-21T17:36:28+02:00",
+   "description": "Sprzedam fajny gamingowy komputer w zjawiskowej obudowie typu akwarium / 48 GB R",
+   "promotion": {
+    "highlighted": false,
+    "urgent": false,
+    "top_ad": true,
+    "options": [
+     "promoted_ad_30"
+    ],
+    "b2c_ad_page": true,
+    "premium_ad_page": true
+   },
+   "params": [
+    {
+     "key": "price",
+     "name": "Cena",
+     "type": "price",
+     "value": {
+      "value": 1990,
+      "type": "price",
+      "arranged": false,
+      "budget": false,
+      "currency": "PLN",
+      "negotiable": false,
+      "converted_value": null,
+      "previous_value": null,
+      "converted_previous_value": null,
+      "converted_currency": null,
+      "label": "1 990 zł",
+      "previous_label": null
+     }
+    },
+    {
+     "key": "operatingsystem_desktops",
+     "name": "System operacyjny",
+     "type": "select",
+     "value": {
+      "key": "windows11",
+      "label": "Windows 11"
+     }
+    },
+    {
+     "key": "physicalcores_desktops",
+     "name": "Rdzenie fizyczne",
+     "type": "select",
+     "value": {
+      "key": "8-10",
+      "label": "8-10"
+     }
+    },
+    {
+     "key": "ramsize_desktops",
+     "name": "Wielkość pamięci RAM",
+     "type": "select",
+     "value": {
+      "key": "16-48gb",
+      "label": "16-48GB"
+     }
+    },
+    {
+     "key": "disktype_desktops",
+     "name": "Typ dysku",
+     "type": "select",
+     "value": {
+      "key": "hdd-ssd",
+      "label": "HDD+SSD"
+     }
+    },
+    {
+     "key": "disksize_desktops",
+     "name": "Wielkość dysku",
+     "type": "select",
+     "value": {
+      "key": "1tb-and-more",
+      "label": "1TB i więcej"
+     }
+    },
+    {
+     "key": "graphicscard_desktops",
+     "name": "Karta graficzna",
+     "type": "select",
+     "value": {
+      "key": "dedicated",
+      "label": "Dedykowana"
+     }
+    },
+    {
+     "key": "state",
+     "name": "Stan",
+     "type": "select",
+     "value": {
+      "key": "used",
+      "label": "Używane"
+     }
+    }
+   ],
+   "key_params": [],
+   "business": false,
+   "status": "active",
+   "location": {
+    "city": {
+     "id": 12885,
+     "name": "Opole",
+     "normalized_name": "opole"
+    },
+    "region": {
+     "id": 12,
+     "name": "Opolskie",
+     "normalized_name": "opolskie"
+    }
+   },
+   "photos": [
+    {
+     "id": 11575753088,
+     "filename": "wlgluu6cmne53-PL",
+     "rotation": 0,
+     "width": 2040,
+     "height": 1530,
+     "link": "https://ireland.apollo.olxcdn.com:443/v1/files/wlgluu6cmne53-PL/image;s={width}x{height}"
+    }
+   ],
+   "partner": null,
+   "category": {
+    "id": 1197,
+    "type": "electronics"
+   },
+   "delivery": {
+    "rock": {
+     "offer_id": "aaaaaaaa-0000-0000-0000-468563019530",
+     "active": true,
+     "mode": "BuyWithDelivery"
+    }
+   },
+   "safedeal": {
+    "weight": 0,
+    "weight_grams": 0,
+    "status": "unactive",
+    "safedeal_blocked": false,
+    "allowed_quantity": []
+   },
+   "shop": {
+    "subdomain": null
+   },
+   "isGpsrAvailable": true,
+   "offer_type": "offer",
+   "protect_phone": false
+  },
+  {
+   "id": 994637359,
+   "url": "https://www.olx.pl/d/oferta/serwis-pc-i-laptopow-skladanie-komputerow-wi-fi-i-monitoring-pogotowie-komputerowe-dojazd-CID4371-ID15joC3.html",
+   "title": "Serwis PC i laptopów • Składanie komputerów • Wi-Fi i monitoring • Pogotowie komputerowe • Dojazd",
+   "last_refresh_time": "2026-10-28T22:47:46+01:00",
+   "created_time": "2025-04-07T11:28:40+02:00",
+   "valid_to_time": "2026-11-20T21:47:43+01:00",
+   "pushup_time": "2026-10-28T22:47:46+01:00",
+   "omnibus_pushup_time": "2026-10-28T22:47:46+01:00",
+   "description": "",
+   "promotion": {
+    "highlighted": true,
+    "urgent": false,
+    "top_ad": true,
+    "options": [
+     "promoted_ad_30",
+     "bundle_optimum"
+    ],
+    "b2c_ad_page": false,
+    "premium_ad_page": false
+   },
+   "params": [],
+   "key_params": [],
+   "business": false,
+   "status": "active",
+   "contact": {
+    "name": "Wiktor",
+    "phone": true,
+    "chat": true,
+    "negotiation": false,
+    "courier": false
+   },
+   "map": {
+    "zoom": 9,
+    "lat": 51.40071,
+    "lon": 21.14834,
+    "radius": 26,
+    "show_detailed": false
+   },
+   "location": {
+    "city": {
+     "id": 14673,
+     "name": "Radom",
+     "normalized_name": "radom"
+    },
+    "region": {
+     "id": 2,
+     "name": "Mazowieckie",
+     "normalized_name": "mazowieckie"
+    }
+   },
+   "photos": [
+    {
+     "id": 11545065914,
+     "filename": "4iwnruylniis2-PL",
+     "rotation": 0,
+     "width": 1024,
+     "height": 1024,
+     "link": "https://ireland.apollo.olxcdn.com:443/v1/files/4iwnruylniis2-PL/image;s={width}x{height}"
+    }
+   ],
+   "partner": null,
+   "category": {
+    "id": 4472,
+    "type": "services"
+   },
+   "delivery": {
+    "rock": {
+     "offer_id": null,
+     "active": false,
+     "mode": "NotEligible"
+    }
+   },
+   "safedeal": {
+    "weight": 0,
+    "weight_grams": 0,
+    "status": "unactive",
+    "safedeal_blocked": false,
+    "allowed_quantity": []
+   },
+   "shop": {
+    "subdomain": null
+   },
+   "isGpsrAvailable": true,
+   "offer_type": "offer",
+   "protect_phone": false
+  }
+ ],
+ "metadata": {},
+ "links": {
+  "next": {
+   "href": "x"
+  }
+ }
+}
