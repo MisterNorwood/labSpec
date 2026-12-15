@@ -837,3 +837,132 @@ select:focus {
     display: none;
   }
 }
+
+/* Refined surfaces and responsive navigation */
+:root {
+  --bg: #f3f6fa;
+  --surface: #ffffff;
+  --surface-2: #f2f5f9;
+  --ink: #172433;
+  --muted: #647487;
+  --line: #dce4ed;
+  --accent: #2866d7;
+  --accent-soft: rgba(40, 102, 215, 0.1);
+  --new: #16835d;
+  --new-soft: rgba(22, 131, 93, 0.11);
+  --drop: #c04c36;
+  --drop-soft: rgba(192, 76, 54, 0.11);
+  --warn: #a96808;
+}
+
+[data-theme='dark'] {
+  --bg: #101721;
+  --surface: #172230;
+  --surface-2: #202e3e;
+  --ink: #e7edf5;
+  --muted: #9aaabd;
+  --line: #2b3b4e;
+  --accent: #82aaff;
+  --accent-soft: rgba(130, 170, 255, 0.14);
+  --new: #50c397;
+  --new-soft: rgba(80, 195, 151, 0.14);
+  --drop: #f08a6d;
+  --drop-soft: rgba(240, 138, 109, 0.14);
+  --warn: #e5ae56;
+}
+
+html { min-width: 320px; scroll-behavior: smooth; }
+body { min-height: 100vh; }
+button, input, select, a { -webkit-tap-highlight-color: transparent; }
+:focus-visible { outline: 3px solid color-mix(in srgb, var(--accent) 45%, transparent); outline-offset: 2px; }
+
+.topbar {
+  background: color-mix(in srgb, var(--surface) 92%, transparent);
+  box-shadow: 0 2px 14px rgba(27, 44, 66, 0.04);
+  backdrop-filter: blur(14px);
+}
+.topbar-inner { max-width: 1440px; height: 64px; gap: 24px; padding: 0 28px; }
+.brand { font-size: 15px; letter-spacing: -0.035em; }
+.brand-mark { width: 10px; height: 22px; border-radius: 4px; box-shadow: 0 3px 9px rgba(40, 102, 215, 0.26); }
+.nav { gap: 3px; }
+.nav-item { min-height: 36px; border-radius: 8px; padding: 8px 11px; transition: background .15s ease, color .15s ease; }
+.nav-item.active { color: var(--accent); background: var(--accent-soft); }
+.wip-tag { border-radius: 999px; padding: 2px 6px; font-size: 9px; }
+.mode-pill { padding: 6px 9px; }
+.icon-btn { width: 34px; height: 34px; border-radius: 9px; transition: background .15s ease, border-color .15s ease, color .15s ease; }
+.icon-btn:hover { background: var(--surface-2); border-color: var(--line); }
+
+.main { max-width: 1440px; padding: 32px 28px 56px; }
+.page-head { margin-bottom: 20px; }
+.page-head h1 { font-size: 24px; font-weight: 680; letter-spacing: -0.035em; }
+.page-head p { margin-top: 5px; }
+.toolbar { gap: 12px; margin-bottom: 18px; }
+input, select { min-height: 40px; border-radius: 8px; border-color: var(--line); transition: border-color .15s ease, box-shadow .15s ease; }
+input:focus, select:focus { outline: none; box-shadow: 0 0 0 3px var(--accent-soft); }
+input[type='checkbox'] { accent-color: var(--accent); }
+.seg-group { border-radius: 9px; padding: 3px; }
+.seg { border-radius: 7px; padding: 8px 12px; }
+.seg.active { background: var(--accent-soft); color: var(--accent); }
+.btn-primary, .btn-ghost { min-height: 38px; border-radius: 8px; transition: background .15s ease, border-color .15s ease, transform .15s ease; }
+.btn-primary:hover, .btn-ghost:hover { filter: none; }
+.btn-primary:hover { background: color-mix(in srgb, var(--accent) 88%, #102e62); }
+.btn-ghost:hover { border-color: color-mix(in srgb, var(--muted) 45%, var(--line)); }
+.btn-primary:active, .btn-ghost:active, .icon-btn:active { transform: translateY(1px); }
+
+.table-wrap { border-radius: 12px; box-shadow: 0 1px 2px rgba(24, 39, 58, 0.04), 0 12px 30px rgba(24, 39, 58, 0.035); }
+.data-table { min-width: 760px; }
+.data-table th { position: sticky; top: 64px; z-index: 2; background: var(--surface-2); padding: 12px 14px; font-size: 10px; letter-spacing: .06em; }
+.data-table td { padding: 13px 14px; }
+.data-table tbody tr { transition: background-color .14s ease; }
+.clickable-row:hover td { background: color-mix(in srgb, var(--accent-soft) 46%, var(--surface)); }
+.cell-title { font-weight: 600; line-height: 1.4; }
+.cell-sub { gap: 7px; margin-top: 3px; }
+.price-main { font-weight: 700; }
+.kind-badge { border-radius: 999px; padding: 5px 8px; font-size: 10px; }
+.discount-badge { border-radius: 999px; padding: 5px 8px; }
+.pill { border-radius: 999px; }
+.model-tag { border-radius: 999px; padding: 2px 8px; }
+.panel { border-radius: 12px; padding: 20px; box-shadow: 0 1px 2px rgba(24, 39, 58, 0.04), 0 10px 24px rgba(24, 39, 58, 0.035); }
+.empty-box { border-radius: 12px; padding: 40px 24px; }
+.watch-list { gap: 12px; }
+.watch-card { border-radius: 10px; transition: border-color .15s ease, box-shadow .15s ease; }
+.watch-card:hover { border-color: color-mix(in srgb, var(--accent) 30%, var(--line)); box-shadow: 0 5px 18px rgba(24, 39, 58, 0.05); }
+.switch { flex: 0 0 auto; }
+.drawer-backdrop { background: rgba(12, 21, 33, .48); backdrop-filter: blur(2px); }
+.drawer { box-shadow: -16px 0 40px rgba(8, 18, 30, .16); }
+.drawer-head { position: sticky; top: 0; z-index: 2; background: var(--surface); }
+.drawer-price-box, .seller-card, .chart-wrap { border-radius: 10px; }
+.chart-wrap { padding: 14px 16px; }
+
+@media (max-width: 900px) {
+  .topbar-inner { gap: 12px; padding-inline: 18px; }
+  .main { padding: 26px 18px 44px; }
+  .data-table th { top: 64px; }
+}
+@media (max-width: 680px) {
+  .topbar-inner { height: auto; min-height: 56px; padding: 10px 14px 6px; gap: 8px 12px; flex-wrap: wrap; }
+  .nav { order: 3; flex: 1 0 100%; gap: 2px; padding: 2px 0 5px; scrollbar-width: thin; }
+  .nav-item { min-height: 34px; padding: 7px 9px; font-size: 12px; }
+  .topbar-right { gap: 6px; }
+  .mode-pill { display: inline-flex; font-size: 10px; }
+  .icon-btn { width: 32px; height: 32px; }
+  .main { padding: 22px 12px 36px; }
+  .page-head { align-items: flex-start; }
+  .page-head h1 { font-size: 21px; }
+  .toolbar { flex-wrap: wrap; }
+  .search-box { flex-basis: 100%; min-width: 100%; }
+  .toolbar select { flex: 1 1 145px; min-width: 0; }
+  .data-table th { top: 102px; }
+  .data-table th:nth-child(3), .data-table td:nth-child(3) { display: none; }
+  .panel { padding: 16px; }
+  .empty-box { padding: 30px 18px; }
+}
+@media (max-width: 390px) {
+  .mode-pill { display: none; }
+  .page-head { gap: 10px; }
+  .seg { padding-inline: 8px; font-size: 11px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+}
+.data-table th { top: 0; }
